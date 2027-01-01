@@ -63,7 +63,7 @@ h1 { font-size: clamp(42px, 4.1vw, 62px); line-height: .98; letter-spacing: var(
 #carne .gran { font-family: Schibsted, var(--sis); font-weight: 600; text-anchor: middle; dominant-baseline: central; fill: var(--tinta); letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
 #oficios { position: absolute; inset: 0; visibility: hidden; } #oficios.listo { visibility: visible; }
 .of { position: absolute; left: 0; top: 0; transform-origin: 0 0; white-space: nowrap; max-width: var(--tope); overflow: hidden; text-overflow: ellipsis; font-size: var(--fs, 11px); line-height: 1.15; color: var(--apagado); border-radius: 2px; transition: color .25s; }
-.of.medio { color: var(--tinta); } .of.hecho { color: var(--acento); font-weight: 600; } [data-capa=robot] .of.hecho { color: var(--rojo); }
+.of.medio { color: var(--tinta); } .of.hecho { color: var(--acento); font-weight: 600; } [data-capa=robot] .of.hecho { color: var(--rojo); } [data-capa=total] .of.hecho { color: var(--tinta); font-weight: 700; }   /* con las dos, el azul es solo de la IA */
 .of:is(.on, .sel, :focus-visible) { max-width: none; z-index: 4; background: var(--tinta); color: var(--fondo); font-weight: 600; padding: 2px 6px; } .of:is(.on, .sel)::after { content: " " attr(data-p); font-family: var(--mono); font-size: .9em; font-stretch: 80%; }
 [data-capa=ia] .c-ro, [data-capa=ia] .c-to, [data-capa=robot] :is(.c-ia, .c-to) { display: none; }
 
