@@ -1,0 +1,1348 @@
+{
+ "4132": {
+  "n": "Data entry clerk",
+  "a": [
+   "data entry",
+   "keyer",
+   "typing in data",
+   "data input"
+  ],
+  "ia": "typing figures, codes and text from paper into the computer",
+  "robot": "putting finished documents back where they belong",
+  "queda": "running bookkeeping and calculating machines"
+ },
+ "4131": {
+  "n": "Typist",
+  "a": [
+   "word processor",
+   "typing",
+   "copy typist",
+   "audio typist"
+  ],
+  "ia": "checking spelling, grammar, punctuation and layout",
+  "robot": "office errands: phones, sorting and handing out mail, faxes",
+  "queda": "gathering and sorting the material to be typed"
+ },
+ "4311": {
+  "n": "Bookkeeper",
+  "a": [
+   "accounts clerk",
+   "bookkeeping",
+   "accounts assistant",
+   "invoicing"
+  ],
+  "ia": "working out and sending bills, invoices and statements",
+  "robot": "",
+  "queda": "checking that entries, sums and codes are right"
+ },
+ "3311": {
+  "n": "Stockbroker",
+  "a": [
+   "broker",
+   "trader",
+   "securities dealer",
+   "stock trader"
+  ],
+  "ia": "logging and passing on buy and sell orders",
+  "robot": "",
+  "queda": "advising on and negotiating loans and share and bond placements"
+ },
+ "2413": {
+  "n": "Financial analyst",
+  "a": [
+   "investment analyst",
+   "finance",
+   "equity analyst"
+  ],
+  "ia": "presenting reports on the economy, companies and industries",
+  "robot": "",
+  "queda": "keeping up with technology, business and economic thinking"
+ },
+ "4313": {
+  "n": "Payroll clerk",
+  "a": [
+   "payroll",
+   "wages clerk",
+   "payroll administrator",
+   "timekeeping"
+  ],
+  "ia": "checking attendance, hours and pay changes, and logging them",
+  "robot": "",
+  "queda": "combing through time sheets and pay to find and fix mismatches"
+ },
+ "5244": {
+  "n": "Telemarketer",
+  "a": [
+   "telesales",
+   "cold caller",
+   "phone sales",
+   "telesales agent"
+  ],
+  "ia": "booking appointments for the sales reps",
+  "robot": "",
+  "queda": "telling managers what rivals are up to and what people complain about"
+ },
+ "2513": {
+  "n": "Web developer",
+  "a": [
+   "frontend",
+   "web designer",
+   "webmaster",
+   "full stack"
+  ],
+  "ia": "designing and coding websites, with their images, audio and scripts",
+  "robot": "",
+  "queda": "working out security, hosting and backups with the network people"
+ },
+ "3312": {
+  "n": "Loan officer",
+  "a": [
+   "mortgage adviser",
+   "credit officer",
+   "lending",
+   "mortgage advisor"
+  ],
+  "ia": "tracking payments and writing letters to chase overdue ones",
+  "robot": "",
+  "queda": "interviewing people who want a loan or a mortgage"
+ },
+ "4110": {
+  "n": "Office clerk",
+  "a": [
+   "admin assistant",
+   "office junior",
+   "clerical worker",
+   "admin"
+  ],
+  "ia": "typing up information and proofreading copy",
+  "robot": "keeping files, stock and mailing records up to date",
+  "queda": "sorting, opening and sending the mail"
+ },
+ "4416": {
+  "n": "HR assistant",
+  "a": [
+   "personnel clerk",
+   "HR admin",
+   "human resources clerk"
+  ],
+  "ia": "sending out application forms and job announcements",
+  "robot": "getting things ready for new starters' orientation",
+  "queda": "handling job and promotion applications and giving the results"
+ },
+ "2643": {
+  "n": "Translator",
+  "a": [
+   "interpreter",
+   "linguist",
+   "translation",
+   "sign language"
+  ],
+  "ia": "revising and correcting translations",
+  "robot": "",
+  "queda": "tracing where languages and words come from and how they changed"
+ },
+ "4120": {
+  "n": "Secretary",
+  "a": [
+   "administrative assistant",
+   "PA",
+   "personal assistant",
+   "admin"
+  ],
+  "ia": "screening meeting requests and helping set meetings up",
+  "robot": "setting up and running filing systems and records",
+  "queda": "dealing with incoming and outgoing mail"
+ },
+ "4211": {
+  "n": "Bank teller",
+  "a": [
+   "bank cashier",
+   "bank clerk",
+   "teller",
+   "post office clerk"
+  ],
+  "ia": "crediting and debiting customers' accounts",
+  "robot": "taking in cheques and cash and checking the amounts",
+  "queda": "post office counter work: mail, stamps, bills and transfers"
+ },
+ "4222": {
+  "n": "Customer service agent",
+  "a": [
+   "call centre",
+   "call center",
+   "customer support",
+   "helpline"
+  ],
+  "ia": "sending customers letters, leaflets and other documents",
+  "robot": "",
+  "queda": "suggesting other products or services to customers"
+ },
+ "2412": {
+  "n": "Financial adviser",
+  "a": [
+   "financial advisor",
+   "wealth manager",
+   "financial planner"
+  ],
+  "ia": "arranging share and bond trades for clients",
+  "robot": "",
+  "queda": "building up a client base and keeping it"
+ },
+ "2514": {
+  "n": "Programmer",
+  "a": [
+   "coder",
+   "computer programmer",
+   "coding",
+   "app programmer"
+  ],
+  "ia": "writing and maintaining code from a set of specs",
+  "robot": "",
+  "queda": "spotting technical problems and explaining how to solve them"
+ },
+ "2522": {
+  "n": "Systems administrator",
+  "a": [
+   "sysadmin",
+   "network admin",
+   "IT administrator",
+   "server admin"
+  ],
+  "ia": "recommending system and network changes and the kit they need",
+  "robot": "",
+  "queda": "tracking down hardware, software and network faults and fixing them"
+ },
+ "4226": {
+  "n": "Receptionist",
+  "a": [
+   "front desk",
+   "reception",
+   "front of house",
+   "desk clerk"
+  ],
+  "ia": "booking clients' appointments",
+  "robot": "taking payments and logging receipts",
+  "queda": "greeting and welcoming visitors and clients"
+ },
+ "2120": {
+  "n": "Statistician",
+  "a": [
+   "mathematician",
+   "actuary",
+   "maths",
+   "math",
+   "statistics"
+  ],
+  "ia": "planning surveys and designing the questionnaires",
+  "robot": "",
+  "queda": "supervising the work of statistical assistants and clerks"
+ },
+ "4221": {
+  "n": "Travel agent",
+  "a": [
+   "travel consultant",
+   "holiday rep",
+   "tour operator",
+   "travel adviser"
+  ],
+  "ia": "booking and confirming trips, tours and places to stay",
+  "robot": "",
+  "queda": "checking travel papers and checking in passengers and luggage"
+ },
+ "2431": {
+  "n": "Marketing specialist",
+  "a": [
+   "advertising",
+   "market research",
+   "marketer",
+   "copywriter"
+  ],
+  "ia": "writing ads and scripts, and arranging filming and media slots",
+  "robot": "",
+  "queda": "advising on product mix, pricing, promotion and where to sell"
+ },
+ "2622": {
+  "n": "Librarian",
+  "a": [
+   "library",
+   "information specialist",
+   "library assistant"
+  ],
+  "ia": "searching for material and arranging interlibrary loans",
+  "robot": "checking books in and out",
+  "queda": "managing lending, interlibrary loans and information networks"
+ },
+ "2631": {
+  "n": "Economist",
+  "a": [
+   "economics",
+   "economic analyst",
+   "labour economist"
+  ],
+  "ia": "analysing what drives jobs, wages and unemployment",
+  "robot": "",
+  "queda": "researching markets to set prices and plan business strategy"
+ },
+ "2641": {
+  "n": "Writer",
+  "a": [
+   "author",
+   "novelist",
+   "editor",
+   "screenwriter"
+  ],
+  "ia": "picking texts to publish and checking style, grammar and facts",
+  "robot": "",
+  "queda": "writing scripts for stage, film, radio and TV"
+ },
+ "2112": {
+  "n": "Meteorologist",
+  "a": [
+   "weather forecaster",
+   "weatherman",
+   "weatherwoman",
+   "climate scientist"
+  ],
+  "ia": "reading station, radar and satellite data to forecast the weather",
+  "robot": "",
+  "queda": "running cloud seeding, fog clearing and rainmaking experiments"
+ },
+ "2642": {
+  "n": "Journalist",
+  "a": [
+   "reporter",
+   "news writer",
+   "correspondent",
+   "press"
+  ],
+  "ia": "checking final proofs with production just before printing",
+  "robot": "",
+  "queda": "interviewing politicians and public figures, on and off air"
+ },
+ "2512": {
+  "n": "Software developer",
+  "a": [
+   "software engineer",
+   "dev",
+   "backend",
+   "app developer"
+  ],
+  "ia": "developing and running software tests",
+  "robot": "",
+  "queda": "talking to customers about maintaining their software"
+ },
+ "3321": {
+  "n": "Insurance agent",
+  "a": [
+   "insurance broker",
+   "insurance rep",
+   "insurance sales"
+  ],
+  "ia": "helping clients choose cover, working out premiums and payment",
+  "robot": "",
+  "queda": "negotiating and placing reinsurance contracts"
+ },
+ "2411": {
+  "n": "Accountant",
+  "a": [
+   "auditor",
+   "CPA",
+   "chartered accountant",
+   "tax accountant"
+  ],
+  "ia": "preparing and certifying financial statements",
+  "robot": "",
+  "queda": "investigating suspected fraud, insolvency and bankruptcy"
+ },
+ "4413": {
+  "n": "Proofreader",
+  "a": [
+   "coding clerk",
+   "copy marker",
+   "proofreading",
+   "copy editor"
+  ],
+  "ia": "turning information into codes and classifying it",
+  "robot": "",
+  "queda": "addressing circulars and envelopes by hand"
+ },
+ "2166": {
+  "n": "Graphic designer",
+  "a": [
+   "designer",
+   "animator",
+   "illustrator",
+   "multimedia designer"
+  ],
+  "ia": "creating 2D and 3D images and computer animation",
+  "robot": "",
+  "queda": "negotiating designs with clients, bosses, sales and production"
+ },
+ "3322": {
+  "n": "Sales rep",
+  "a": [
+   "sales representative",
+   "travelling salesman",
+   "B2B sales",
+   "account exec"
+  ],
+  "ia": "keeping up with the market and with rival products",
+  "robot": "",
+  "queda": "telling suppliers what customers think and need"
+ },
+ "3332": {
+  "n": "Event planner",
+  "a": [
+   "event organiser",
+   "conference planner",
+   "wedding planner",
+   "events"
+  ],
+  "ia": "organising sign-ups for the people attending",
+  "robot": "",
+  "queda": "overseeing contractors and reporting changes to the job"
+ },
+ "2621": {
+  "n": "Archivist",
+  "a": [
+   "curator",
+   "museum curator",
+   "records manager",
+   "archives"
+  ],
+  "ia": "planning and running digital archives and electronic records",
+  "robot": "preserving records by copying them to other formats",
+  "queda": "organising and classifying records so people can find things"
+ },
+ "2633": {
+  "n": "Historian",
+  "a": [
+   "philosopher",
+   "political scientist",
+   "history",
+   "philosophy"
+  ],
+  "ia": "writing up findings for publication or for governments",
+  "robot": "",
+  "queda": "reasoning about the world, human life and what it all means"
+ },
+ "2656": {
+  "n": "Radio and TV presenter",
+  "a": [
+   "radio host",
+   "DJ",
+   "announcer",
+   "newsreader",
+   "broadcaster"
+  ],
+  "ia": "reading up before a show or an interview",
+  "robot": "",
+  "queda": "interviewing people live on radio and TV"
+ },
+ "3512": {
+  "n": "IT support technician",
+  "a": [
+   "help desk",
+   "tech support",
+   "IT guy",
+   "computer repair"
+  ],
+  "ia": "digging through manuals and guides to find the fix",
+  "robot": "setting up staff computers, cables and software",
+  "queda": "installing and doing small repairs on computers and software"
+ },
+ "2421": {
+  "n": "Management consultant",
+  "a": [
+   "business analyst",
+   "consultant",
+   "management analyst"
+  ],
+  "ia": "helping roll out changes and writing manuals and procedures",
+  "robot": "",
+  "queda": "talking to staff and watching how things really work"
+ },
+ "2423": {
+  "n": "HR specialist",
+  "a": [
+   "recruiter",
+   "human resources",
+   "careers adviser",
+   "headhunter"
+  ],
+  "ia": "studying jobs and writing detailed job descriptions",
+  "robot": "",
+  "queda": "advising on staffing, training and career guidance"
+ },
+ "4212": {
+  "n": "Croupier",
+  "a": [
+   "casino dealer",
+   "bookie",
+   "bookmaker",
+   "blackjack dealer"
+  ],
+  "ia": "working out and issuing lists of odds",
+  "robot": "running dice, roulette and card games by the rules",
+  "queda": "starting and controlling the games and calling the winners"
+ },
+ "2432": {
+  "n": "PR specialist",
+  "a": [
+   "public relations",
+   "press officer",
+   "publicist",
+   "communications"
+  ],
+  "ia": "running opinion polls and planning PR campaigns",
+  "robot": "",
+  "queda": "going to events to promote the organisation"
+ },
+ "5221": {
+  "n": "Shopkeeper",
+  "a": [
+   "shop owner",
+   "store owner",
+   "store manager",
+   "retail manager"
+  ],
+  "ia": "budgeting and keeping stock and money records",
+  "robot": "counting stock and reordering when it runs low",
+  "queda": "pitching in: cleaning, tidying shelves and selling"
+ },
+ "4412": {
+  "n": "Postal worker",
+  "a": [
+   "postman",
+   "postwoman",
+   "mail carrier",
+   "mailman",
+   "postie"
+  ],
+  "ia": "providing proof of delivery when customers ask",
+  "robot": "delivering mail along a route, on foot or by vehicle",
+  "queda": "sorting and delivering mail to homes and businesses"
+ },
+ "2131": {
+  "n": "Biologist",
+  "a": [
+   "botanist",
+   "zoologist",
+   "biology",
+   "marine biologist"
+  ],
+  "ia": "writing papers and reports on new findings",
+  "robot": "collecting and analysing data on living things and their habitat",
+  "queda": "gathering and studying human, animal, insect and plant samples"
+ },
+ "2634": {
+  "n": "Psychologist",
+  "a": [
+   "therapist",
+   "shrink",
+   "clinical psychologist",
+   "counsellor"
+  ],
+  "ia": "running studies on morale, motivation and how people work",
+  "robot": "",
+  "queda": "staying in touch with family, schools or employers to find solutions"
+ },
+ "3431": {
+  "n": "Photographer",
+  "a": [
+   "photography",
+   "wedding photographer",
+   "photojournalist",
+   "camera"
+  ],
+  "ia": "scanning photos into the computer",
+  "robot": "taking portraits of people and families, in a studio or outside",
+  "queda": "working with cameras, tripods, filters and flashes"
+ },
+ "5230": {
+  "n": "Cashier",
+  "a": [
+   "checkout assistant",
+   "till operator",
+   "ticket clerk",
+   "checkout"
+  ],
+  "ia": "issuing tickets for sports and cultural events",
+  "robot": "taking payment by cash, card, cheque or voucher",
+  "queda": "wrapping and bagging the shopping"
+ },
+ "2111": {
+  "n": "Physicist",
+  "a": [
+   "astronomer",
+   "physics",
+   "astrophysicist",
+   "medical physicist"
+  ],
+  "ia": "evaluating experiments and drawing conclusions with maths",
+  "robot": "observing matter and energy with lasers, telescopes and the like",
+  "queda": "making sure patients get their radiation safely and as prescribed"
+ },
+ "5223": {
+  "n": "Shop assistant",
+  "a": [
+   "sales assistant",
+   "salesperson",
+   "store clerk",
+   "retail"
+  ],
+  "ia": "selling, taking payment, invoicing and ringing up sales",
+  "robot": "adding up prices and taking cash or card payments",
+  "queda": "stacking and displaying goods, and wrapping what is sold"
+ },
+ "1411": {
+  "n": "Hotel manager",
+  "a": [
+   "hotelier",
+   "lodging manager",
+   "hotel director",
+   "innkeeper"
+  ],
+  "ia": "giving guests local tips and arranging tours and transport",
+  "robot": "checking that rooms and shared areas are clean and tidy",
+  "queda": "making sure health and safety rules are followed"
+ },
+ "9621": {
+  "n": "Courier",
+  "a": [
+   "delivery driver",
+   "messenger",
+   "hotel porter",
+   "bike courier",
+   "bellhop"
+  ],
+  "ia": "planning and following the quickest route",
+  "robot": "getting around on foot, by bike or by vehicle to deliver",
+  "queda": "carrying luggage at hotels, stations and airports"
+ },
+ "5211": {
+  "n": "Market trader",
+  "a": [
+   "street vendor",
+   "stallholder",
+   "hawker",
+   "door-to-door sales"
+  ],
+  "ia": "keeping the accounts and tracking stock",
+  "robot": "going round on foot or by vehicle selling to people",
+  "queda": "putting up and taking down stalls, and loading and unloading goods"
+ },
+ "8322": {
+  "n": "Taxi driver",
+  "a": [
+   "cab driver",
+   "cabbie",
+   "Uber driver",
+   "van driver",
+   "chauffeur"
+  ],
+  "ia": "working out the best route",
+  "robot": "driving passengers in a taxi or private car",
+  "queda": "working the gear that helps disabled passengers in and out"
+ },
+ "3411": {
+  "n": "Paralegal",
+  "a": [
+   "legal assistant",
+   "legal secretary",
+   "law clerk",
+   "private detective"
+  ],
+  "ia": "preparing papers to register property, shares and the like",
+  "robot": "",
+  "queda": "investigating thefts and other possible crimes in businesses"
+ },
+ "2161": {
+  "n": "Architect",
+  "a": [
+   "architecture",
+   "building designer",
+   "building architect"
+  ],
+  "ia": "preparing sketches, scale drawings and project documents",
+  "robot": "",
+  "queda": "checking that building work meets the specs and quality standards"
+ },
+ "2611": {
+  "n": "Lawyer",
+  "a": [
+   "solicitor",
+   "barrister",
+   "attorney",
+   "legal counsel"
+  ],
+  "ia": "weighing the evidence and building a strategy for the case",
+  "robot": "",
+  "queda": "prosecuting on behalf of the government"
+ },
+ "2310": {
+  "n": "University lecturer",
+  "a": [
+   "professor",
+   "college professor",
+   "academic",
+   "higher education"
+  ],
+  "ia": "setting, assessing and marking exams",
+  "robot": "",
+  "queda": "giving lectures and running tutorials, seminars and labs"
+ },
+ "2654": {
+  "n": "Film director",
+  "a": [
+   "producer",
+   "theatre director",
+   "filmmaker",
+   "TV producer"
+  ],
+  "ia": "planning, scripting and editing programmes",
+  "robot": "",
+  "queda": "directing a production: cast, costumes, sets, sound and lighting"
+ },
+ "3422": {
+  "n": "Sports coach",
+  "a": [
+   "trainer",
+   "referee",
+   "umpire",
+   "PE instructor",
+   "scout"
+  ],
+  "ia": "keeping scores and other sports records",
+  "robot": "",
+  "queda": "organising, teaching and refereeing matches and games"
+ },
+ "3432": {
+  "n": "Interior designer",
+  "a": [
+   "decorator",
+   "interior decorator",
+   "set designer",
+   "home stager"
+  ],
+  "ia": "making sketches, diagrams and plans to show an idea",
+  "robot": "visiting the site to check the work follows the design",
+  "queda": "designing and painting stage scenery"
+ },
+ "3334": {
+  "n": "Estate agent",
+  "a": [
+   "real estate agent",
+   "realtor",
+   "letting agent",
+   "property manager"
+  ],
+  "ia": "drawing up rental and sale contracts and estimating costs",
+  "robot": "",
+  "queda": "making sure there are workers to maintain the properties"
+ },
+ "2262": {
+  "n": "Pharmacist",
+  "a": [
+   "chemist",
+   "pharmacy",
+   "dispenser",
+   "druggist"
+  ],
+  "ia": "advising on doses, side effects and drugs that don't mix",
+  "robot": "weighing, mixing and dispensing prescribed medicines",
+  "queda": "storing vaccines, serums and other drugs that can spoil"
+ },
+ "5113": {
+  "n": "Tour guide",
+  "a": [
+   "tourist guide",
+   "museum guide",
+   "tour leader",
+   "tour escort"
+  ],
+  "ia": "explaining the sights and answering questions",
+  "robot": "leading groups on tours, cruises and visits",
+  "queda": "keeping the group safe: first aid and emergency evacuations"
+ },
+ "3154": {
+  "n": "Air traffic controller",
+  "a": [
+   "ATC",
+   "control tower",
+   "air traffic control"
+  ],
+  "ia": "briefing crews on weather, facilities, flight plans and traffic",
+  "robot": "",
+  "queda": "launching and organising emergency, search and rescue services"
+ },
+ "2655": {
+  "n": "Actor",
+  "a": [
+   "actress",
+   "performer",
+   "theatre actor",
+   "stunt performer"
+  ],
+  "ia": "reading scripts and researching parts and characters",
+  "robot": "singing or dancing in a show",
+  "queda": "rehearsing a role and learning its lines, stunts and cues"
+ },
+ "2635": {
+  "n": "Social worker",
+  "a": [
+   "counsellor",
+   "counselor",
+   "child protection",
+   "family support"
+  ],
+  "ia": "writing up case reports for the courts",
+  "robot": "",
+  "queda": "investigating abuse or neglect and protecting those at risk"
+ },
+ "2264": {
+  "n": "Physiotherapist",
+  "a": [
+   "physical therapist",
+   "physio",
+   "PT",
+   "rehab"
+  ],
+  "ia": "logging patients' progress and sharing it with other professionals",
+  "robot": "giving massage, traction and manual exercises",
+  "queda": "planning and giving each patient their own physical treatment"
+ },
+ "5131": {
+  "n": "Waiter",
+  "a": [
+   "waitress",
+   "server",
+   "waiting staff",
+   "waitstaff"
+  ],
+  "ia": "bringing the bill, taking payment and working the till",
+  "robot": "serving food and drinks, and finishing special dishes at the table",
+  "queda": "clearing tables and taking dishes back to the kitchen"
+ },
+ "8332": {
+  "n": "Lorry driver",
+  "a": [
+   "truck driver",
+   "trucker",
+   "HGV driver",
+   "haulier"
+  ],
+  "ia": "working out the best routes",
+  "robot": "driving heavy trucks to deliver goods, livestock or materials",
+  "queda": "helping load and unload with lifting or tipping gear"
+ },
+ "2265": {
+  "n": "Dietitian",
+  "a": [
+   "nutritionist",
+   "dietician",
+   "nutrition",
+   "diet coach"
+  ],
+  "ia": "researching nutrition and sharing the results",
+  "robot": "checking that catering meets nutrition, safety and hygiene rules",
+  "queda": "teaching people to plan their diet and cook for better health"
+ },
+ "1120": {
+  "n": "CEO",
+  "a": [
+   "chief executive",
+   "managing director",
+   "company director",
+   "boss"
+  ],
+  "ia": "tracking how the company is doing against its goals",
+  "robot": "",
+  "queda": "leading and managing the whole company"
+ },
+ "2163": {
+  "n": "Fashion designer",
+  "a": [
+   "clothing designer",
+   "product designer",
+   "dressmaker",
+   "stylist"
+  ],
+  "ia": "detailing and documenting the chosen design for production",
+  "robot": "drawing patterns and cutting them out in fabric",
+  "queda": "trying samples on models and adjusting them until they look right"
+ },
+ "2330": {
+  "n": "Secondary school teacher",
+  "a": [
+   "high school teacher",
+   "teacher",
+   "maths teacher",
+   "form tutor"
+  ],
+  "ia": "designing courses and adapting them to the curriculum",
+  "robot": "getting materials and the classroom ready",
+  "queda": "setting rules and keeping order among the students"
+ },
+ "2341": {
+  "n": "Primary school teacher",
+  "a": [
+   "elementary teacher",
+   "grade school teacher",
+   "teacher",
+   "schoolteacher"
+  ],
+  "ia": "planning lessons by the day and by the term",
+  "robot": "getting materials and the classroom ready",
+  "queda": "keeping discipline and good work habits in class"
+ },
+ "2211": {
+  "n": "Doctor",
+  "a": [
+   "GP",
+   "family doctor",
+   "physician",
+   "general practitioner"
+  ],
+  "ia": "doing medical research and sharing the results",
+  "robot": "",
+  "queda": "prescribing and giving treatments, medicines and vaccines"
+ },
+ "2652": {
+  "n": "Musician",
+  "a": [
+   "singer",
+   "composer",
+   "guitarist",
+   "pianist",
+   "band"
+  ],
+  "ia": "turning musical ideas into sheet music",
+  "robot": "practising pieces, alone or with other musicians",
+  "queda": "playing live in front of an audience"
+ },
+ "3153": {
+  "n": "Pilot",
+  "a": [
+   "airline pilot",
+   "co-pilot",
+   "first officer",
+   "flight engineer"
+  ],
+  "ia": "preparing, checking and filing the flight plan",
+  "robot": "steering the plane along its route with the autopilot",
+  "queda": "starting the engines and flying the plane by the rules"
+ },
+ "2221": {
+  "n": "Nurse",
+  "a": [
+   "registered nurse",
+   "RN",
+   "male nurse",
+   "staff nurse"
+  ],
+  "ia": "researching nursing practice and publishing the results",
+  "robot": "",
+  "queda": "giving medicines and watching for reactions and side effects"
+ },
+ "3434": {
+  "n": "Chef",
+  "a": [
+   "head chef",
+   "head cook",
+   "executive chef",
+   "sous chef"
+  ],
+  "ia": "devising recipes and menus, costing them and ordering supplies",
+  "robot": "checking the quality of food, raw or cooked",
+  "queda": "preparing and cooking all kinds of food, day to day or for events"
+ },
+ "5414": {
+  "n": "Security guard",
+  "a": [
+   "bouncer",
+   "doorman",
+   "watchman",
+   "security officer"
+  ],
+  "ia": "controlling who comes in and out, checking ID and issuing passes",
+  "robot": "patrolling premises and checking doors, windows and gates",
+  "queda": "moving among people to keep order and prevent theft or vandalism"
+ },
+ "2651": {
+  "n": "Artist",
+  "a": [
+   "painter",
+   "sculptor",
+   "illustrator",
+   "cartoonist",
+   "fine artist"
+  ],
+  "ia": "drawing cartoons and caricatures of people and events",
+  "robot": "making art with ink, watercolour, charcoal, oils or software",
+  "queda": "sculpting wood, stone, clay, metal, ice or paper"
+ },
+ "7411": {
+  "n": "Electrician",
+  "a": [
+   "sparky",
+   "electrical contractor",
+   "wireman",
+   "electrics"
+  ],
+  "ia": "reading plans and wiring diagrams to decide how to do the job",
+  "robot": "connecting wires to breakers, transformers and other parts",
+  "queda": "installing, testing and maintaining wiring and equipment by hand"
+ },
+ "5120": {
+  "n": "Cook",
+  "a": [
+   "line cook",
+   "kitchen staff",
+   "short-order cook",
+   "canteen cook"
+  ],
+  "ia": "planning and coordinating the kitchen helpers' work",
+  "robot": "seasoning and cooking food, by recipe or by experience",
+  "queda": "working big grills, deep fryers and griddles"
+ },
+ "5411": {
+  "n": "Firefighter",
+  "a": [
+   "fireman",
+   "firewoman",
+   "fire service",
+   "fire department"
+  ],
+  "ia": "teaching the public how to prevent fires",
+  "robot": "cleaning and maintaining the station and equipment",
+  "queda": "giving first aid, CPR and emergency care to the injured"
+ },
+ "7126": {
+  "n": "Plumber",
+  "a": [
+   "pipefitter",
+   "plumbing",
+   "heating engineer",
+   "steamfitter"
+  ],
+  "ia": "reading plans to work out the pipe layout and materials",
+  "robot": "measuring and marking where pipes, joints and holes go",
+  "queda": "joining pipes and fittings with clamps, glue, solder or welds"
+ },
+ "7231": {
+  "n": "Car mechanic",
+  "a": [
+   "auto mechanic",
+   "motor mechanic",
+   "garage",
+   "technician"
+  ],
+  "ia": "finding and diagnosing faults in engines and parts",
+  "robot": "test driving cars and checking parts with diagnostic tools",
+  "queda": "doing routine maintenance: oil changes, greasing and tune-ups"
+ },
+ "5141": {
+  "n": "Hairdresser",
+  "a": [
+   "hairstylist",
+   "barber",
+   "hair salon",
+   "colourist"
+  ],
+  "ia": "booking appointments and taking payments",
+  "robot": "washing, conditioning and drying hair",
+  "queda": "cutting and shaping hair to suit each client's face and taste"
+ },
+ "2636": {
+  "n": "Priest",
+  "a": [
+   "vicar",
+   "pastor",
+   "minister",
+   "imam",
+   "rabbi"
+  ],
+  "ia": "scheduling and joining camps, talks, seminars and retreats",
+  "robot": "",
+  "queda": "keeping sacred traditions, practices and beliefs alive"
+ },
+ "7512": {
+  "n": "Baker",
+  "a": [
+   "pastry chef",
+   "confectioner",
+   "bakery",
+   "cake maker"
+  ],
+  "ia": "checking that ingredients are up to standard",
+  "robot": "kneading, rolling, cutting and shaping dough",
+  "queda": "checking, cleaning and maintaining the equipment"
+ },
+ "2261": {
+  "n": "Dentist",
+  "a": [
+   "orthodontist",
+   "dental surgeon",
+   "teeth"
+  ],
+  "ia": "supervising hygienists, assistants and other staff",
+  "robot": "",
+  "queda": "working in the mouth with drills, hand tools and appliances"
+ },
+ "2250": {
+  "n": "Vet",
+  "a": [
+   "veterinarian",
+   "veterinary surgeon",
+   "animal doctor"
+  ],
+  "ia": "advising owners on feeding, hygiene, breeding and care",
+  "robot": "",
+  "queda": "treating animals: medicines, broken bones, wounds and surgery"
+ },
+ "5412": {
+  "n": "Police officer",
+  "a": [
+   "cop",
+   "policeman",
+   "policewoman",
+   "sheriff",
+   "constable"
+  ],
+  "ia": "directing traffic and taking charge at accidents",
+  "robot": "watching for, reporting and looking into anything suspicious",
+  "queda": "patrolling, handing out fines and making arrests"
+ },
+ "7112": {
+  "n": "Bricklayer",
+  "a": [
+   "mason",
+   "brickie",
+   "brickmason",
+   "builder"
+  ],
+  "ia": "laying brick, stone and blocks to build or repair walls",
+  "robot": "spreading and smoothing the mortar",
+  "queda": "scraping off extra mortar and finishing the joints neatly"
+ },
+ "7115": {
+  "n": "Carpenter",
+  "a": [
+   "joiner",
+   "woodworker",
+   "chippy",
+   "cabinetmaker"
+  ],
+  "ia": "building and repairing wooden fittings in trains, boats and planes",
+  "robot": "measuring, shaping and cutting wood",
+  "queda": "fitting windows, frames, floors and trim"
+ },
+ "7212": {
+  "n": "Welder",
+  "a": [
+   "welding",
+   "solderer",
+   "flame cutter",
+   "fabricator"
+  ],
+  "ia": "watching the weld so parts don't overheat or warp",
+  "robot": "welding parts flat, upright or overhead",
+  "queda": "making and repairing lead pipes, linings and floors with a blowtorch"
+ },
+ "7131": {
+  "n": "House painter",
+  "a": [
+   "painter and decorator",
+   "decorator",
+   "commercial painter"
+  ],
+  "ia": "choosing paints and mixing them to get the right colour",
+  "robot": "painting and varnishing with a brush, roller or spray gun",
+  "queda": "covering and masking surfaces before painting"
+ },
+ "9111": {
+  "n": "Cleaner",
+  "a": [
+   "housekeeper",
+   "maid",
+   "cleaning lady",
+   "domestic helper",
+   "janitor"
+  ],
+  "ia": "buying food and other things for the house",
+  "robot": "sweeping, scrubbing, waxing and polishing floors",
+  "queda": "cleaning rooms, bathrooms, corridors, lifts and stairs"
+ },
+ "7511": {
+  "n": "Butcher",
+  "a": [
+   "fishmonger",
+   "meat cutter",
+   "butchery",
+   "slaughterman"
+  ],
+  "ia": "serving customers: weighing, wrapping, labelling and taking payment",
+  "robot": "cutting, boning, tying and mincing meat and fish",
+  "queda": "slaughtering animals"
+ },
+ "6111": {
+  "n": "Farmer",
+  "a": [
+   "farmworker",
+   "farmhand",
+   "crop grower",
+   "vegetable grower",
+   "farm"
+  ],
+  "ia": "watching the market to decide what to grow and how much",
+  "robot": "picking fruit and vegetables by hand",
+  "queda": "preparing the soil and spreading fertiliser and manure"
+ },
+ "8331": {
+  "n": "Bus driver",
+  "a": [
+   "tram driver",
+   "coach driver",
+   "streetcar operator",
+   "transit driver"
+  ],
+  "ia": "controlling the lights, heating and ventilation on board",
+  "robot": "driving the route on time, smoothly and safely",
+  "queda": "inspecting the vehicle and checking fuel, oil and water"
+ },
+ "2342": {
+  "n": "Nursery teacher",
+  "a": [
+   "preschool teacher",
+   "kindergarten",
+   "early years",
+   "childcare"
+  ],
+  "ia": "planning activities that help children grow and get along",
+  "robot": "giving children materials to explore, learn and play with",
+  "queda": "teaching colours, letters, numbers, hygiene and how to get along"
+ },
+ "5164": {
+  "n": "Pet groomer",
+  "a": [
+   "dog groomer",
+   "animal caretaker",
+   "kennel worker",
+   "zookeeper"
+  ],
+  "ia": "labelling medicines and products, and restocking them",
+  "robot": "washing, tidying and disinfecting animal quarters and gear",
+  "queda": "bathing, brushing and clipping animals, and trimming their nails"
+ },
+ "2212": {
+  "n": "Surgeon",
+  "a": [
+   "specialist",
+   "orthopaedic surgeon",
+   "orthopedic surgeon",
+   "consultant"
+  ],
+  "ia": "explaining prevention, treatment and care to patients and families",
+  "robot": "",
+  "queda": "operating on bones, joints and muscles to repair them"
+ },
+ "2612": {
+  "n": "Judge",
+  "a": [
+   "magistrate",
+   "justice",
+   "court",
+   "judiciary"
+  ],
+  "ia": "researching points of law and writing opinions on them",
+  "robot": "",
+  "queda": "presiding over trials and hearings"
+ },
+ "1111": {
+  "n": "Politician",
+  "a": [
+   "MP",
+   "congressman",
+   "congresswoman",
+   "senator",
+   "lawmaker"
+  ],
+  "ia": "shaping and steering government policy, national to local",
+  "robot": "",
+  "queda": "sitting on government boards and official committees"
+ },
+ "5132": {
+  "n": "Bartender",
+  "a": [
+   "barman",
+   "barmaid",
+   "mixologist",
+   "bar staff"
+  ],
+  "ia": "taking drink orders from waiters or customers",
+  "robot": "mixing cocktails and other drinks",
+  "queda": "tapping kegs and hooking up the lines"
+ },
+ "5163": {
+  "n": "Undertaker",
+  "a": [
+   "funeral director",
+   "mortician",
+   "embalmer",
+   "funeral home"
+  ],
+  "ia": "talking to families about the obituary, coffin, place and time",
+  "robot": "cleaning the funeral home and its grounds",
+  "queda": "embalming the body when needed"
+ },
+ "6222": {
+  "n": "Fisherman",
+  "a": [
+   "fisher",
+   "fisherwoman",
+   "trawlerman",
+   "fishing"
+  ],
+  "ia": "logging catches, weather and sea conditions, and budgeting",
+  "robot": "steering the boat and using the navigation gear",
+  "queda": "putting the fishing gear in the water, then anchoring or towing it"
+ },
+ "6113": {
+  "n": "Gardener",
+  "a": [
+   "landscaper",
+   "groundskeeper",
+   "nursery grower",
+   "horticulture"
+  ],
+  "ia": "selling the produce, arranging transport and keeping records",
+  "robot": "mowing lawns and trimming the edges",
+  "queda": "raising seedlings, bulbs and plants from seeds or cuttings"
+ },
+ "9611": {
+  "n": "Refuse collector",
+  "a": [
+   "garbage collector",
+   "binman",
+   "dustman",
+   "garbage man",
+   "trash"
+  ],
+  "ia": "riding on the truck",
+  "robot": "driving the truck along its route through the streets",
+  "queda": "picking up rubbish and recycling and loading it into the truck"
+ },
+ "5142": {
+  "n": "Beautician",
+  "a": [
+   "beauty therapist",
+   "skincare specialist",
+   "esthetician",
+   "facialist"
+  ],
+  "ia": "booking appointments and taking payments",
+  "robot": "examining the skin's condition with a magnifying lamp",
+  "queda": "treating facial skin with peels, masks and other techniques"
+ }
+}

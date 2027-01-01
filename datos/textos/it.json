@@ -1,0 +1,1395 @@
+{
+ "4132": {
+  "n": "Addetto data entry",
+  "a": [
+   "addetta data entry",
+   "inserimento dati",
+   "operatore data entry",
+   "digitatore"
+  ],
+  "ia": "inserire numeri, codici e testi nel computer",
+  "robot": "riporre i documenti finiti al loro posto",
+  "queda": "usare macchine contabili e calcolatrici"
+ },
+ "4131": {
+  "n": "Dattilografo",
+  "a": [
+   "dattilografa",
+   "videoscrittura",
+   "battitura testi",
+   "operatore di videoscrittura"
+  ],
+  "ia": "controllare ortografia, grammatica e formato dei testi finiti",
+  "robot": "lavoretti d'ufficio: telefono, posta, commissioni",
+  "queda": "raccogliere e ordinare il materiale da battere, come da istruzioni"
+ },
+ "4311": {
+  "n": "Contabile",
+  "a": [
+   "contabilità",
+   "addetto contabilità",
+   "addetta contabilità",
+   "fatturazione"
+  ],
+  "ia": "calcolare, preparare ed emettere fatture ed estratti conto",
+  "robot": "",
+  "queda": "controllare che cifre, registrazioni e documenti tornino"
+ },
+ "3311": {
+  "n": "Broker",
+  "a": [
+   "agente di borsa",
+   "trader",
+   "operatore di borsa",
+   "intermediario finanziario"
+  ],
+  "ia": "registrare e trasmettere ordini di acquisto e vendita di titoli",
+  "robot": "",
+  "queda": "negoziare prestiti e collocamenti in borsa per trovare capitali"
+ },
+ "2413": {
+  "n": "Analista finanziario",
+  "a": [
+   "analista finanziaria",
+   "analista",
+   "analista investimenti",
+   "finanza"
+  ],
+  "ia": "presentare relazioni su economia, aziende e settori",
+  "robot": "",
+  "queda": "tenersi aggiornato su tecnologia, affari ed economia"
+ },
+ "4313": {
+  "n": "Addetto paghe",
+  "a": [
+   "addetta paghe",
+   "buste paga",
+   "paghe e contributi",
+   "stipendi"
+  ],
+  "ia": "verificare presenze, ore e variazioni di paga e registrarle",
+  "robot": "",
+  "queda": "scovare e sistemare gli errori in cartellini e buste paga"
+ },
+ "5244": {
+  "n": "Operatore telemarketing",
+  "a": [
+   "operatrice telemarketing",
+   "televendite",
+   "teleseller",
+   "call center outbound"
+  ],
+  "ia": "fissare appuntamenti per i venditori",
+  "robot": "",
+  "queda": "riferire ai capi le mosse dei concorrenti e i problemi dei clienti"
+ },
+ "2513": {
+  "n": "Sviluppatore web",
+  "a": [
+   "sviluppatrice web",
+   "frontend",
+   "web developer",
+   "web designer",
+   "programmatore web"
+  ],
+  "ia": "scrivere il codice dei siti e integrarci immagini, audio e script",
+  "robot": "",
+  "queda": "vedere con i sistemisti sicurezza, hosting e backup"
+ },
+ "3312": {
+  "n": "Consulente prestiti",
+  "a": [
+   "addetto crediti",
+   "mutui",
+   "consulente mutui",
+   "finanziamenti",
+   "prestiti"
+  ],
+  "ia": "registrare i pagamenti e scrivere i solleciti a chi è in ritardo",
+  "robot": "",
+  "queda": "parlare con chi chiede un prestito o un mutuo"
+ },
+ "4110": {
+  "n": "Impiegato",
+  "a": [
+   "impiegata",
+   "impiegato d'ufficio",
+   "back office",
+   "amministrativo"
+  ],
+  "ia": "ricopiare dati al computer e correggere testi",
+  "robot": "tenere in ordine archivio, scorte, posta e database",
+  "queda": "smistare, aprire e spedire la posta"
+ },
+ "4416": {
+  "n": "Addetto risorse umane",
+  "a": [
+   "addetta risorse umane",
+   "ufficio personale",
+   "assistente HR",
+   "amministrazione personale"
+  ],
+  "ia": "inviare moduli di candidatura e annunci di lavoro e concorsi",
+  "robot": "preparare l'accoglienza dei nuovi assunti",
+  "queda": "gestire candidature e promozioni e comunicare l'esito"
+ },
+ "2643": {
+  "n": "Traduttore",
+  "a": [
+   "traduttrice",
+   "interprete",
+   "linguista",
+   "traduzioni"
+  ],
+  "ia": "rivedere e correggere traduzioni",
+  "robot": "",
+  "queda": "studiare l'origine e l'evoluzione di lingue e parole"
+ },
+ "4120": {
+  "n": "Segretaria",
+  "a": [
+   "segretario",
+   "segreteria",
+   "assistente di direzione",
+   "assistente amministrativa"
+  ],
+  "ia": "filtrare le richieste di appuntamento e organizzare riunioni",
+  "robot": "creare l'archivio e tenerlo aggiornato",
+  "queda": "occuparsi della posta in arrivo e in partenza"
+ },
+ "4211": {
+  "n": "Cassiere di banca",
+  "a": [
+   "cassiera di banca",
+   "sportellista",
+   "bancario",
+   "impiegato di banca",
+   "allo sportello"
+  ],
+  "ia": "accreditare e addebitare somme sui conti dei clienti",
+  "robot": "ricevere contanti e assegni e controllare importi e distinte",
+  "queda": "servizi postali: francobolli, bollette e invio di denaro"
+ },
+ "4222": {
+  "n": "Operatore call center",
+  "a": [
+   "operatrice call center",
+   "servizio clienti",
+   "assistenza clienti",
+   "centralinista"
+  ],
+  "ia": "mandare ai clienti lettere, schede informative e documenti",
+  "robot": "",
+  "queda": "consigliare ai clienti altri prodotti o servizi"
+ },
+ "2412": {
+  "n": "Consulente finanziario",
+  "a": [
+   "consulente finanziaria",
+   "promotore finanziario",
+   "private banker",
+   "investimenti"
+  ],
+  "ia": "comprare e vendere azioni e obbligazioni per i clienti",
+  "robot": "",
+  "queda": "costruirsi un giro di clienti e tenerselo stretto"
+ },
+ "2514": {
+  "n": "Programmatore",
+  "a": [
+   "programmatrice",
+   "coder",
+   "programmazione",
+   "analista programmatore"
+  ],
+  "ia": "scrivere e mantenere codice seguendo le specifiche",
+  "robot": "",
+  "queda": "individuare e spiegare problemi tecnici e soluzioni"
+ },
+ "2522": {
+  "n": "Sistemista",
+  "a": [
+   "amministratore di sistema",
+   "sysadmin",
+   "amministratrice di sistema",
+   "tecnico di rete"
+  ],
+  "ia": "proporre migliorie a sistemi e reti e capire cosa serve",
+  "robot": "",
+  "queda": "trovare e risolvere i guasti e cambiare i pezzi rotti"
+ },
+ "4226": {
+  "n": "Receptionist",
+  "a": [
+   "addetto reception",
+   "addetta reception",
+   "portineria",
+   "accoglienza",
+   "reception"
+  ],
+  "ia": "fissare appuntamenti per i clienti",
+  "robot": "incassare i pagamenti e registrare le ricevute",
+  "queda": "accogliere visitatori, ospiti e clienti"
+ },
+ "2120": {
+  "n": "Statistico",
+  "a": [
+   "statistica",
+   "matematico",
+   "matematica",
+   "attuario",
+   "attuaria"
+  ],
+  "ia": "organizzare indagini e preparare questionari",
+  "robot": "",
+  "queda": "supervisionare il lavoro degli assistenti statistici"
+ },
+ "4221": {
+  "n": "Agente di viaggio",
+  "a": [
+   "agente di viaggi",
+   "agenzia viaggi",
+   "consulente di viaggio",
+   "tour operator"
+  ],
+  "ia": "prenotare e confermare viaggi, tour e alloggi",
+  "robot": "",
+  "queda": "controllare i documenti e fare il check-in di viaggiatori e bagagli"
+ },
+ "2431": {
+  "n": "Esperto di marketing",
+  "a": [
+   "esperta di marketing",
+   "marketing",
+   "pubblicitario",
+   "pubblicità",
+   "ricerche di mercato"
+  ],
+  "ia": "scrivere pubblicità e organizzare spot e spazi sui media",
+  "robot": "",
+  "queda": "dare consigli su prodotti, prezzi, promozioni e vendita"
+ },
+ "2622": {
+  "n": "Bibliotecario",
+  "a": [
+   "bibliotecaria",
+   "biblioteca",
+   "documentalista"
+  ],
+  "ia": "fare ricerche e prestiti tra biblioteche per gli utenti",
+  "robot": "registrare i libri in prestito e quelli restituiti",
+  "queda": "gestire prestiti, scambi tra biblioteche e reti informative"
+ },
+ "2631": {
+  "n": "Economista",
+  "a": [
+   "economia",
+   "analista economico",
+   "studi economici"
+  ],
+  "ia": "analizzare cosa muove occupazione, salari e disoccupazione",
+  "robot": "",
+  "queda": "studiare i mercati per fissare prezzi e strategie"
+ },
+ "2641": {
+  "n": "Scrittore",
+  "a": [
+   "scrittrice",
+   "autore",
+   "autrice",
+   "sceneggiatore",
+   "editor"
+  ],
+  "ia": "scegliere testi, controllare stile e grammatica, rivedere bozze",
+  "robot": "",
+  "queda": "scrivere copioni per teatro, cinema, radio e TV"
+ },
+ "2112": {
+  "n": "Meteorologo",
+  "a": [
+   "meteorologa",
+   "meteo",
+   "previsioni del tempo",
+   "climatologo"
+  ],
+  "ia": "leggere dati, radar e satelliti per prevedere il tempo",
+  "robot": "",
+  "queda": "fare esperimenti per dissolvere la nebbia o far piovere"
+ },
+ "2642": {
+  "n": "Giornalista",
+  "a": [
+   "cronista",
+   "reporter",
+   "redattore",
+   "redattrice"
+  ],
+  "ia": "controllare le ultime bozze con la produzione prima della stampa",
+  "robot": "",
+  "queda": "intervistare politici e personaggi pubblici"
+ },
+ "2512": {
+  "n": "Sviluppatore software",
+  "a": [
+   "sviluppatrice software",
+   "ingegnere del software",
+   "developer",
+   "backend",
+   "informatico"
+  ],
+  "ia": "creare e dirigere i test del software",
+  "robot": "",
+  "queda": "parlare con i clienti della manutenzione del software"
+ },
+ "3321": {
+  "n": "Agente assicurativo",
+  "a": [
+   "assicuratore",
+   "assicuratrice",
+   "assicurazioni",
+   "agente assicurativa",
+   "broker assicurativo"
+  ],
+  "ia": "aiutare a scegliere la polizza, calcolare premio e pagamento",
+  "robot": "",
+  "queda": "negoziare e piazzare contratti di riassicurazione"
+ },
+ "2411": {
+  "n": "Commercialista",
+  "a": [
+   "revisore dei conti",
+   "revisore",
+   "dottore commercialista",
+   "ragioniere",
+   "ragioniera"
+  ],
+  "ia": "preparare e certificare i bilanci",
+  "robot": "",
+  "queda": "indagare nei conti su sospette frodi, insolvenze e fallimenti"
+ },
+ "4413": {
+  "n": "Correttore di bozze",
+  "a": [
+   "correttrice di bozze",
+   "correzione bozze",
+   "revisore di testi",
+   "codificatore"
+  ],
+  "ia": "tradurre le informazioni in codici e classificarle",
+  "robot": "",
+  "queda": "scrivere a mano gli indirizzi su circolari e buste"
+ },
+ "2166": {
+  "n": "Grafico",
+  "a": [
+   "grafica",
+   "graphic designer",
+   "designer grafico",
+   "illustratore",
+   "animatore 3D"
+  ],
+  "ia": "creare immagini e animazioni in 2D e 3D",
+  "robot": "",
+  "queda": "trattare le soluzioni grafiche con clienti, vendite e produzione"
+ },
+ "3322": {
+  "n": "Agente di commercio",
+  "a": [
+   "rappresentante",
+   "commerciale",
+   "venditore B2B",
+   "agente commerciale"
+  ],
+  "ia": "aggiornarsi su mercato, prodotti propri e concorrenza",
+  "robot": "",
+  "queda": "riferire ai produttori reazioni e richieste dei clienti"
+ },
+ "3332": {
+  "n": "Organizzatore di eventi",
+  "a": [
+   "organizzatrice di eventi",
+   "event manager",
+   "wedding planner",
+   "congressi",
+   "eventi"
+  ],
+  "ia": "gestire le iscrizioni dei partecipanti",
+  "robot": "",
+  "queda": "seguire i fornitori e segnalare le variazioni ai lavori"
+ },
+ "2621": {
+  "n": "Archivista",
+  "a": [
+   "archivio",
+   "curatore",
+   "curatrice",
+   "museo"
+  ],
+  "ia": "progettare e avviare la gestione digitale degli archivi",
+  "robot": "conservare documenti e copiarli su altri supporti",
+  "queda": "ordinare i fondi e classificarli perché si trovino"
+ },
+ "2633": {
+  "n": "Storico",
+  "a": [
+   "storica",
+   "filosofo",
+   "filosofa",
+   "politologo",
+   "storia"
+  ],
+  "ia": "presentare conclusioni per editori, governo o partiti",
+  "robot": "",
+  "queda": "ragionare su cause e senso del mondo e delle azioni umane"
+ },
+ "2656": {
+  "n": "Conduttore radiofonico",
+  "a": [
+   "conduttrice radiofonica",
+   "speaker",
+   "presentatore",
+   "presentatrice",
+   "dj radiofonico"
+  ],
+  "ia": "documentarsi prima di programmi e interviste",
+  "robot": "",
+  "queda": "intervistare persone in pubblico, soprattutto in radio e TV"
+ },
+ "3512": {
+  "n": "Tecnico informatico",
+  "a": [
+   "tecnica informatica",
+   "helpdesk",
+   "assistenza PC",
+   "supporto IT",
+   "tecnico computer"
+  ],
+  "ia": "cercare soluzioni nei manuali e metterle in pratica",
+  "robot": "preparare le postazioni: cavi, sistema operativo, programmi",
+  "queda": "installare programmi e apparecchi e fare piccole riparazioni"
+ },
+ "2421": {
+  "n": "Consulente aziendale",
+  "a": [
+   "consulente",
+   "consulente di direzione",
+   "consulenza",
+   "management consultant"
+  ],
+  "ia": "aiutare ad applicare i cambiamenti e scrivere manuali",
+  "robot": "",
+  "queda": "parlare con il personale e vedere come si lavora davvero"
+ },
+ "2423": {
+  "n": "Selezionatore",
+  "a": [
+   "selezionatrice",
+   "recruiter",
+   "HR",
+   "risorse umane",
+   "orientatore"
+  ],
+  "ia": "studiare i lavori e scrivere le descrizioni delle mansioni",
+  "robot": "",
+  "queda": "consigliare su personale, formazione e scelta del lavoro"
+ },
+ "4212": {
+  "n": "Croupier",
+  "a": [
+   "casinò",
+   "dealer",
+   "allibratore",
+   "bookmaker",
+   "sala giochi"
+  ],
+  "ia": "preparare le liste delle quote indicative",
+  "robot": "gestire roulette, dadi e carte secondo le regole",
+  "queda": "far partire il gioco e annunciare numeri e colori vincenti"
+ },
+ "2432": {
+  "n": "Addetto stampa",
+  "a": [
+   "addetta stampa",
+   "pubbliche relazioni",
+   "PR",
+   "ufficio stampa",
+   "comunicazione"
+  ],
+  "ia": "analizzare sondaggi d'opinione e pianificare campagne",
+  "robot": "",
+  "queda": "andare a eventi e incontri per far conoscere l'organizzazione"
+ },
+ "5221": {
+  "n": "Negoziante",
+  "a": [
+   "titolare di negozio",
+   "commerciante",
+   "responsabile di negozio",
+   "bottegaio"
+  ],
+  "ia": "fare il budget e registrare scorte e movimenti di denaro",
+  "robot": "contare la merce e riordinarla quando scarseggia",
+  "queda": "dare una mano: pulire, sistemare gli scaffali, vendere"
+ },
+ "4412": {
+  "n": "Postino",
+  "a": [
+   "postina",
+   "portalettere",
+   "poste",
+   "smistamento posta"
+  ],
+  "ia": "fornire la prova di consegna a chi la chiede",
+  "robot": "consegnare la posta lungo un giro fisso, a piedi o con un mezzo",
+  "queda": "smistare e consegnare la posta a case e aziende"
+ },
+ "2131": {
+  "n": "Biologo",
+  "a": [
+   "biologa",
+   "botanico",
+   "zoologo",
+   "ecologo",
+   "biologia"
+  ],
+  "ia": "scrivere articoli scientifici e relazioni di ricerca",
+  "robot": "raccogliere e analizzare dati su organismi e ambiente",
+  "queda": "raccogliere campioni di esseri viventi e studiarli"
+ },
+ "2634": {
+  "n": "Psicologo",
+  "a": [
+   "psicologa",
+   "psicoterapeuta",
+   "terapeuta",
+   "psicologia"
+  ],
+  "ia": "fare indagini e studi su lavoro, gruppi e motivazione",
+  "robot": "",
+  "queda": "cercare soluzioni con famiglia, scuola o datore di lavoro"
+ },
+ "3431": {
+  "n": "Fotografo",
+  "a": [
+   "fotografa",
+   "fotografia",
+   "fotoreporter",
+   "fotografo di matrimoni"
+  ],
+  "ia": "scansionare foto e passarle al computer",
+  "robot": "fotografare persone, famiglie e piccoli gruppi",
+  "queda": "lavorare con macchina, treppiede, filtri e flash"
+ },
+ "5230": {
+  "n": "Cassiere",
+  "a": [
+   "cassiera",
+   "cassa",
+   "cassiere del supermercato",
+   "bigliettaio",
+   "biglietteria"
+  ],
+  "ia": "emettere biglietti per sport e spettacoli",
+  "robot": "incassare contanti, carte, assegni o buoni",
+  "queda": "incartare la merce e metterla nei sacchetti"
+ },
+ "2111": {
+  "n": "Fisico",
+  "a": [
+   "fisica",
+   "astronomo",
+   "astronoma",
+   "astrofisico",
+   "fisico medico"
+  ],
+  "ia": "valutare gli esperimenti e trarre conclusioni con la matematica",
+  "robot": "osservare materia ed energia con laser e telescopi",
+  "queda": "garantire ai pazienti radiazioni sicure ed efficaci"
+ },
+ "5223": {
+  "n": "Commesso",
+  "a": [
+   "commessa",
+   "addetto vendite",
+   "addetta vendite",
+   "venditore",
+   "negozio"
+  ],
+  "ia": "vendere, incassare e fare fatture",
+  "robot": "calcolare prezzi e totali e incassare",
+  "queda": "riempire gli scaffali, esporre la merce e impacchettarla"
+ },
+ "1411": {
+  "n": "Direttore d'albergo",
+  "a": [
+   "direttrice d'albergo",
+   "direttore di hotel",
+   "albergatore",
+   "hotel manager"
+  ],
+  "ia": "dare informazioni turistiche e organizzare gite e trasporti",
+  "robot": "controllare pulizia e aspetto di camere, sale ed esterni",
+  "queda": "far rispettare le norme di salute e sicurezza sul lavoro"
+ },
+ "9621": {
+  "n": "Corriere",
+  "a": [
+   "fattorino",
+   "rider",
+   "facchino",
+   "fattorina",
+   "consegne"
+  ],
+  "ia": "pianificare il percorso più veloce e seguirlo",
+  "robot": "portare pacchi e messaggi a piedi, in bici o con un mezzo",
+  "queda": "portare bagagli in hotel, stazioni e aeroporti"
+ },
+ "5211": {
+  "n": "Venditore ambulante",
+  "a": [
+   "venditrice ambulante",
+   "ambulante",
+   "mercato",
+   "bancarella",
+   "porta a porta"
+  ],
+  "ia": "tenere i conti e registrare le scorte",
+  "robot": "girare tra i clienti per vendere o consegnare la merce",
+  "queda": "montare e smontare il banco, trasportare e caricare merce"
+ },
+ "8322": {
+  "n": "Tassista",
+  "a": [
+   "taxi",
+   "autista",
+   "NCC",
+   "autista Uber",
+   "taxista"
+  ],
+  "ia": "scegliere il percorso migliore",
+  "robot": "portare i passeggeri in taxi o con la propria auto",
+  "queda": "aiutare i passeggeri con disabilità a salire e scendere"
+ },
+ "3411": {
+  "n": "Assistente legale",
+  "a": [
+   "paralegal",
+   "segretaria legale",
+   "praticante legale",
+   "studio legale"
+  ],
+  "ia": "preparare gli atti per trasferire immobili e azioni",
+  "robot": "",
+  "queda": "indagare su furti e altri illeciti nelle aziende"
+ },
+ "2161": {
+  "n": "Architetto",
+  "a": [
+   "architetta",
+   "architettura",
+   "progettista",
+   "progettista edile"
+  ],
+  "ia": "preparare schizzi, disegni in scala e documenti di progetto",
+  "robot": "",
+  "queda": "controllare in cantiere che si rispettino progetto e qualità"
+ },
+ "2611": {
+  "n": "Avvocato",
+  "a": [
+   "avvocata",
+   "avvocatessa",
+   "legale",
+   "penalista",
+   "civilista"
+  ],
+  "ia": "valutare gli elementi e preparare la strategia per la causa",
+  "robot": "",
+  "queda": "sostenere l'accusa per conto dello Stato"
+ },
+ "2310": {
+  "n": "Professore universitario",
+  "a": [
+   "professoressa universitaria",
+   "docente universitario",
+   "università",
+   "ricercatore"
+  ],
+  "ia": "fare, valutare e correggere gli esami",
+  "robot": "",
+  "queda": "tenere lezioni, seminari ed esercitazioni in laboratorio"
+ },
+ "2654": {
+  "n": "Regista",
+  "a": [
+   "regia",
+   "produttore",
+   "produttrice",
+   "regista teatrale"
+  ],
+  "ia": "ideare programmi, scrivere i testi e montare",
+  "robot": "",
+  "queda": "dirigere tutto: attori, costumi, scene, suono e luci"
+ },
+ "3422": {
+  "n": "Allenatore",
+  "a": [
+   "allenatrice",
+   "coach",
+   "istruttore sportivo",
+   "arbitro",
+   "mister"
+  ],
+  "ia": "raccogliere punteggi e statistiche sportive",
+  "robot": "",
+  "queda": "organizzare, guidare e arbitrare partite e giochi"
+ },
+ "3432": {
+  "n": "Arredatore",
+  "a": [
+   "arredatrice",
+   "interior designer",
+   "architetto d'interni",
+   "decoratore"
+  ],
+  "ia": "mostrare le idee con schizzi, piante e illustrazioni",
+  "robot": "controllare in cantiere che si segua il progetto",
+  "queda": "disegnare e dipingere scenografie"
+ },
+ "3334": {
+  "n": "Agente immobiliare",
+  "a": [
+   "immobiliarista",
+   "agenzia immobiliare",
+   "mediatore immobiliare",
+   "amministratore immobili"
+  ],
+  "ia": "preparare contratti di affitto e vendita e stimare i costi",
+  "robot": "",
+  "queda": "trovare chi faccia la manutenzione degli immobili"
+ },
+ "2262": {
+  "n": "Farmacista",
+  "a": [
+   "farmacia",
+   "dottore in farmacia",
+   "galenista"
+  ],
+  "ia": "spiegare interazioni, dosi ed effetti collaterali dei farmaci",
+  "robot": "pesare, mescolare e consegnare i farmaci prescritti",
+  "queda": "conservare bene vaccini e altri farmaci deperibili"
+ },
+ "5113": {
+  "n": "Guida turistica",
+  "a": [
+   "guida",
+   "accompagnatore turistico",
+   "accompagnatrice turistica",
+   "cicerone"
+  ],
+  "ia": "raccontare luoghi e mostre e rispondere alle domande",
+  "robot": "accompagnare gruppi in gita, in crociera o nei musei",
+  "queda": "proteggere il gruppo, dare primo soccorso, guidare le evacuazioni"
+ },
+ "3154": {
+  "n": "Controllore di volo",
+  "a": [
+   "controllora di volo",
+   "controllore del traffico aereo",
+   "torre di controllo",
+   "uomo radar"
+  ],
+  "ia": "informare gli equipaggi su meteo, piani di volo e traffico",
+  "robot": "",
+  "queda": "avviare emergenze, ricerche e soccorsi"
+ },
+ "2655": {
+  "n": "Attore",
+  "a": [
+   "attrice",
+   "interprete teatrale",
+   "teatro",
+   "cinema",
+   "comparsa"
+  ],
+  "ia": "leggere copioni e documentarsi sul personaggio",
+  "robot": "cantare o ballare in scena",
+  "queda": "studiare e provare la parte: battute, acrobazie e tempi"
+ },
+ "2635": {
+  "n": "Assistente sociale",
+  "a": [
+   "servizi sociali",
+   "assistenti sociali",
+   "educatore sociale",
+   "consulente familiare"
+  ],
+  "ia": "preparare relazioni e fascicoli per i tribunali",
+  "robot": "",
+  "queda": "indagare su abusi e abbandono e proteggere i minori"
+ },
+ "2264": {
+  "n": "Fisioterapista",
+  "a": [
+   "fisioterapia",
+   "fisio",
+   "massaggiatore",
+   "riabilitazione"
+  ],
+  "ia": "annotare stato e progressi dei pazienti e condividerli",
+  "robot": "alleviare il dolore con esercizi, massaggi e trazioni",
+  "queda": "preparare e fare una terapia su misura per ogni paziente"
+ },
+ "5131": {
+  "n": "Cameriere",
+  "a": [
+   "cameriera",
+   "cameriere di sala",
+   "servizio ai tavoli",
+   "chef de rang"
+  ],
+  "ia": "portare il conto e incassare",
+  "robot": "servire cibo e bevande al tavolo",
+  "queda": "sparecchiare e riportare piatti e posate in cucina"
+ },
+ "8332": {
+  "n": "Camionista",
+  "a": [
+   "autotrasportatore",
+   "autista di camion",
+   "autista di TIR",
+   "trasportatore"
+  ],
+  "ia": "scegliere i percorsi migliori",
+  "robot": "guidare camion pesanti e consegnare la merce",
+  "queda": "dare una mano a caricare e scaricare, anche con i sollevatori"
+ },
+ "2265": {
+  "n": "Dietista",
+  "a": [
+   "nutrizionista",
+   "dietologo",
+   "dietologa",
+   "biologo nutrizionista"
+  ],
+  "ia": "fare ricerca sulla nutrizione e presentare i risultati",
+  "robot": "controllare nutrienti, igiene e qualità nelle mense",
+  "queda": "insegnare a mangiare e cucinare in modo sano"
+ },
+ "1120": {
+  "n": "Amministratore delegato",
+  "a": [
+   "amministratrice delegata",
+   "AD",
+   "CEO",
+   "direttore generale",
+   "dirigente"
+  ],
+  "ia": "verificare se l'azienda raggiunge gli obiettivi",
+  "robot": "",
+  "queda": "guidare l'azienda e decidere la rotta"
+ },
+ "2163": {
+  "n": "Stilista",
+  "a": [
+   "fashion designer",
+   "moda",
+   "designer di moda",
+   "modellista"
+  ],
+  "ia": "documentare il modello scelto per la produzione",
+  "robot": "disegnare cartamodelli e tagliare i tessuti",
+  "queda": "provare i campioni sui modelli e correggere il disegno"
+ },
+ "2330": {
+  "n": "Professore di liceo",
+  "a": [
+   "professoressa di liceo",
+   "prof",
+   "insegnante",
+   "docente",
+   "scuola superiore"
+  ],
+  "ia": "preparare programmi e corsi",
+  "robot": "preparare materiali e aula per le lezioni",
+  "queda": "dare regole e mantenere l'ordine tra gli studenti"
+ },
+ "2341": {
+  "n": "Maestro elementare",
+  "a": [
+   "maestra elementare",
+   "maestra",
+   "scuola primaria",
+   "insegnante elementare"
+  ],
+  "ia": "preparare le lezioni del giorno e quelle dei prossimi mesi",
+  "robot": "preparare aula e materiali per le attività",
+  "queda": "tenere la disciplina e insegnare buone abitudini di lavoro"
+ },
+ "2211": {
+  "n": "Medico di base",
+  "a": [
+   "dottore",
+   "dottoressa",
+   "medico di famiglia",
+   "medico",
+   "medico curante"
+  ],
+  "ia": "fare ricerca medica e diffonderne i risultati",
+  "robot": "",
+  "queda": "prescrivere e dare cure, farmaci e vaccini"
+ },
+ "2652": {
+  "n": "Musicista",
+  "a": [
+   "cantante",
+   "compositore",
+   "compositrice",
+   "musica"
+  ],
+  "ia": "tradurre le idee in note sullo spartito",
+  "robot": "provare i brani, da soli o con altri musicisti",
+  "queda": "suonare o cantare dal vivo davanti al pubblico"
+ },
+ "3153": {
+  "n": "Pilota d'aereo",
+  "a": [
+   "pilota",
+   "pilota di linea",
+   "comandante",
+   "copilota",
+   "aviatore"
+  ],
+  "ia": "preparare, controllare e inviare il piano di volo",
+  "robot": "seguire la rotta con autopilota e computer di bordo",
+  "queda": "accendere i motori e pilotare l'aereo ai comandi"
+ },
+ "2221": {
+  "n": "Infermiere",
+  "a": [
+   "infermiera",
+   "infermieristica",
+   "caposala",
+   "infermiere professionale"
+  ],
+  "ia": "fare ricerca infermieristica e pubblicarne i risultati",
+  "robot": "",
+  "queda": "dare i farmaci e sorvegliare reazioni ed effetti collaterali"
+ },
+ "3434": {
+  "n": "Chef",
+  "a": [
+   "capocuoco",
+   "capocuoca",
+   "executive chef",
+   "chef stellato"
+  ],
+  "ia": "creare ricette e menù, stimare i costi e ordinare gli alimenti",
+  "robot": "controllare la qualità dei cibi crudi e cotti",
+  "queda": "cucinare di tutto, ogni giorno o per occasioni speciali"
+ },
+ "5414": {
+  "n": "Guardia giurata",
+  "a": [
+   "vigilante",
+   "vigilanza",
+   "addetto alla sicurezza",
+   "security",
+   "guardiano"
+  ],
+  "ia": "controllare chi entra, verificare documenti e dare i pass",
+  "robot": "fare la ronda e controllare porte, finestre e cancelli",
+  "queda": "girare tra la gente per tenere l'ordine ed evitare furti"
+ },
+ "2651": {
+  "n": "Artista",
+  "a": [
+   "pittore",
+   "pittrice",
+   "scultore",
+   "scultrice"
+  ],
+  "ia": "disegnare vignette e caricature di persone e fatti",
+  "robot": "creare opere con china, acquerello, carboncino, olio o software",
+  "queda": "scolpire e modellare legno, pietra, argilla o metallo"
+ },
+ "7411": {
+  "n": "Elettricista",
+  "a": [
+   "impiantista elettrico",
+   "impianti elettrici",
+   "tecnico elettricista"
+  ],
+  "ia": "leggere planimetrie e schemi e decidere l'ordine dei lavori",
+  "robot": "collegare cavi a interruttori, trasformatori e altri componenti",
+  "queda": "montare, provare e riparare impianti e apparecchi elettrici"
+ },
+ "5120": {
+  "n": "Cuoco",
+  "a": [
+   "cuoca",
+   "aiuto cuoco",
+   "cuoco di ristorante",
+   "cucina",
+   "pizzaiolo"
+  ],
+  "ia": "organizzare e coordinare gli aiutanti di cucina",
+  "robot": "condire e cucinare, con la ricetta o a occhio",
+  "queda": "usare griglie, friggitrici e piastre di grandi dimensioni"
+ },
+ "5411": {
+  "n": "Vigile del fuoco",
+  "a": [
+   "vigilessa del fuoco",
+   "pompiere",
+   "pompiera",
+   "vigili del fuoco",
+   "pompieri"
+  ],
+  "ia": "insegnare alla gente a prevenire gli incendi",
+  "robot": "pulire e tenere in ordine caserma, mezzi e attrezzature",
+  "queda": "dare primo soccorso e rianimare i feriti"
+ },
+ "7126": {
+  "n": "Idraulico",
+  "a": [
+   "idraulica",
+   "termoidraulico",
+   "tubista",
+   "impiantista"
+  ],
+  "ia": "capire dai disegni il percorso dei tubi e i materiali",
+  "robot": "misurare e segnare dove vanno tubi, attacchi e fori",
+  "queda": "unire tubi e raccordi: avvitare, incollare, saldare"
+ },
+ "7231": {
+  "n": "Meccanico",
+  "a": [
+   "meccanica",
+   "meccanico d'auto",
+   "autoriparatore",
+   "officina",
+   "meccatronico"
+  ],
+  "ia": "trovare i guasti di motore e componenti",
+  "robot": "provare l'auto su strada e testarla con gli strumenti",
+  "queda": "fare la manutenzione: cambio olio, ingrassaggio, messa a punto"
+ },
+ "5141": {
+  "n": "Parrucchiere",
+  "a": [
+   "parrucchiera",
+   "barbiere",
+   "hair stylist",
+   "acconciatore",
+   "coiffeur"
+  ],
+  "ia": "fissare appuntamenti e incassare",
+  "robot": "lavare, sciacquare, trattare e asciugare i capelli",
+  "queda": "tagliare i capelli secondo gusti, tipo di capello e viso"
+ },
+ "2636": {
+  "n": "Prete",
+  "a": [
+   "sacerdote",
+   "parroco",
+   "pastora",
+   "imam",
+   "rabbino"
+  ],
+  "ia": "organizzare campi, convegni e ritiri e parteciparvi",
+  "robot": "",
+  "queda": "tenere vive tradizioni sacre, pratiche e fede"
+ },
+ "7512": {
+  "n": "Panettiere",
+  "a": [
+   "panettiera",
+   "fornaio",
+   "fornaia",
+   "pasticcere",
+   "pasticcera"
+  ],
+  "ia": "controllare che gli ingredienti siano di qualità",
+  "robot": "stendere, impastare, tagliare e dare forma all'impasto",
+  "queda": "controllare igiene e sicurezza delle macchine, pulirle e curarle"
+ },
+ "2261": {
+  "n": "Dentista",
+  "a": [
+   "odontoiatra",
+   "studio dentistico",
+   "ortodontista"
+  ],
+  "ia": "coordinare igienisti, assistenti e altro personale",
+  "robot": "",
+  "queda": "usare trapano, strumenti manuali e ferri chirurgici"
+ },
+ "2250": {
+  "n": "Veterinario",
+  "a": [
+   "veterinaria",
+   "medico veterinario",
+   "dottore degli animali",
+   "clinica veterinaria"
+  ],
+  "ia": "dare consigli su salute, cibo, igiene e cura degli animali",
+  "robot": "",
+  "queda": "curare animali: farmaci, fratture, ferite e operazioni"
+ },
+ "5412": {
+  "n": "Poliziotto",
+  "a": [
+   "poliziotta",
+   "agente di polizia",
+   "polizia",
+   "carabiniere",
+   "vigile urbano"
+  ],
+  "ia": "dirigere il traffico e prendere il comando negli incidenti",
+  "robot": "osservare e segnalare persone sospette e pericoli in zona",
+  "queda": "pattugliare, fare multe e arrestare"
+ },
+ "7112": {
+  "n": "Muratore",
+  "a": [
+   "muratrice",
+   "muratura",
+   "operaio edile",
+   "edilizia",
+   "capomastro"
+  ],
+  "ia": "costruire muri, camini e forni in pietra e mattoni",
+  "robot": "stendere e lisciare la malta",
+  "queda": "togliere la malta in più e rifinire bene i giunti"
+ },
+ "7115": {
+  "n": "Falegname",
+  "a": [
+   "carpentiere",
+   "falegnameria",
+   "ebanista",
+   "serramentista"
+  ],
+  "ia": "costruire e riparare arredi in legno per treni, navi e aerei",
+  "robot": "tagliare e sagomare i materiali su misura",
+  "queda": "montare finestre, telai, pavimenti e finiture"
+ },
+ "7212": {
+  "n": "Saldatore",
+  "a": [
+   "saldatrice",
+   "saldatura",
+   "saldobrasatore",
+   "saldatore TIG",
+   "tagliatore di metalli"
+  ],
+  "ia": "sorvegliare la saldatura perché il pezzo non si deformi",
+  "robot": "saldare pezzi in ogni posizione, anche sopra la testa",
+  "queda": "riparare col cannello tubi e rivestimenti in piombo"
+ },
+ "7131": {
+  "n": "Imbianchino",
+  "a": [
+   "imbianchina",
+   "pittore edile",
+   "tinteggiatore",
+   "decoratore edile",
+   "verniciatore"
+  ],
+  "ia": "scegliere le vernici e mescolarle per ottenere il colore giusto",
+  "robot": "dare vernice e smalto con pennello, rullo o pistola",
+  "queda": "coprire con teli e nastro quello che non va sporcato"
+ },
+ "9111": {
+  "n": "Addetto alle pulizie",
+  "a": [
+   "addetta alle pulizie",
+   "colf",
+   "donna delle pulizie",
+   "domestica",
+   "cameriera ai piani"
+  ],
+  "ia": "fare la spesa e comprare il necessario per la casa",
+  "robot": "spazzare, lavare, incerare e lucidare i pavimenti",
+  "queda": "pulire stanze, corridoi, bagni, ascensori e scale"
+ },
+ "7511": {
+  "n": "Macellaio",
+  "a": [
+   "macellaia",
+   "macelleria",
+   "pescivendolo",
+   "pescivendola",
+   "norcino"
+  ],
+  "ia": "vendere carne e pesce: pesare, incartare, etichettare, incassare",
+  "robot": "tagliare, disossare, legare e macinare la carne",
+  "queda": "macellare gli animali"
+ },
+ "6111": {
+  "n": "Agricoltore",
+  "a": [
+   "agricoltrice",
+   "contadino",
+   "contadina",
+   "bracciante",
+   "coltivatore"
+  ],
+  "ia": "seguire il mercato e decidere cosa e quanto coltivare",
+  "robot": "raccogliere a mano frutta e verdura",
+  "queda": "preparare il terreno e spargere concime e letame"
+ },
+ "8331": {
+  "n": "Autista di autobus",
+  "a": [
+   "autista di bus",
+   "tranviere",
+   "conducente di autobus",
+   "autista di pullman",
+   "macchinista di tram"
+  ],
+  "ia": "regolare luci, riscaldamento e aria su bus e tram",
+  "robot": "guidare sulla linea rispettando orari e codice della strada",
+  "queda": "controllare mezzo, carburante, olio e acqua prima di partire"
+ },
+ "2342": {
+  "n": "Maestro d'asilo",
+  "a": [
+   "maestra d'asilo",
+   "educatrice",
+   "educatore",
+   "asilo nido",
+   "scuola dell'infanzia"
+  ],
+  "ia": "organizzare giochi che sviluppino movimento e socialità",
+  "robot": "dare ai bambini materiali per giocare e imparare",
+  "queda": "insegnare colori, numeri, lettere, igiene e a stare insieme"
+ },
+ "5164": {
+  "n": "Toelettatore",
+  "a": [
+   "toelettatrice",
+   "toelettatura",
+   "custode di animali",
+   "canile",
+   "dog sitter"
+  ],
+  "ia": "etichettare i farmaci e rifornire le scorte",
+  "robot": "pulire e disinfettare box, stalle e attrezzature",
+  "queda": "lavare, spazzolare e tosare gli animali, curare unghie e orecchie"
+ },
+ "2212": {
+  "n": "Chirurgo",
+  "a": [
+   "chirurga",
+   "medico specialista",
+   "ortopedico",
+   "ortopedica",
+   "chirurgia"
+  ],
+  "ia": "spiegare a pazienti e famiglie prevenzione e cure",
+  "robot": "",
+  "queda": "operare ossa, articolazioni e muscoli"
+ },
+ "2612": {
+  "n": "Giudice",
+  "a": [
+   "magistrato",
+   "magistrata",
+   "giudice di pace",
+   "tribunale"
+  ],
+  "ia": "studiare questioni legali e scriverne il parere",
+  "robot": "",
+  "queda": "presiedere processi e udienze"
+ },
+ "1111": {
+  "n": "Politico",
+  "a": [
+   "politica",
+   "deputato",
+   "deputata",
+   "senatore",
+   "sindaco"
+  ],
+  "ia": "definire e dirigere le politiche di Stato, regioni o comuni",
+  "robot": "",
+  "queda": "sedere in consigli e commissioni ufficiali"
+ },
+ "5132": {
+  "n": "Barista",
+  "a": [
+   "barman",
+   "barmaid",
+   "bartender",
+   "banconista"
+  ],
+  "ia": "prendere le ordinazioni delle bevande",
+  "robot": "preparare cocktail e altre bevande",
+  "queda": "attaccare i fusti e collegare le spine"
+ },
+ "5163": {
+  "n": "Impresario funebre",
+  "a": [
+   "impresaria funebre",
+   "becchino",
+   "pompe funebri",
+   "necroforo",
+   "onoranze funebri"
+  ],
+  "ia": "concordare con la famiglia necrologio, bara o urna e funerale",
+  "robot": "pulire i locali e gli spazi esterni dell'impresa",
+  "queda": "imbalsamare le salme"
+ },
+ "6222": {
+  "n": "Pescatore",
+  "a": [
+   "pescatrice",
+   "pesca",
+   "marinaio di peschereccio",
+   "cacciatore"
+  ],
+  "ia": "annotare pesca, meteo, mare, conti e costi",
+  "robot": "governare la barca e usare gli strumenti di navigazione",
+  "queda": "calare, ancorare o trainare reti e attrezzi"
+ },
+ "6113": {
+  "n": "Giardiniere",
+  "a": [
+   "giardiniera",
+   "vivaista",
+   "giardinaggio",
+   "manutentore del verde",
+   "floricoltore"
+  ],
+  "ia": "promuovere le piante, gestire acquisti e vendite e i registri",
+  "robot": "tagliare l'erba e rifinire i bordi",
+  "queda": "produrre piantine, bulbi e semi e far crescere le piante"
+ },
+ "9611": {
+  "n": "Netturbino",
+  "a": [
+   "netturbina",
+   "spazzino",
+   "operatore ecologico",
+   "raccolta rifiuti",
+   "nettezza urbana"
+  ],
+  "ia": "viaggiare sul camion dei rifiuti",
+  "robot": "guidare il camion dei rifiuti lungo il giro fisso",
+  "queda": "raccogliere rifiuti e riciclabili e caricarli sul camion"
+ },
+ "5142": {
+  "n": "Estetista",
+  "a": [
+   "centro estetico",
+   "estetica",
+   "truccatrice",
+   "truccatore"
+  ],
+  "ia": "gestire l'agenda dei trattamenti e incassare",
+  "robot": "esaminare la pelle con la lampada a lente",
+  "queda": "trattare la pelle del viso con peeling e maschere"
+ }
+}

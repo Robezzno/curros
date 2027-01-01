@@ -1,0 +1,263 @@
+{
+ "_por_que": "La tarea que salía por regla sonaba ajena al oficio (ventanilla de correos, filosofar, fiscal, decorados…). Se cambia por otra tarea real del mismo oficio en la OIT, la siguiente con sentido.",
+ "es": {
+  "4211": {
+   "queda": "cuadrar la caja con todos los movimientos del día"
+  },
+  "2111": {
+   "queda": "probar y poner a punto aparatos de medida y de uso médico"
+  },
+  "2633": {
+   "queda": "crear teorías para interpretar la historia y a las personas"
+  },
+  "4413": {
+   "ia": "comparar las pruebas con el original y corregir errores"
+  },
+  "2611": {
+   "queda": "defender a sus clientes ante el juez"
+  },
+  "7212": {
+   "queda": "unir piezas de metal a mano con soldadura blanda"
+  },
+  "3432": {
+   "queda": "negociar el diseño con clientes, proveedores y obra"
+  },
+  "3411": {
+   "queda": "investigar hechos y personas por encargo de un cliente"
+  }
+ },
+ "en": {
+  "4211": {
+   "queda": "squaring the cash drawer with every transaction"
+  },
+  "2111": {
+   "queda": "testing and setting up imaging and medical equipment"
+  },
+  "2633": {
+   "queda": "building theories to make sense of history and people"
+  },
+  "4413": {
+   "ia": "checking proofs against the original and fixing mistakes"
+  },
+  "2611": {
+   "queda": "arguing a client's case in court"
+  },
+  "7212": {
+   "queda": "joining metal parts by hand soldering"
+  },
+  "3432": {
+   "queda": "thrashing out the design with clients, suppliers and builders"
+  },
+  "3411": {
+   "queda": "looking into people and places on a client's behalf"
+  }
+ },
+ "pt": {
+  "4211": {
+   "queda": "bater o caixa com todas as movimentações do dia"
+  },
+  "2111": {
+   "queda": "testar e ajustar aparelhos de imagem e de uso médico"
+  },
+  "2633": {
+   "queda": "criar teorias para interpretar a história e as pessoas"
+  },
+  "4413": {
+   "ia": "comparar as provas com o original e corrigir erros"
+  },
+  "2611": {
+   "queda": "defender os clientes diante do juiz"
+  },
+  "7212": {
+   "queda": "unir peças de metal à mão com solda branda"
+  },
+  "3432": {
+   "queda": "negociar o projeto com clientes, fornecedores e obra"
+  },
+  "3411": {
+   "queda": "investigar fatos e pessoas a pedido de um cliente"
+  }
+ },
+ "fr": {
+  "4211": {
+   "queda": "faire concorder la caisse avec toutes les opérations"
+  },
+  "2111": {
+   "queda": "tester et régler les appareils d'imagerie et médicaux"
+  },
+  "2633": {
+   "queda": "bâtir des théories pour interpréter l'histoire et l'humain"
+  },
+  "4413": {
+   "ia": "comparer les épreuves à l'original et corriger les erreurs"
+  },
+  "2611": {
+   "queda": "défendre ses clients devant le juge"
+  },
+  "7212": {
+   "queda": "assembler des pièces métalliques par brasage à la main"
+  },
+  "3432": {
+   "queda": "négocier le projet avec clients, fournisseurs et chantier"
+  },
+  "3411": {
+   "queda": "enquêter sur des faits et des personnes pour un client"
+  }
+ },
+ "de": {
+  "4211": {
+   "queda": "die Kasse mit allen Buchungen abgleichen"
+  },
+  "2111": {
+   "queda": "Bildgebungs- und Medizingeräte prüfen und einstellen"
+  },
+  "2633": {
+   "queda": "Theorien entwickeln, die Geschichte und Menschen deuten"
+  },
+  "4413": {
+   "ia": "Druckfahnen mit dem Original vergleichen und korrigieren"
+  },
+  "2611": {
+   "queda": "Mandanten vor Gericht vertreten"
+  },
+  "7212": {
+   "queda": "Metallteile von Hand weichlöten"
+  },
+  "3432": {
+   "queda": "Entwürfe mit Kunden, Lieferanten und Baustelle abstimmen"
+  },
+  "3411": {
+   "queda": "im Auftrag von Mandanten Personen und Vorgänge prüfen"
+  }
+ },
+ "it": {
+  "4211": {
+   "queda": "far quadrare la cassa con tutti i movimenti"
+  },
+  "2111": {
+   "queda": "provare e mettere a punto apparecchi medici e di imaging"
+  },
+  "2633": {
+   "queda": "creare teorie per interpretare la storia e le persone"
+  },
+  "4413": {
+   "ia": "confrontare le bozze con l'originale e correggere gli errori"
+  },
+  "2611": {
+   "queda": "difendere i clienti davanti al giudice"
+  },
+  "7212": {
+   "queda": "unire pezzi di metallo a mano con la saldatura dolce"
+  },
+  "3432": {
+   "queda": "negoziare il progetto con clienti, fornitori e cantiere"
+  },
+  "3411": {
+   "queda": "indagare su fatti e persone per conto di un cliente"
+  }
+ },
+ "ru": {
+  "4211": {
+   "queda": "сводить кассу со всеми операциями за день"
+  },
+  "2111": {
+   "queda": "проверять и настраивать медицинские приборы"
+  },
+  "2633": {
+   "queda": "создавать теории, объясняющие историю и людей"
+  },
+  "4413": {
+   "ia": "сверять корректуру с оригиналом и исправлять ошибки"
+  },
+  "2611": {
+   "queda": "защищать клиентов в суде"
+  },
+  "7212": {
+   "queda": "паять металлические детали вручную"
+  },
+  "3432": {
+   "queda": "согласовывать проект с клиентом, поставщиками и стройкой"
+  },
+  "3411": {
+   "queda": "проверять факты и людей по поручению клиента"
+  }
+ },
+ "zh": {
+  "4211": {
+   "queda": "核对当天所有交易与现金"
+  },
+  "2111": {
+   "queda": "测试和调校成像与医疗设备"
+  },
+  "2633": {
+   "queda": "提出理论来解读历史与人"
+  },
+  "4413": {
+   "ia": "对照原稿校对清样并改错"
+  },
+  "2611": {
+   "queda": "在法庭上为当事人辩护"
+  },
+  "7212": {
+   "queda": "手工锡焊金属零件"
+  },
+  "3432": {
+   "queda": "与客户、供应商和施工方商定方案"
+  },
+  "3411": {
+   "queda": "受客户委托调查人和事"
+  }
+ },
+ "ja": {
+  "4211": {
+   "queda": "全取引と現金残高を照合する"
+  },
+  "2111": {
+   "queda": "画像装置や医療機器を試験・調整する"
+  },
+  "2633": {
+   "queda": "歴史と人間を読み解く理論をつくる"
+  },
+  "4413": {
+   "ia": "校正刷りを原稿と照合し誤りを直す"
+  },
+  "2611": {
+   "queda": "法廷で依頼人を弁護する"
+  },
+  "7212": {
+   "queda": "金属部品を手作業ではんだ付けする"
+  },
+  "3432": {
+   "queda": "顧客・業者・現場とデザインを詰める"
+  },
+  "3411": {
+   "queda": "依頼人のために人や事実を調べる"
+  }
+ },
+ "ar": {
+  "4211": {
+   "queda": "مطابقة الصندوق مع كل عمليات اليوم"
+  },
+  "2111": {
+   "queda": "اختبار أجهزة التصوير والأجهزة الطبية وضبطها"
+  },
+  "2633": {
+   "queda": "وضع نظريات لتفسير التاريخ والإنسان"
+  },
+  "4413": {
+   "ia": "مقارنة البروفات بالأصل وتصحيح الأخطاء"
+  },
+  "2611": {
+   "queda": "الدفاع عن موكليه أمام القاضي"
+  },
+  "7212": {
+   "queda": "لحام القطع المعدنية يدويًا بالقصدير"
+  },
+  "3432": {
+   "queda": "التفاوض على التصميم مع العملاء والموردين والورشة"
+  },
+  "3411": {
+   "queda": "التحري عن وقائع وأشخاص لصالح عميل"
+  }
+ }
+}

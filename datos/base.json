@@ -1,0 +1,2130 @@
+[
+ {
+  "c": "4132",
+  "soc": "43-9021.00",
+  "oit": "Data Entry Clerks",
+  "eeuu": "Data Entry Keyers",
+  "sector": "oficina",
+  "a23": 0.7,
+  "a25": 0.7,
+  "e": [
+   0,
+   0.1046,
+   0,
+   0
+  ],
+  "tarea_ia": "Entering numerical data, codes and text from source material into computer-compatible storage and processing devices",
+  "tarea_robot": "Store completed documents in appropriate locations.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Operating bookkeeping and calculating machines"
+ },
+ {
+  "c": "4131",
+  "soc": "43-9022.00",
+  "oit": "Typists and Word Processing Operators",
+  "eeuu": "Word Processors and Typists",
+  "sector": "oficina",
+  "a23": 0.77,
+  "a25": 0.65,
+  "e": [
+   0,
+   0.24,
+   0.04,
+   0
+  ],
+  "tarea_ia": "Checking completed work for proper spelling, grammar, punctuation and formatting",
+  "tarea_robot": "Perform other clerical duties, such as answering telephone, sorting and distributing mail, running errands or sending faxes.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Gathering and arranging the material to be typed, following instructions"
+ },
+ {
+  "c": "4311",
+  "soc": "43-3031.00",
+  "oit": "Accounting and Bookkeeping Clerks",
+  "eeuu": "Bookkeeping, Accounting, and Auditing Clerks",
+  "sector": "oficina",
+  "a23": 0.69,
+  "a25": 0.64,
+  "e": [
+   0,
+   0.0685,
+   0,
+   0
+  ],
+  "tarea_ia": "Calculating, preparing and issuing bills, invoices, account statements and other financial statements according to established procedures",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Checking figures, postings and documents for correct entry, mathematical accuracy and proper codes"
+ },
+ {
+  "c": "3311",
+  "soc": "41-3031.00",
+  "oit": "Securities and Finance Dealers and Brokers",
+  "eeuu": "Securities, Commodities, and Financial Services Sales Agents",
+  "sector": "dinero",
+  "a23": 0.67,
+  "a25": 0.63,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Recording and transmitting buy and sell orders for securities, stocks, bonds or other financial instruments and for foreign exchange for future or immediate delivery",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Advising on and participating in the negotiation of terms for, and organization of, loans and placement of stocks and bonds in the financial market to raise capital for customers"
+ },
+ {
+  "c": "2413",
+  "soc": "13-2051.00",
+  "oit": "Financial Analysts",
+  "eeuu": "Financial and Investment Analysts",
+  "sector": "dinero",
+  "a23": 0.59,
+  "a25": 0.62,
+  "e": [
+   0.0112,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Presenting oral and written reports on general economic trends, individual corporations, and entire industries",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Maintaining knowledge and staying abreast of developments in the fields of industrial technology, business, finance, and economic theory"
+ },
+ {
+  "c": "4313",
+  "soc": "43-3051.00",
+  "oit": "Payroll Clerks",
+  "eeuu": "Payroll and Timekeeping Clerks",
+  "sector": "oficina",
+  "a23": 0.62,
+  "a25": 0.61,
+  "e": [
+   0,
+   0.013,
+   0,
+   0
+  ],
+  "tarea_ia": "Verifying attendance, hours worked and pay adjustments, and posting information onto designated records",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Reviewing time sheets, work charts, wage computation and other information to detect and reconcile payroll discrepancies"
+ },
+ {
+  "c": "5244",
+  "soc": "41-9041.00",
+  "oit": "Contact Centre Salespersons",
+  "eeuu": "Telemarketers",
+  "sector": "ventas",
+  "a23": 0.69,
+  "a25": 0.61,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Arranging appointments for sales representatives",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Reporting competitor activities and issues raised by contacts for attention by managers"
+ },
+ {
+  "c": "2513",
+  "soc": "15-1254.00",
+  "oit": "Web and Multimedia Developers",
+  "eeuu": "Web Developers",
+  "sector": "tecnologia",
+  "a23": 0.32,
+  "a25": 0.6,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Designing, developing and integrating computer code with other specialised inputs, such as image files, audio files and scripting languages, to produce, maintain and support web sites",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Communicating with network specialists regarding web-related issues, such as security and hosting web sites, to control and enforce Internet and web server security, space allocation, user access, business continuity, web site backup and disaster recovery planning"
+ },
+ {
+  "c": "3312",
+  "soc": "13-2072.00",
+  "oit": "Credit and Loans Officers",
+  "eeuu": "Loan Officers",
+  "sector": "dinero",
+  "a23": 0.57,
+  "a25": 0.6,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Keeping records of payments, and preparing routine letters requesting payment for overdue accounts and forwarding these for legal action",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Interviewing applicants for personal, mortgage, student and business loans"
+ },
+ {
+  "c": "4110",
+  "soc": "43-9061.00",
+  "oit": "General Office Clerks",
+  "eeuu": "Office Clerks, General",
+  "sector": "oficina",
+  "a23": 0.68,
+  "a25": 0.6,
+  "e": [
+   0.0141,
+   0.3803,
+   0.0705,
+   0
+  ],
+  "tarea_ia": "Transcribing information onto computers, and proofreading and correcting copy",
+  "tarea_robot": "Maintain and update filing, inventory, mailing, and database systems, either manually or using a computer.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Sorting, opening and sending mail"
+ },
+ {
+  "c": "4416",
+  "soc": "43-4161.00",
+  "oit": "Personnel Clerks",
+  "eeuu": "Human Resources Assistants, Except Payroll and Timekeeping",
+  "sector": "oficina",
+  "a23": 0.71,
+  "a25": 0.6,
+  "e": [
+   0,
+   0.039,
+   0.013,
+   0
+  ],
+  "tarea_ia": "Sending out job applications and announcements of job openings and job examinations",
+  "tarea_robot": "Prepare and set up for new employee orientations.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Processing applications for employment and promotions and advising applicants of results"
+ },
+ {
+  "c": "2643",
+  "soc": "27-3091.00",
+  "oit": "Translators, Interpreters and Other Linguists",
+  "eeuu": "Interpreters and Translators",
+  "sector": "cultura",
+  "a23": 0.59,
+  "a25": 0.59,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Revising and correcting translated material",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Studying relationships between ancient parent languages and modern language groups, tracing the origin and evolution of words, grammar and language forms, and presenting findings"
+ },
+ {
+  "c": "4120",
+  "soc": "43-6014.00",
+  "oit": "Secretaries (general)",
+  "eeuu": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+  "sector": "oficina",
+  "a23": 0.64,
+  "a25": 0.58,
+  "e": [
+   0,
+   0.2161,
+   0,
+   0
+  ],
+  "tarea_ia": "Screening requests for meetings or appointments and helping to organize meetings",
+  "tarea_robot": "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Dealing with incoming or outgoing mail"
+ },
+ {
+  "c": "4211",
+  "soc": "43-3071.00",
+  "oit": "Bank Tellers and Related Clerks",
+  "eeuu": "Tellers",
+  "sector": "dinero",
+  "a23": 0.72,
+  "a25": 0.58,
+  "e": [
+   0,
+   0.0608,
+   0.5306,
+   0
+  ],
+  "tarea_ia": "Crediting and debiting clients' accounts",
+  "tarea_robot": "Receive checks and cash for deposit, verify amounts, and check accuracy of deposit slips.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Receiving mail, selling postage stamps and conducting other post office counter business such as bill payments, money transfers and related business"
+ },
+ {
+  "c": "4222",
+  "soc": "43-4051.00",
+  "oit": "Contact Centre Information Clerks",
+  "eeuu": "Customer Service Representatives",
+  "sector": "oficina",
+  "a23": 0.72,
+  "a25": 0.58,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Sending letters, information sheets and other documents to clients",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Advising clients of additional products or services"
+ },
+ {
+  "c": "2412",
+  "soc": "13-2052.00",
+  "oit": "Financial and Investment Advisers",
+  "eeuu": "Personal Financial Advisors",
+  "sector": "dinero",
+  "a23": 0.45,
+  "a25": 0.57,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Arranging to buy and sell stocks and bonds for clients",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Building and maintaining a client base"
+ },
+ {
+  "c": "2514",
+  "soc": "15-1251.00",
+  "oit": "Applications Programmers",
+  "eeuu": "Computer Programmers",
+  "sector": "tecnologia",
+  "a23": 0.62,
+  "a25": 0.57,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Writing and maintaining programme code outlined in instructions and specifications in accordance with quality accredited standards",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Identifying and communicating technical problems, processes and solutions"
+ },
+ {
+  "c": "2522",
+  "soc": "15-1244.00",
+  "oit": "Systems Aministrators",
+  "eeuu": "Network and Computer Systems Administrators",
+  "sector": "tecnologia",
+  "a23": 0.43,
+  "a25": 0.57,
+  "e": [
+   0.1341,
+   0.0366,
+   0,
+   0
+  ],
+  "tarea_ia": "Recommending changes to improve systems and network configurations, and determining hardware or software requirements related to such changes",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Diagnose, troubleshoot, and resolve hardware, software, or other network and system problems, and replace defective components when necessary."
+ },
+ {
+  "c": "4226",
+  "soc": "43-4171.00",
+  "oit": "Receptionists (general)",
+  "eeuu": "Receptionists and Information Clerks",
+  "sector": "oficina",
+  "a23": 0.64,
+  "a25": 0.57,
+  "e": [
+   0,
+   0.1111,
+   0.0556,
+   0
+  ],
+  "tarea_ia": "Making appointments for clients",
+  "tarea_robot": "Receive payment and record receipts for services.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Receiving and welcoming visitors, guests or clients"
+ },
+ {
+  "c": "2120",
+  "soc": "15-2041.00",
+  "oit": "Mathematicians, Actuaries and Statisticians",
+  "eeuu": "Statisticians",
+  "sector": "dinero",
+  "a23": 0.5,
+  "a25": 0.56,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Planning and organizing surveys and other statistical collections, and designing questionnaires",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Supervising the work of mathematical, actuarial and statistical assistants and statistical clerks"
+ },
+ {
+  "c": "4221",
+  "soc": "41-3041.00",
+  "oit": "Travel Consultants and Clerks",
+  "eeuu": "Travel Agents",
+  "sector": "ventas",
+  "a23": 0.74,
+  "a25": 0.56,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Making and confirming reservations for travel, tours and accommodation",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Verifying travel documentation and registering passengers and luggage at check-in and departure"
+ },
+ {
+  "c": "2431",
+  "soc": "13-1161.00",
+  "oit": "Advertising and Marketing Professionals",
+  "eeuu": "Market Research Analysts and Marketing Specialists",
+  "sector": "ventas",
+  "a23": 0.51,
+  "a25": 0.55,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Writing advertising copy and media scripts, and arranging television and film production and media placement",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Advising on all elements of marketing such as product mix, pricing, advertising and sales promotion, selling and distribution channels"
+ },
+ {
+  "c": "2622",
+  "soc": "25-4022.00",
+  "oit": "Librarians and Related Information Professionals",
+  "eeuu": "Librarians and Media Collections Specialists",
+  "sector": "cultura",
+  "a23": 0.65,
+  "a25": 0.55,
+  "e": [
+   0.0396,
+   0.0527,
+   0,
+   0
+  ],
+  "tarea_ia": "Performing manual, on-line and interactive media reference searches, making interlibrary loans and performing other functions to assist users in accessing library materials",
+  "tarea_robot": "Check books in and out of the library.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Managing library borrowing and interlibrary loan facilities and information networks"
+ },
+ {
+  "c": "2631",
+  "soc": "19-3011.00",
+  "oit": "Economists",
+  "eeuu": "Economists",
+  "sector": "dinero",
+  "a23": 0.54,
+  "a25": 0.55,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Analysing factors that determine labour force participation, employment, wages, unemployment and other labour market outcomes",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Conducting research on market conditions in local, regional or national areas to set sales and pricing levels for goods and services, to assess market potential and future trends and to develop business strategies"
+ },
+ {
+  "c": "2641",
+  "soc": "27-3043.00",
+  "oit": "Authors and Related Writers",
+  "eeuu": "Writers and Authors",
+  "sector": "cultura",
+  "a23": 0.68,
+  "a25": 0.55,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Selecting material for publication, checking style, grammar and accuracy of content, arranging for any necessary revisions and checks proof copies before printing",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Writing scripts and continuities and preparing programmes for stage, film, radio and television productions"
+ },
+ {
+  "c": "2112",
+  "soc": "19-2021.00",
+  "oit": "Meteorologists",
+  "eeuu": "Atmospheric and Space Scientists",
+  "sector": "saber",
+  "a23": 0.44,
+  "a25": 0.54,
+  "e": [
+   0,
+   0,
+   0.0125,
+   0
+  ],
+  "tarea_ia": "Studying data collected from meteorological stations, radar and satellite imagery and computer model output to plot and forecast weather conditions",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Conducting experiments in fog dispersal, cloud seeding, rain enhancement and other types of weather modification programmes"
+ },
+ {
+  "c": "2642",
+  "soc": "27-3023.00",
+  "oit": "Journalists",
+  "eeuu": "News Analysts, Reporters, and Journalists",
+  "sector": "cultura",
+  "a23": 0.55,
+  "a25": 0.54,
+  "e": [
+   0,
+   0,
+   0.0361,
+   0
+  ],
+  "tarea_ia": "Liaising with production staff in checking final proof copies immediately prior to printing",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Interviewing politicians and other public figures at press conferences and on other occasions, including individual interviews recorded for radio, television or webcast media"
+ },
+ {
+  "c": "2512",
+  "soc": "15-1252.00",
+  "oit": "Software Developers",
+  "eeuu": "Software Developers",
+  "sector": "tecnologia",
+  "a23": 0.34,
+  "a25": 0.53,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Developing and directing software testing and validation procedures",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Consulting with customers concerning maintenance of software system"
+ },
+ {
+  "c": "3321",
+  "soc": "41-3021.00",
+  "oit": "Insurance Representatives",
+  "eeuu": "Insurance Sales Agents",
+  "sector": "dinero",
+  "a23": 0.46,
+  "a25": 0.53,
+  "e": [
+   0,
+   0,
+   0,
+   0.012
+  ],
+  "tarea_ia": "Assisting clients to determine the type and level of coverage required, calculating premiums and establishing method of payment",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Negotiating and placing reinsurance contracts"
+ },
+ {
+  "c": "2411",
+  "soc": "13-2011.00",
+  "oit": "Accountants",
+  "eeuu": "Accountants and Auditors",
+  "sector": "oficina",
+  "a23": 0.52,
+  "a25": 0.51,
+  "e": [
+   0,
+   0,
+   0.012,
+   0
+  ],
+  "tarea_ia": "Preparing and certifying financial statements for presentation to management, shareholders and statutory or other bodies",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Conducting financial investigations in such matters as suspected fraud, insolvency and bankruptcy"
+ },
+ {
+  "c": "4413",
+  "soc": "43-9081.00",
+  "oit": "Coding, Proofreading and Related Clerks",
+  "eeuu": "Proofreaders and Copy Markers",
+  "sector": "cultura",
+  "a23": 0.65,
+  "a25": 0.51,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Converting information into codes and classifying information by codes for data-processing purposes",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Addressing circulars and envelopes by hand"
+ },
+ {
+  "c": "2166",
+  "soc": "27-1024.00",
+  "oit": "Graphic and Multimedia Designers",
+  "eeuu": "Graphic Designers",
+  "sector": "tecnologia",
+  "a23": 0.42,
+  "a25": 0.49,
+  "e": [
+   0,
+   0.0,
+   0,
+   0
+  ],
+  "tarea_ia": "Creating two-dimensional and three-dimensional images depicting objects in motion or illustrating a process, using computer animation or modelling programmes",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Negotiating design solutions with clients, management, sales and production staff"
+ },
+ {
+  "c": "3322",
+  "soc": "41-4012.00",
+  "oit": "Commercial Sales Representatives",
+  "eeuu": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "sector": "ventas",
+  "a23": 0.63,
+  "a25": 0.49,
+  "e": [
+   0,
+   0.05,
+   0.025,
+   0
+  ],
+  "tarea_ia": "Obtaining and updating knowledge of market conditions and of employer‚Äôs and competitors‚Äô goods and services",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Reporting customers‚Äô reactions and requirements to suppliers and manufacturers"
+ },
+ {
+  "c": "3332",
+  "soc": "13-1121.00",
+  "oit": "Conference and Event Planners",
+  "eeuu": "Meeting, Convention, and Event Planners",
+  "sector": "ventas",
+  "a23": 0.51,
+  "a25": 0.48,
+  "e": [
+   0.0349,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Organizing registration of participants",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Overseeing work by contractors and reporting on variations to work orders"
+ },
+ {
+  "c": "2621",
+  "soc": "25-4011.00",
+  "oit": "Archivists and Curators",
+  "eeuu": "Archivists",
+  "sector": "cultura",
+  "a23": 0.44,
+  "a25": 0.47,
+  "e": [
+   0.1818,
+   0.0779,
+   0,
+   0
+  ],
+  "tarea_ia": "Planning and implementing the computerized management of archives and electronic records",
+  "tarea_robot": "Preserve records, documents, and objects, copying records to film, videotape, audiotape, disk, or computer formats as necessary.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Organize archival records and develop classification systems to facilitate access to archival materials."
+ },
+ {
+  "c": "2633",
+  "soc": "19-3093.00",
+  "oit": "Philosophers, Historians and Political Scientists",
+  "eeuu": "Historians",
+  "sector": "cultura",
+  "a23": 0.41,
+  "a25": 0.47,
+  "e": [
+   0.0375,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Presenting findings and conclusions for publication or use by government, political parties or other organizations and interested persons",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Researching, mostly by reasoning, into the general causes, principles and meanings of the world, human actions, experience and existence, and interpreting and developing philosophical concepts and theories"
+ },
+ {
+  "c": "2656",
+  "soc": "27-3011.00",
+  "oit": "Announcers on Radio, Television and Other Media",
+  "eeuu": "Broadcast Announcers and Radio Disc Jockeys",
+  "sector": "cultura",
+  "a23": 0.55,
+  "a25": 0.47,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Studying background information in order to prepare for programmes or interviews",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Interviewing persons in public, especially on radio and television"
+ },
+ {
+  "c": "3512",
+  "soc": "15-1232.00",
+  "oit": "Information and Communications Technology User Support Technicians",
+  "eeuu": "Computer User Support Specialists",
+  "sector": "tecnologia",
+  "a23": 0.46,
+  "a25": 0.47,
+  "e": [
+   0,
+   0.1842,
+   0,
+   0
+  ],
+  "tarea_ia": "Consulting user guides, technical manuals and other documents to research and implement solutions",
+  "tarea_robot": "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Installing and performing minor repairs to hardware, software or peripheral equipment, following design or installation specifications"
+ },
+ {
+  "c": "2421",
+  "soc": "13-1111.00",
+  "oit": "Management and Organization Analysts",
+  "eeuu": "Management Analysts",
+  "sector": "oficina",
+  "a23": 0.43,
+  "a25": 0.46,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Assisting in implementing approved recommendations, issuing revised instructions and procedure manuals, and drafting other documentation",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Discussing current systems with staff and observing systems at all levels of organization"
+ },
+ {
+  "c": "2423",
+  "soc": "13-1071.00",
+  "oit": "Personnel and Careers Professionals",
+  "eeuu": "Human Resources Specialists",
+  "sector": "oficina",
+  "a23": 0.43,
+  "a25": 0.45,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Studying and analysing jobs performed in an establishment by various means, including interviews with workers, supervisors and management, and writing detailed position, job or occupation descriptions from information obtained",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Advising and working on the foregoing and other aspects of job and occupational analysis in such fields as personnel administration, workforce research and planning, training or occupational information and vocational guidance"
+ },
+ {
+  "c": "4212",
+  "soc": "39-3011.00",
+  "oit": "Bookmakers, Croupiers and Related Gaming Workers",
+  "eeuu": "Gambling Dealers",
+  "sector": "calle",
+  "a23": 0.52,
+  "a25": 0.45,
+  "e": [
+   0.1034,
+   0.5345,
+   0.1896,
+   0
+  ],
+  "tarea_ia": "Preparing and issuing lists of approximate odds",
+  "tarea_robot": "Conduct gambling games, such as dice, roulette, cards, or keno, following all applicable rules and regulations.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Start and control games and gaming equipment, and announce winning numbers or colors."
+ },
+ {
+  "c": "2432",
+  "soc": "27-3031.00",
+  "oit": "Public Relations Professionals",
+  "eeuu": "Public Relations Specialists",
+  "sector": "ventas",
+  "a23": 0.38,
+  "a25": 0.43,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Undertaking and commissioning public opinion research, analysing the findings and planning public relations and promotional campaigns",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Attending business, social and other functions to promote the organization"
+ },
+ {
+  "c": "5221",
+  "soc": "41-1011.00",
+  "oit": "Shopkeepers",
+  "eeuu": "First-Line Supervisors of Retail Sales Workers",
+  "sector": "ventas",
+  "a23": 0.61,
+  "a25": 0.43,
+  "e": [
+   0.1264,
+   0.046,
+   0.092,
+   0
+  ],
+  "tarea_ia": "Budgeting and maintaining records of stock levels and financial transactions",
+  "tarea_robot": "Inventory stock and reorder when inventory drops to a specified level.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Perform work activities of subordinates, such as cleaning and organizing shelves and displays and selling merchandise."
+ },
+ {
+  "c": "4412",
+  "soc": "43-5052.00",
+  "oit": "Mail Carriers and Sorting Clerks",
+  "eeuu": "Postal Service Mail Carriers",
+  "sector": "calle",
+  "a23": 0.48,
+  "a25": 0.41,
+  "e": [
+   0.0114,
+   0.7729,
+   0.1477,
+   0.0227
+  ],
+  "tarea_ia": "Providing delivery confirmation records when requested by the client",
+  "tarea_robot": "Deliver mail to residences and business establishments along specified routes by walking or driving, using a combination of satchels, carts, cars, and small trucks.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Sorting and delivering mail to private houses and businesses"
+ },
+ {
+  "c": "2131",
+  "soc": "19-1029.04",
+  "oit": "Biologists, Botanists, Zoologists and Related Professionals",
+  "eeuu": "Biologists",
+  "sector": "saber",
+  "a23": 0.35,
+  "a25": 0.4,
+  "e": [
+   0.0494,
+   0.1358,
+   0.1728,
+   0
+  ],
+  "tarea_ia": "Writing scientific papers and reports detailing research and any new findings which are then made available to the scientific community in scientific journals or at conferences for scrutiny and further debate",
+  "tarea_robot": "Collect and analyze biological data about relationships among and between organisms and their environment.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Gathering human, animal, insect and plant specimens and data, and studying their origin, development, chemical and physical form, structure, composition, and life and reproductive processes"
+ },
+ {
+  "c": "2634",
+  "soc": "19-3033.00",
+  "oit": "Psychologists",
+  "eeuu": "Clinical and Counseling Psychologists",
+  "sector": "salud",
+  "a23": 0.41,
+  "a25": 0.39,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Conducting surveys and research studies on job design, work groups, morale, motivation, supervision and management",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Maintaining required contacts, such as those with family members, educational authorities or employers, and recommending possible solutions to, and treatment of, problems"
+ },
+ {
+  "c": "3431",
+  "soc": "27-4021.00",
+  "oit": "Photographers",
+  "eeuu": "Photographers",
+  "sector": "cultura",
+  "a23": 0.35,
+  "a25": 0.39,
+  "e": [
+   0.2702,
+   0.2026,
+   0,
+   0
+  ],
+  "tarea_ia": "Operating scanners to transfer photographic images to computers",
+  "tarea_robot": "Take pictures of individuals, families, and small groups, either in studio or on location.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Use traditional or digital cameras, along with a variety of equipment, such as tripods, filters, and flash attachments."
+ },
+ {
+  "c": "5230",
+  "soc": "41-2011.00",
+  "oit": "Cashiers and Ticket Clerks",
+  "eeuu": "Cashiers",
+  "sector": "ventas",
+  "a23": 0.26,
+  "a25": 0.39,
+  "e": [
+   0.0526,
+   0.2982,
+   0.3507,
+   0
+  ],
+  "tarea_ia": "Issuing tickets for attendance at sporting and cultural events",
+  "tarea_robot": "Receive payment by cash, check, credit cards, vouchers, or automatic debits.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Wrapping and placing merchandise in bags"
+ },
+ {
+  "c": "2111",
+  "soc": "19-2012.00",
+  "oit": "Physicists and Astronomers",
+  "eeuu": "Physicists",
+  "sector": "saber",
+  "a23": 0.35,
+  "a25": 0.38,
+  "e": [
+   0,
+   0.1163,
+   0,
+   0
+  ],
+  "tarea_ia": "Evaluating results of investigations and experiments and expressing conclusions, mainly using mathematical techniques and models",
+  "tarea_robot": "Observe the structure and properties of matter, and the transformation and propagation of energy, using equipment such as masers, lasers, and telescopes, to explore and identify the basic principles governing these phenomena.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Ensuring the safe and effective delivery of radiation (ionising and non-ionising) to patients to achieve a diagnostic or therapeutic result as prescribed by a medical practitioner"
+ },
+ {
+  "c": "5223",
+  "soc": "41-2031.00",
+  "oit": "Shop Sales Assistants",
+  "eeuu": "Retail Salespersons",
+  "sector": "ventas",
+  "a23": 0.44,
+  "a25": 0.38,
+  "e": [
+   0.0323,
+   0.2744,
+   0.2258,
+   0
+  ],
+  "tarea_ia": "Selling goods and services, accepting payment by a variety of payment methods, preparing sales invoices and recording sales using cash registers",
+  "tarea_robot": "Compute sales prices, total purchases, and receive and process cash or credit payment.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Stacking and displaying goods for sale, and wrapping and packing goods sold"
+ },
+ {
+  "c": "1411",
+  "soc": "11-9081.00",
+  "oit": "Hotel Managers",
+  "eeuu": "Lodging Managers",
+  "sector": "ventas",
+  "a23": 0.4,
+  "a25": 0.37,
+  "e": [
+   0.0215,
+   0.0538,
+   0,
+   0
+  ],
+  "tarea_ia": "Providing guests with local tourism information, and arranging tours and transportation",
+  "tarea_robot": "Inspect guest rooms, public areas, and grounds for cleanliness and appearance.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Ensuring compliance with occupational health and safety regulations"
+ },
+ {
+  "c": "9621",
+  "soc": "43-5021.00",
+  "oit": "Messengers, Package Deliverers and Luggage Porters",
+  "eeuu": "Couriers and Messengers",
+  "sector": "calle",
+  "a23": 0.28,
+  "a25": 0.37,
+  "e": [
+   0,
+   0.2175,
+   0.6377,
+   0
+  ],
+  "tarea_ia": "Planning and following the most efficient route",
+  "tarea_robot": "Walk, ride bicycles, drive vehicles, or use public conveyances to reach destinations to deliver messages or materials.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Carrying and delivering luggage at hotels, stations, airports, and elsewhere"
+ },
+ {
+  "c": "5211",
+  "soc": "41-9091.00",
+  "oit": "Stall and Market Salespersons",
+  "eeuu": "Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",
+  "sector": "ventas",
+  "a23": 0.39,
+  "a25": 0.35,
+  "e": [
+   0,
+   0.1213,
+   0.4394,
+   0.1212
+  ],
+  "tarea_ia": "Keeping accounts and maintaining a record of stock levels",
+  "tarea_robot": "Circulate among potential customers or travel by foot, truck, automobile, or bicycle to deliver or sell merchandise or services.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Erecting and dismantling stalls and stands, and transporting, storing, loading and unloading goods for sale"
+ },
+ {
+  "c": "8322",
+  "soc": "53-3054.00",
+  "oit": "Car, Taxi and Van Drivers",
+  "eeuu": "Taxi Drivers",
+  "sector": "calle",
+  "a23": 0.24,
+  "a25": 0.28,
+  "e": [
+   0,
+   0.0706,
+   0.3177,
+   0.5059
+  ],
+  "tarea_ia": "Determining most appropriate route",
+  "tarea_robot": "Drive taxicabs or privately owned vehicles to transport passengers.",
+  "nivel_robot": "E3",
+  "tarea_queda": "Operating equipment to facilitate the loading and unloading of physically challenged passengers"
+ },
+ {
+  "c": "3411",
+  "soc": "23-2011.00",
+  "oit": "Legal and Related Associate Professionals",
+  "eeuu": "Paralegals and Legal Assistants",
+  "sector": "saber",
+  "a23": 0.39,
+  "a25": 0.39,
+  "e": [
+   0.0125,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Preparing documents relating to transfer of real estate, stocks or other matters requiring formal registration",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Investigating possible cases of theft of goods, money or information from business establishments and of other possible cases of unlawful behaviour by customers or employees"
+ },
+ {
+  "c": "2161",
+  "soc": "17-1011.00",
+  "oit": "Building Architects",
+  "eeuu": "Architects, Except Landscape and Naval",
+  "sector": "saber",
+  "a23": 0.39,
+  "a25": 0.37,
+  "e": [
+   0.0589,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Preparing project documentation, including sketches and scale drawings, and integrating structural, mechanical and aesthetic elements in final designs",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Monitoring construction or rehabilitation work to ensure compliance with specifications and quality standards"
+ },
+ {
+  "c": "2611",
+  "soc": "23-1011.00",
+  "oit": "Lawyers",
+  "eeuu": "Lawyers",
+  "sector": "saber",
+  "a23": 0.34,
+  "a25": 0.36,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Evaluating findings and develop strategies and arguments in preparation for presentation of cases",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Acting as prosecutor on behalf of the Government"
+ },
+ {
+  "c": "2310",
+  "soc": "25-1011.00",
+  "oit": "University and Higher Education Teachers",
+  "eeuu": "Business Teachers, Postsecondary",
+  "sector": "saber",
+  "a23": 0.32,
+  "a25": 0.37,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Administering, evaluating and marking examination papers and tests",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Preparing and delivering lectures and conducting tutorials, seminars and laboratory experiments"
+ },
+ {
+  "c": "2654",
+  "soc": "27-2012.00",
+  "oit": "Film, Stage and Related Directors and Producers",
+  "eeuu": "Producers and Directors",
+  "sector": "cultura",
+  "a23": 0.26,
+  "a25": 0.37,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Creating, planning, writing scripts for recording, videotaping and editing programmes",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Directing all aspects of dramatic productions on stage, television, radio or in motion pictures, including choice of actors, and final decisions concerning costumes, set designs, sound or lighting effects"
+ },
+ {
+  "c": "3422",
+  "soc": "27-2022.00",
+  "oit": "Sports Coaches, Instructors and Officials",
+  "eeuu": "Coaches and Scouts",
+  "sector": "salud",
+  "a23": 0.36,
+  "a25": 0.37,
+  "e": [
+   0.1621,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Compiling scores and other athletic records",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Serve as organizer, leader, instructor, or referee for outdoor and indoor games, such as volleyball, football, and soccer."
+ },
+ {
+  "c": "3432",
+  "soc": "27-1025.00",
+  "oit": "Interior Designers and Decorators",
+  "eeuu": "Interior Designers",
+  "sector": "cultura",
+  "a23": 0.38,
+  "a25": 0.37,
+  "e": [
+   0,
+   0.0533,
+   0,
+   0
+  ],
+  "tarea_ia": "Preparing sketches, diagrams, illustrations and plans to communicate design concepts",
+  "tarea_robot": "Inspect construction work on site to ensure its adherence to the design plans.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Designing and painting stage scenery"
+ },
+ {
+  "c": "3334",
+  "soc": "41-9022.00",
+  "oit": "Real Estate Agents and Property Managers",
+  "eeuu": "Real Estate Sales Agents",
+  "sector": "dinero",
+  "a23": 0.38,
+  "a25": 0.35,
+  "e": [
+   0.0411,
+   0.0274,
+   0,
+   0
+  ],
+  "tarea_ia": "Drawing up leasing and sale agreements and estimating costs",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Ensuring the availability of workers to perform maintenance of the properties"
+ },
+ {
+  "c": "2262",
+  "soc": "29-1051.00",
+  "oit": "Pharmacists",
+  "eeuu": "Pharmacists",
+  "sector": "salud",
+  "a23": 0.33,
+  "a25": 0.33,
+  "e": [
+   0,
+   0.0625,
+   0.125,
+   0
+  ],
+  "tarea_ia": "Providing information and advice to prescribers and clients regarding drug interactions, incompatibility and contraindications, side effects, dosage and proper medication storage",
+  "tarea_robot": "Compound and dispense medications as prescribed by doctors and dentists, by calculating, weighing, measuring, and mixing ingredients, or oversee these activities.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Storing and preserving vaccines, serums and other drugs subject to deterioration"
+ },
+ {
+  "c": "5113",
+  "soc": "39-7011.00",
+  "oit": "Travel Guides",
+  "eeuu": "Tour Guides and Escorts",
+  "sector": "ventas",
+  "a23": 0.41,
+  "a25": 0.32,
+  "e": [
+   0.0344,
+   0.0345,
+   0.3103,
+   0
+  ],
+  "tarea_ia": "Describing and providing information on points of interest and exhibits and responding to questions",
+  "tarea_robot": "Escort individuals or groups on cruises, sightseeing tours, or through places of interest, such as industrial establishments, public buildings, or art galleries.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Providing for physical safety of groups, and performing activities such as providing first aid and directing emergency evacuations"
+ },
+ {
+  "c": "3154",
+  "soc": "53-2021.00",
+  "oit": "Air Traffic Controllers",
+  "eeuu": "Air Traffic Controllers",
+  "sector": "calle",
+  "a23": 0.3,
+  "a25": 0.31,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Informing flight crew and operations staff about weather conditions, operational facilities, flight plans and air traffic",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Initiating and organizing emergency, search and rescue services and procedures"
+ },
+ {
+  "c": "2655",
+  "soc": "27-2011.00",
+  "oit": "Actors",
+  "eeuu": "Actors",
+  "sector": "cultura",
+  "a23": 0.31,
+  "a25": 0.31,
+  "e": [
+   0.7097,
+   0.0484,
+   0,
+   0
+  ],
+  "tarea_ia": "Reading scripts and undertaking research to gain understanding of parts, themes and characteristics",
+  "tarea_robot": "Sing or dance during dramatic or comedic performances.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Study and rehearse roles from scripts to interpret, learn and memorize lines, stunts, and cues as directed."
+ },
+ {
+  "c": "2635",
+  "soc": "21-1021.00",
+  "oit": "Social Work and Counselling Professionals",
+  "eeuu": "Child, Family, and School Social Workers",
+  "sector": "saber",
+  "a23": 0.29,
+  "a25": 0.28,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Compiling case records or reports for courts and other legal proceedings",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Investigating cases of abuse or neglect and taking action to protect children and other at risk persons"
+ },
+ {
+  "c": "2264",
+  "soc": "29-1123.00",
+  "oit": "Physiotherapists",
+  "eeuu": "Physical Therapists",
+  "sector": "salud",
+  "a23": 0.17,
+  "a25": 0.28,
+  "e": [
+   0.5332,
+   0.1067,
+   0,
+   0
+  ],
+  "tarea_ia": "Recording information on patients' health status and responses to treatment in medical records-keeping systems, and sharing information with other health professionals as required to ensure continuing and comprehensive care",
+  "tarea_robot": "Administer manual exercises, massage, or traction to help relieve pain, increase patient strength, or decrease or prevent deformity or crippling.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Plan, prepare, or carry out individually designed programs of physical treatment to maintain, improve, or restore physical functioning, alleviate pain, or prevent physical dysfunction in patients."
+ },
+ {
+  "c": "5131",
+  "soc": "35-3031.00",
+  "oit": "Waiters",
+  "eeuu": "Waiters and Waitresses",
+  "sector": "manos",
+  "a23": 0.32,
+  "a25": 0.28,
+  "e": [
+   0.0364,
+   0.5455,
+   0.0364,
+   0
+  ],
+  "tarea_ia": "Presenting bills, accepting payment and operating point of sales machines and cash registers",
+  "tarea_robot": "Serve food or beverages to patrons, and prepare or serve specialty dishes at tables as required.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Clearing tables and returning dishes and cutlery to kitchen"
+ },
+ {
+  "c": "8332",
+  "soc": "53-3032.00",
+  "oit": "Heavy Truck and Lorry Drivers",
+  "eeuu": "Heavy and Tractor-Trailer Truck Drivers",
+  "sector": "calle",
+  "a23": 0.23,
+  "a25": 0.24,
+  "e": [
+   0.0784,
+   0.0686,
+   0.7059,
+   0.0098
+  ],
+  "tarea_ia": "Determining the most appropriate routes",
+  "tarea_robot": "Drive trucks with capacities greater than 13 tons, including tractor-trailer combinations, to transport and deliver products, livestock, or other materials.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Assisting with or carrying out loading or unloading operations, using various lifting or tipping devices"
+ },
+ {
+  "c": "2265",
+  "soc": "29-1031.00",
+  "oit": "Dieticians and Nutritionists",
+  "eeuu": "Dietitians and Nutritionists",
+  "sector": "salud",
+  "a23": 0.39,
+  "a25": 0.41,
+  "e": [
+   0.013,
+   0.078,
+   0,
+   0
+  ],
+  "tarea_ia": "Conducting research on nutrition and disseminating the findings at scientific conferences and in other settings",
+  "tarea_robot": "Monitor food service operations to ensure conformance to nutritional, safety, sanitation and quality standards.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Instructing individuals, families and communities on nutrition, the planning of diets and preparation of food to maximize health benefits and reduce potential risks to health"
+ },
+ {
+  "c": "1120",
+  "soc": "11-1011.00",
+  "oit": "Managing Directors and Chief Executives",
+  "eeuu": "Chief Executives",
+  "sector": "oficina",
+  "a23": 0.3,
+  "a25": 0.38,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Monitoring and evaluating performance of the organization or enterprise against established objectives and policies",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Providing overall leadership and management to the enterprise or organization"
+ },
+ {
+  "c": "2163",
+  "soc": "27-1022.00",
+  "oit": "Product and Garment Designers",
+  "eeuu": "Fashion Designers",
+  "sector": "cultura",
+  "a23": 0.38,
+  "a25": 0.35,
+  "e": [
+   0.2099,
+   0.0494,
+   0,
+   0
+  ],
+  "tarea_ia": "Detailing and documenting the selected design for production",
+  "tarea_robot": "Draw patterns for articles designed, cut patterns, and cut material according to patterns, using measuring instruments and scissors.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Examine sample garments on and off models, modifying designs to achieve desired effects."
+ },
+ {
+  "c": "2330",
+  "soc": "25-2031.00",
+  "oit": "Secondary Education Teachers",
+  "eeuu": "Secondary School Teachers, Except Special and Career/Technical Education",
+  "sector": "saber",
+  "a23": 0.33,
+  "a25": 0.3,
+  "e": [
+   0.0408,
+   0.0714,
+   0,
+   0
+  ],
+  "tarea_ia": "Designing and modifying curricula and preparing educational courses of study in accordance with curriculum guidelines",
+  "tarea_robot": "Prepare materials and classrooms for class activities.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Establishing and enforcing rules for behaviour and procedures for maintaining order among students"
+ },
+ {
+  "c": "2341",
+  "soc": "25-2021.00",
+  "oit": "Primary School Teachers",
+  "eeuu": "Elementary School Teachers, Except Special Education",
+  "sector": "saber",
+  "a23": 0.32,
+  "a25": 0.26,
+  "e": [
+   0.0652,
+   0.087,
+   0,
+   0
+  ],
+  "tarea_ia": "Preparing daily and longer term lesson plans in accordance with curriculum guidelines",
+  "tarea_robot": "Prepare materials and classrooms for class activities.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Maintaining discipline and good working habits in the classroom"
+ },
+ {
+  "c": "2211",
+  "soc": "29-1215.00",
+  "oit": "Generalist Medical Practitioners",
+  "eeuu": "Family Medicine Physicians",
+  "sector": "salud",
+  "a23": 0.31,
+  "a25": 0.29,
+  "e": [
+   0.3402,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Conducting research in human health and medical services and disseminating the findings such as through scientific reports",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Prescribe or administer treatment, therapy, medication, vaccination, and other specialized medical care to treat or prevent illness, disease, or injury."
+ },
+ {
+  "c": "2652",
+  "soc": "27-2042.00",
+  "oit": "Musicians, Singers and Composers",
+  "eeuu": "Musicians and Singers",
+  "sector": "cultura",
+  "a23": 0.38,
+  "a25": 0.28,
+  "e": [
+   0.4813,
+   0.1481,
+   0.0185,
+   0
+  ],
+  "tarea_ia": "Translating ideas and concepts into standard musical signs and symbols for reproduction and performance",
+  "tarea_robot": "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings."
+ },
+ {
+  "c": "3153",
+  "soc": "53-2011.00",
+  "oit": "Aircraft Pilots and Related Associate Professionals",
+  "eeuu": "Airline Pilots, Copilots, and Flight Engineers",
+  "sector": "calle",
+  "a23": 0.24,
+  "a25": 0.27,
+  "e": [
+   0.3076,
+   0.0192,
+   0.2501,
+   0
+  ],
+  "tarea_ia": "Preparing and submitting flight plan or examining standard flight plan",
+  "tarea_robot": "Steer aircraft along planned routes, using autopilot and flight management computers.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Start engines, operate controls, and pilot airplanes to transport passengers, mail, or freight, adhering to flight plans, regulations, and procedures."
+ },
+ {
+  "c": "2221",
+  "soc": "29-1141.00",
+  "oit": "Nursing Professionals",
+  "eeuu": "Registered Nurses",
+  "sector": "salud",
+  "a23": 0.25,
+  "a25": 0.25,
+  "e": [
+   0.4247,
+   0.0137,
+   0,
+   0
+  ],
+  "tarea_ia": "Conducting research on nursing practices and procedures and disseminating findings such as through scientific papers and reports",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Administer medications to patients and monitor patients for reactions or side effects."
+ },
+ {
+  "c": "3434",
+  "soc": "35-1011.00",
+  "oit": "Chefs",
+  "eeuu": "Chefs and Head Cooks",
+  "sector": "manos",
+  "a23": 0.26,
+  "a25": 0.25,
+  "e": [
+   0.3657,
+   0.0968,
+   0,
+   0
+  ],
+  "tarea_ia": "Planning and developing recipes and menus, estimating food and labour costs, and ordering food supplies",
+  "tarea_robot": "Check the quality of raw or cooked food products to ensure that standards are met.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Prepare and cook foods of all types, either on a regular basis or for special guests or functions."
+ },
+ {
+  "c": "5414",
+  "soc": "33-9032.00",
+  "oit": "Security Guards",
+  "eeuu": "Security Guards",
+  "sector": "calle",
+  "a23": 0.17,
+  "a25": 0.2,
+  "e": [
+   0.05,
+   0.1,
+   0.4625,
+   0
+  ],
+  "tarea_ia": "Controlling access to establishments, monitoring and authorizing the entrance or departure of employees and visitors, checking identification and issuing security passes",
+  "tarea_robot": "Patrol industrial or commercial premises to prevent and detect signs of intrusion and ensure security of doors, windows, and gates.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Circulating among visitors, patrons, or employees to preserve order, protect property from theft or vandalism and enforce the regulations of the establishment"
+ },
+ {
+  "c": "2651",
+  "soc": "27-1013.00",
+  "oit": "Visual Artists",
+  "eeuu": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+  "sector": "cultura",
+  "a23": 0.24,
+  "a25": 0.21,
+  "e": [
+   0.0548,
+   0.5343,
+   0.0411,
+   0
+  ],
+  "tarea_ia": "Creating cartoons to depict persons and events, often in caricature",
+  "tarea_robot": "Use materials such as pens and ink, watercolors, charcoal, oil, or computer software to create artwork.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Creating representational or abstract three-dimensional or relief forms by shaping, carving and working and combining materials such as, wood, stone, clay, metal, ice or paper"
+ },
+ {
+  "c": "7411",
+  "soc": "47-2111.00",
+  "oit": "Building and Related Electricians",
+  "eeuu": "Electricians",
+  "sector": "manos",
+  "a23": 0.18,
+  "a25": 0.19,
+  "e": [
+   0.421,
+   0.3289,
+   0,
+   0
+  ],
+  "tarea_ia": "Examining blueprints, wiring diagrams and specifications to determine sequences and methods of operation",
+  "tarea_robot": "Connect wires to circuit breakers, transformers, or other components.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Assemble, install, test, or maintain electrical or electronic wiring, equipment, appliances, apparatus, or fixtures, using hand tools or power tools."
+ },
+ {
+  "c": "5120",
+  "soc": "35-2014.00",
+  "oit": "Cooks",
+  "eeuu": "Cooks, Restaurant",
+  "sector": "manos",
+  "a23": 0.19,
+  "a25": 0.18,
+  "e": [
+   0.0267,
+   0.8932,
+   0,
+   0
+  ],
+  "tarea_ia": "Planning, supervising and coordinating the work of kitchen helpers",
+  "tarea_robot": "Season and cook food according to recipes or personal judgment and experience.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Operating large-volume cooking equipment such as grills, deep-fat fryers or griddles"
+ },
+ {
+  "c": "5411",
+  "soc": "33-2011.00",
+  "oit": "Fire Fighters",
+  "eeuu": "Firefighters",
+  "sector": "calle",
+  "a23": 0.21,
+  "a25": 0.18,
+  "e": [
+   0.6286,
+   0.2287,
+   0.0143,
+   0
+  ],
+  "tarea_ia": "Informing the public about fire prevention",
+  "tarea_robot": "Clean and maintain fire stations and fire fighting equipment and apparatus.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Administer first aid and cardiopulmonary resuscitation to injured persons or provide emergency medical care such as basic or advanced life support."
+ },
+ {
+  "c": "7126",
+  "soc": "47-2152.00",
+  "oit": "Plumbers and Pipe Fitters",
+  "eeuu": "Plumbers, Pipefitters, and Steamfitters",
+  "sector": "manos",
+  "a23": 0.16,
+  "a25": 0.18,
+  "e": [
+   0.4147,
+   0.3416,
+   0.0122,
+   0.0488
+  ],
+  "tarea_ia": "Examining blueprints, drawings and specifications to determine the layout of plumbing and ventilation systems and materials required",
+  "tarea_robot": "Locate and mark the position of pipe installations, connections, passage holes, or fixtures in structures, using measuring instruments such as rulers or levels.",
+  "nivel_robot": "E3",
+  "tarea_queda": "Assemble pipe sections, tubing, or fittings, using couplings, clamps, screws, bolts, cement, plastic solvent, caulking, or soldering, brazing, or welding equipment."
+ },
+ {
+  "c": "7231",
+  "soc": "49-3023.00",
+  "oit": "Motor Vehicle Mechanics and Repairers",
+  "eeuu": "Automotive Service Technicians and Mechanics",
+  "sector": "manos",
+  "a23": 0.14,
+  "a25": 0.18,
+  "e": [
+   0.6078,
+   0.2405,
+   0,
+   0
+  ],
+  "tarea_ia": "Detecting and diagnosing faults in engines and parts",
+  "tarea_robot": "Test drive vehicles and test components and systems, using equipment such as infrared engine analyzers, compression gauges, and computerized diagnostic devices.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Perform routine and scheduled maintenance services, such as oil changes, lubrications, and tune-ups."
+ },
+ {
+  "c": "5141",
+  "soc": "39-5012.00",
+  "oit": "Hairdressers",
+  "eeuu": "Hairdressers, Hairstylists, and Cosmetologists",
+  "sector": "salud",
+  "a23": 0.22,
+  "a25": 0.17,
+  "e": [
+   0.6215,
+   0.091,
+   0.1365,
+   0
+  ],
+  "tarea_ia": "Arranging appointments and collecting payments",
+  "tarea_robot": "Shampoo, rinse, condition, and dry hair and scalp or hairpieces with water, liquid soap, or other solutions.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Cut, trim and shape hair or hairpieces, based on customers' instructions, hair type, and facial features, using clippers, scissors, trimmers and razors."
+ },
+ {
+  "c": "2636",
+  "soc": "21-2011.00",
+  "oit": "Religious Professionals",
+  "eeuu": "Clergy",
+  "sector": "saber",
+  "a23": 0.22,
+  "a25": 0.17,
+  "e": [
+   0.0309,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Scheduling and participating in special events such as camps, conferences, seminars, and retreats",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Perpetuating sacred traditions, practices and beliefs"
+ },
+ {
+  "c": "7512",
+  "soc": "51-3011.00",
+  "oit": "Bakers, Pastry-cooks and Confectionery Makers",
+  "eeuu": "Bakers",
+  "sector": "manos",
+  "a23": 0.14,
+  "a25": 0.17,
+  "e": [
+   0.1216,
+   0.7837,
+   0.0405,
+   0
+  ],
+  "tarea_ia": "Checking the quality of raw materials to ensure that standards and specifications are met",
+  "tarea_robot": "Roll, knead, cut, or shape dough to form sweet rolls, pie crusts, tarts, cookies, or other products.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Check equipment to ensure that it meets health and safety regulations, and perform maintenance or cleaning, as necessary."
+ },
+ {
+  "c": "2261",
+  "soc": "29-1021.00",
+  "oit": "Dentists",
+  "eeuu": "Dentists, General",
+  "sector": "salud",
+  "a23": 0.21,
+  "a25": 0.15,
+  "e": [
+   0.7273,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Supervising dental hygienists, dental assistants and other staff",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Use dental air turbines, hand instruments, dental appliances, or surgical implements."
+ },
+ {
+  "c": "2250",
+  "soc": "29-1131.00",
+  "oit": "Veterinarians",
+  "eeuu": "Veterinarians",
+  "sector": "salud",
+  "a23": 0.18,
+  "a25": 0.14,
+  "e": [
+   0.6888,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Advising clients on health, nutrition and feeding, hygiene, breeding and care of animals",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Treat sick or injured animals by prescribing medication, setting bones, dressing wounds, or performing surgery."
+ },
+ {
+  "c": "5412",
+  "soc": "33-3051.00",
+  "oit": "Police Officers",
+  "eeuu": "Police and Sheriff's Patrol Officers",
+  "sector": "calle",
+  "a23": 0.15,
+  "a25": 0.14,
+  "e": [
+   0.5884,
+   0.0118,
+   0.0588,
+   0
+  ],
+  "tarea_ia": "Directing traffic and assuming authority in the event of accidents",
+  "tarea_robot": "Monitor, note, report, and investigate suspicious persons and situations, safety hazards, and unusual or illegal activity in patrol area.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Drive vehicles or patrol specific areas to detect law violators, issue citations, and make arrests."
+ },
+ {
+  "c": "7112",
+  "soc": "47-2021.00",
+  "oit": "Bricklayers and Related Workers",
+  "eeuu": "Brickmasons and Blockmasons",
+  "sector": "manos",
+  "a23": 0.1,
+  "a25": 0.09,
+  "e": [
+   0.0972,
+   0.514,
+   0.1389,
+   0.2084
+  ],
+  "tarea_ia": "Laying stone, brick and similar building blocks to construct or repair walls, partitions, fireplaces and other structures such as smokestacks, furnaces, converters, kilns and ovens, piers and abutments",
+  "tarea_robot": "Apply and smooth mortar or other mixture over work surface.",
+  "nivel_robot": "E3",
+  "tarea_queda": "Remove excess mortar with trowels and hand tools, and finish mortar joints with jointing tools, for a sealed, uniform appearance."
+ },
+ {
+  "c": "7115",
+  "soc": "47-2031.00",
+  "oit": "Carpenters and Joiners",
+  "eeuu": "Carpenters",
+  "sector": "manos",
+  "a23": 0.13,
+  "a25": 0.13,
+  "e": [
+   0.1952,
+   0.671,
+   0.0122,
+   0
+  ],
+  "tarea_ia": "Constructing, assembling, altering and repairing wooden fixtures and fittings in train coaches, aircraft, ships, boats, floats and other vehicles",
+  "tarea_robot": "Shape or cut materials to specified measurements, using hand tools, machines, or power saws.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Install structures or fixtures, such as windows, frames, floorings, trim, or hardware, using carpenters' hand or power tools."
+ },
+ {
+  "c": "7212",
+  "soc": "51-4121.00",
+  "oit": "Welders and Flame Cutters",
+  "eeuu": "Welders, Cutters, Solderers, and Brazers",
+  "sector": "manos",
+  "a23": 0.11,
+  "a25": 0.13,
+  "e": [
+   0.0247,
+   0.839,
+   0.0616,
+   0
+  ],
+  "tarea_ia": "Monitoring the fitting, burning, and welding processes to avoid overheating of parts or warping, shrinking, distortion or expansion of material",
+  "tarea_robot": "Weld components in flat, vertical, or overhead positions.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Using blowtorch to make and repair lead linings, pipes, floors and other lead fixtures"
+ },
+ {
+  "c": "7131",
+  "soc": "47-2141.00",
+  "oit": "Painters and Related Workers",
+  "eeuu": "Painters, Construction and Maintenance",
+  "sector": "manos",
+  "a23": 0.12,
+  "a25": 0.13,
+  "e": [
+   0.2429,
+   0.6429,
+   0.0143,
+   0
+  ],
+  "tarea_ia": "Selecting and preparing paints to required colours by mixing pigments and additives",
+  "tarea_robot": "Apply paint, stain, varnish, enamel, or other finishes to equipment, buildings, bridges, or other structures, using brushes, spray guns, or rollers.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Cover surfaces with dropcloths or masking tape and paper to protect surfaces during painting."
+ },
+ {
+  "c": "9111",
+  "soc": "37-2012.00",
+  "oit": "Domestic Cleaners and Helpers",
+  "eeuu": "Maids and Housekeeping Cleaners",
+  "sector": "manos",
+  "a23": 0.14,
+  "a25": 0.14,
+  "e": [
+   0.3692,
+   0.3694,
+   0.2307,
+   0
+  ],
+  "tarea_ia": "Purchasing food and various other household supplies",
+  "tarea_robot": "Sweep, scrub, wax, or polish floors, using brooms, mops, or powered scrubbing and waxing machines.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Clean rooms, hallways, lobbies, lounges, restrooms, corridors, elevators, stairways, locker rooms, and other work areas so that health standards are met."
+ },
+ {
+  "c": "7511",
+  "soc": "51-3021.00",
+  "oit": "Butchers, Fishmongers and Related Food Preparers",
+  "eeuu": "Butchers and Meat Cutters",
+  "sector": "manos",
+  "a23": 0.14,
+  "a25": 0.13,
+  "e": [
+   0,
+   0.92,
+   0,
+   0
+  ],
+  "tarea_ia": "Selling meat or fish to customers, including wrapping, weighing and labelling products, and receiving payment",
+  "tarea_robot": "Cut, trim, bone, tie, and grind meats, such as beef, pork, poultry, and fish, to prepare in cooking form.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Slaughtering animals"
+ },
+ {
+  "c": "6111",
+  "soc": "45-2092.00",
+  "oit": "Field Crop and Vegetable Growers",
+  "eeuu": "Farmworkers and Laborers, Crop, Nursery, and Greenhouse",
+  "sector": "manos",
+  "a23": 0.17,
+  "a25": 0.18,
+  "e": [
+   0.1236,
+   0.5393,
+   0.2246,
+   0.0562
+  ],
+  "tarea_ia": "Monitoring market activity and conditions, determining types and quantities of crops to be grown, and planning and coordinating production accordingly",
+  "tarea_robot": "Harvest fruits and vegetables by hand.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Preparing soil by hand or machine, and spreading fertilizers and manure"
+ },
+ {
+  "c": "8331",
+  "soc": "53-3052.00",
+  "oit": "Bus and Tram Drivers",
+  "eeuu": "Bus Drivers, Transit and Intercity",
+  "sector": "calle",
+  "a23": 0.2,
+  "a25": 0.18,
+  "e": [
+   0.0875,
+   0.05,
+   0.725,
+   0.0125
+  ],
+  "tarea_ia": "Controlling lighting, heating and ventilation on buses and trams",
+  "tarea_robot": "Drive vehicles over specified routes or to specified destinations according to time schedules, complying with traffic regulations to ensure that passengers have a smooth and safe ride.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Inspect vehicles and check gas, oil, and water levels prior to departure."
+ },
+ {
+  "c": "2342",
+  "soc": "25-2011.00",
+  "oit": "Early Childhood Educators",
+  "eeuu": "Preschool Teachers, Except Special Education",
+  "sector": "saber",
+  "a23": 0.17,
+  "a25": 0.21,
+  "e": [
+   0.4384,
+   0.1781,
+   0,
+   0
+  ],
+  "tarea_ia": "Planning and organizing individual and group activities designed to facilitate the development of children's motor skills, cooperative and social skills, confidence and understanding",
+  "tarea_robot": "Provide a variety of materials and resources for children to explore, manipulate, and use, both in learning activities and in imaginative play.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Teach basic skills, such as color, shape, number and letter recognition, personal hygiene, and social skills."
+ },
+ {
+  "c": "5164",
+  "soc": "39-2021.00",
+  "oit": "Pet Groomers and Animal Care Workers",
+  "eeuu": "Animal Caretakers",
+  "sector": "salud",
+  "a23": 0.16,
+  "a25": 0.14,
+  "e": [
+   0.2818,
+   0.5635,
+   0.0141,
+   0
+  ],
+  "tarea_ia": "Labelling drugs, chemicals and other pharmaceutical preparations and replenishing stock",
+  "tarea_robot": "Do facility laundry and clean, organize, maintain, and disinfect animal quarters, such as pens and stables, and equipment, such as saddles and bridles.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Perform animal grooming duties, such as washing, brushing, clipping, and trimming coats, cutting nails, and cleaning ears."
+ },
+ {
+  "c": "2212",
+  "soc": "29-1242.00",
+  "oit": "Specialist Medical Practitioners",
+  "eeuu": "Orthopedic Surgeons, Except Pediatric",
+  "sector": "salud",
+  "a23": 0.29,
+  "a25": 0.27,
+  "e": [
+   0.6637,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Providing information to patients and families and communities about preventive measures, treatment and care for specific ailments",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Operate on patient's musculoskeletal system to correct deformities, repair injuries, prevent and treat diseases, or improve or restore patient's functions."
+ },
+ {
+  "c": "2612",
+  "soc": "23-1023.00",
+  "oit": "Judges",
+  "eeuu": "Judges, Magistrate Judges, and Magistrates",
+  "sector": "saber",
+  "a23": 0.27,
+  "a25": 0.31,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Researching legal issues and writing opinions on the issues",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Presiding over trials and hearings"
+ },
+ {
+  "c": "1111",
+  "soc": "11-1031.00",
+  "oit": "Legislators",
+  "eeuu": "Legislators",
+  "sector": "saber",
+  "a23": 0.22,
+  "a25": 0.31,
+  "e": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "tarea_ia": "Determining, formulating and directing policies of national, state, regional or local governments",
+  "tarea_robot": "",
+  "nivel_robot": "",
+  "tarea_queda": "Serving on government administrative boards or official committees"
+ },
+ {
+  "c": "5132",
+  "soc": "35-3011.00",
+  "oit": "Bartenders",
+  "eeuu": "Bartenders",
+  "sector": "manos",
+  "a23": 0.22,
+  "a25": 0.26,
+  "e": [
+   0.0159,
+   0.6508,
+   0.0953,
+   0
+  ],
+  "tarea_ia": "Taking beverage orders from serving staff or directly from patrons",
+  "tarea_robot": "Mix ingredients, such as liquor, soda, water, sugar, and bitters, to prepare cocktails and other drinks.",
+  "nivel_robot": "E1",
+  "tarea_queda": "Tapping kegs and attaching supply lines"
+ },
+ {
+  "c": "5163",
+  "soc": "39-4031.00",
+  "oit": "Undertakers and Embalmers",
+  "eeuu": "Morticians, Undertakers, and Funeral Arrangers",
+  "sector": "salud",
+  "a23": 0.11,
+  "a25": 0.17,
+  "e": [
+   0.1764,
+   0.1568,
+   0.0392,
+   0
+  ],
+  "tarea_ia": "Conducting interviews to arrange for preparation of obituary notices, to assist with the selection of caskets or urns, and to determine the location and time of burials or cremations",
+  "tarea_robot": "Clean funeral home facilities and grounds.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Perform embalming duties, as necessary."
+ },
+ {
+  "c": "6222",
+  "soc": "45-3031.00",
+  "oit": "Inland and Coastal Waters Fishery Workers",
+  "eeuu": "Fishing and Hunting Workers",
+  "sector": "manos",
+  "a23": 0.24,
+  "a25": 0.17,
+  "e": [
+   0.5175,
+   0.184,
+   0.115,
+   0.0345
+  ],
+  "tarea_ia": "Keeping records of transactions, fishing activities, weather and sea conditions and estimating costs and budgets",
+  "tarea_robot": "Steer vessels and operate navigational instruments.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Put fishing equipment into the water and anchor or tow equipment, according to the fishing method used."
+ },
+ {
+  "c": "6113",
+  "soc": "37-3011.00",
+  "oit": "Gardeners, Horticultural and Nursery Growers",
+  "eeuu": "Landscaping and Groundskeeping Workers",
+  "sector": "manos",
+  "a23": 0.15,
+  "a25": 0.18,
+  "e": [
+   0.1843,
+   0.3423,
+   0.4606,
+   0
+  ],
+  "tarea_ia": "Promoting and marketing products, arranging the sale, purchase and transportation of produce and supplies, and maintaining and evaluating records of activities and transactions",
+  "tarea_robot": "Mow or edge lawns, using power mowers or edgers.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Producing saplings, bulbs and seeds and raising plants from seeds or cuttings"
+ },
+ {
+  "c": "9611",
+  "soc": "53-7081.00",
+  "oit": "Garbage and Recycling Collectors",
+  "eeuu": "Refuse and Recyclable Material Collectors",
+  "sector": "calle",
+  "a23": 0.1,
+  "a25": 0.09,
+  "e": [
+   0.0357,
+   0.25,
+   0.4166,
+   0.2381
+  ],
+  "tarea_ia": "Riding on or in garbage and recycling trucks",
+  "tarea_robot": "Drive trucks, following established routes, through residential streets or alleys or through business or industrial areas.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Collecting rubbish and recyclable materials and locating it into bins and garbage and recycling trucks"
+ },
+ {
+  "c": "5142",
+  "soc": "39-5094.00",
+  "oit": "Beauticians and Related Workers",
+  "eeuu": "Skincare Specialists",
+  "sector": "salud",
+  "a23": 0.22,
+  "a25": 0.18,
+  "e": [
+   0.7165,
+   0,
+   0.0597,
+   0
+  ],
+  "tarea_ia": "Arranging appointments and collecting payments",
+  "tarea_robot": "Examine clients' skin, using magnifying lamps or visors when necessary, to evaluate skin condition and appearance.",
+  "nivel_robot": "E2",
+  "tarea_queda": "Treat the facial skin to maintain and improve its appearance, using specialized techniques and products, such as peels and masks."
+ }
+]

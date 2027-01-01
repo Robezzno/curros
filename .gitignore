@@ -1,0 +1,5 @@
+public/
+.tmp/
+.tarjetas.json
+__pycache__/
+.pytest_cache/
