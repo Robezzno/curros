@@ -11,15 +11,15 @@
   "Fast vollständig"
  ],
  "sectores": {
-  "oficina": "Büro",
-  "dinero": "Geld",
-  "ventas": "Verkauf und Tourismus",
-  "tecnologia": "Technik",
-  "cultura": "Kultur",
-  "saber": "Wissen, Recht und Schule",
+  "oficina": "Verwaltung",
+  "dinero": "Finanzen und Versicherung",
+  "ventas": "Handel und Tourismus",
+  "tecnologia": "IT und Design",
+  "cultura": "Kultur und Medien",
+  "saber": "Bildung, Recht und Wissenschaft",
   "salud": "Gesundheit und Pflege",
-  "calle": "Straße und Verkehr",
-  "manos": "Bau, Feld und Küche"
+  "calle": "Verkehr und Sicherheit",
+  "manos": "Handwerk, Agrar, Gastro"
  },
  "buscar": "Such deinen Beruf",
  "sin_resultado": "Der ist nicht unter den 112",
@@ -63,7 +63,7 @@
  "como": "Woher das alles kommt",
  "como_ia": "KI: Die Werte der ILO von 2023 und 2025 sagen, welchen Teil der Aufgaben eines Berufs generative KI erledigen könnte. Zwischen beiden hat die ILO einen Teil der Methode geändert.",
  "como_robots": "Roboter: Der Index von Anthropic von 2026 sagt, welche körperlichen Aufgaben irgendein Roboter schon erledigt und an was für einem Ort. Vor 2026 gibt es keine Messung, darum fangen sie erst da an.",
- "como_futuro": "Ab 2027 ist es ein Szenario, keine Vorhersage. Das Tempo stammt aus einer Umfrage von 2023 unter 2.778 KI-Forschern: wann sie es für möglich halten, einen Lkw-Fahrer, das Verkabeln eines Hauses, einen Chirurgen oder jede beliebige Aufgabe ganz zu automatisieren. Mittel nimmt das Jahr mit 50 % Wahrscheinlichkeit, Schnell das mit 25 %, Langsam das mit 75 %.",
+ "como_futuro": "Ab 2027 ist es ein Szenario, keine Vorhersage. Das Tempo stammt aus einer Umfrage von 2023 unter 2.778 KI-Forschern: wann sie es für möglich halten, einen Lkw-Fahrer, das Verkabeln eines Hauses, einen Chirurgen oder jede beliebige Aufgabe ganz zu automatisieren. Die Seite nutzt das langsame Tempo: das Jahr mit 75 % Wahrscheinlichkeit. Die Spanne beginnt beim schnellen Tempo, dem Jahr mit 25 %.",
  "como_limites": "Dass eine Maschine eine Aufgabe erledigen kann, heißt nicht, dass es sich lohnt oder dass man dich entlässt. Die Berufe der ILO wurden von Hand denen der USA zugeordnet, es ist also eine Annäherung. Die Umfrage lässt außen vor, was wir einfach lieber von Menschen machen lassen.",
  "aviso_oit": "Bearbeitung und Übersetzung eines Werks der ILO. Die ILO hat sie weder erstellt noch geprüft oder genehmigt und haftet nicht für den Inhalt; verantwortlich sind allein die Autoren.",
  "fuentes": "Quellen",

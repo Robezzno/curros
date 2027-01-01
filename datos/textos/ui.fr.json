@@ -11,15 +11,15 @@
   "Quasi total"
  ],
  "sectores": {
-  "oficina": "Bureau",
-  "dinero": "Argent",
-  "ventas": "Vente et tourisme",
-  "tecnologia": "Tech",
-  "cultura": "Culture",
-  "saber": "Science, droit et école",
+  "oficina": "Administration",
+  "dinero": "Finance et assurance",
+  "ventas": "Commerce et tourisme",
+  "tecnologia": "Technologie",
+  "cultura": "Culture et médias",
+  "saber": "Éducation, droit et science",
   "salud": "Santé et soins",
-  "calle": "Rue et transports",
-  "manos": "Chantier, champs et cuisine"
+  "calle": "Transport et sécurité",
+  "manos": "Bâtiment, agriculture et restauration"
  },
  "buscar": "Cherche ton métier",
  "sin_resultado": "Celui-là n'est pas dans les 112",
@@ -63,7 +63,7 @@
  "como": "D'où ça sort",
  "como_ia": "IA : les notes de l'OIT de 2023 et 2025 disent quelle part des tâches de chaque métier l'IA générative pourrait faire. L'OIT a changé une partie de sa méthode entre les deux.",
  "como_robots": "Robots : l'indice d'Anthropic de 2026 dit quelles tâches physiques un robot fait déjà, et dans quel type de lieu. Avant 2026, il n'y a pas de mesure : c'est pour ça qu'ils commencent là.",
- "como_futuro": "À partir de 2027, c'est un scénario, pas une prédiction. Le rythme vient d'une enquête de 2023 auprès de 2 778 chercheurs en IA : quand pensent-ils possible d'automatiser entièrement un routier, le câblage d'une maison, un chirurgien ou n'importe quelle tâche. Le moyen prend l'année à 50 % de probabilité ; le rapide, celle à 25 % ; le lent, celle à 75 %.",
+ "como_futuro": "À partir de 2027, c'est un scénario, pas une prédiction. Le rythme vient d'une enquête de 2023 auprès de 2 778 chercheurs en IA : quand pensent-ils possible d'automatiser entièrement un routier, le câblage d'une maison, un chirurgien ou n'importe quelle tâche. Le site utilise le rythme lent : l'année à laquelle ils donnent 75 % de probabilité. La fourchette commence au rythme rapide, celui à 25 %.",
  "como_limites": "Qu'une machine puisse faire une tâche ne veut pas dire que ça vaut le coup ni qu'on va te virer. Les métiers de l'OIT ont été associés à la main à ceux des États-Unis : c'est donc approximatif. L'enquête laisse de côté ce qu'on veut voir fait par un humain, juste parce que.",
  "aviso_oit": "Adaptation et traduction d'une œuvre de l'OIT. L'OIT ne l'a ni préparée, ni révisée, ni approuvée, et ne répond pas de son contenu ; ses auteurs en sont responsables.",
  "fuentes": "Sources",

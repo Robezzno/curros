@@ -13,7 +13,7 @@ Hasta 2026 son datos. Desde 2027 es un **escenario**, no una predicción, y «al
 ## El modelo (`web/modelo.js`)
 - El trabajo de cada oficio se parte en físico y no físico, por tiempo. La IA va a lo no físico y los robots a lo físico: nada se cuenta dos veces.
 - En 2026, E1 cuenta 1/3, E2 2/3 y E3 entero, la misma escala del índice. Antes no hay medida de robots.
-- Después, cada parte llega al 100 % en línea recta. Ritmo medio, con el año al 50 % de probabilidad de la encuesta: lo no físico en 2047 (todas las tareas), E2 en 2035 (camionero), E1 en 2040 (cablear una casa), E0 en 2055 (cirujano). Rápido y lento usan el 25 % y el 75 %. Algunos de esos años están leídos del gráfico, así que pueden bailar un año o dos.
+- Después, cada parte llega al 100 % en línea recta. La web usa el ritmo lento, con el año al 75 % de probabilidad de la encuesta: lo no físico en 2083 (todas las tareas), E2 en 2048 (camionero), E1 en 2063 (cablear una casa), E0 en 2104 (cirujano). El rango de cada fecha empieza en el ritmo rápido, el del 25 %. Algunos de esos años están leídos del gráfico, así que pueden bailar un año o dos.
 - Qué fecha le toca a cada nivel lo hemos decidido nosotros; la encuesta no habla de E0-E3.
 - Los oficios de la OIT (ISCO-08) se emparejaron a mano con los de Estados Unidos (SOC): `datos/mapa_isco_soc.py`.
 

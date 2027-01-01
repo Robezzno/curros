@@ -11,15 +11,15 @@
   "Quasi totale"
  ],
  "sectores": {
-  "oficina": "Ufficio",
-  "dinero": "Soldi",
-  "ventas": "Vendite e turismo",
+  "oficina": "Amministrazione",
+  "dinero": "Finanza e assicurazioni",
+  "ventas": "Commercio e turismo",
   "tecnologia": "Tecnologia",
-  "cultura": "Cultura",
-  "saber": "Scienza, legge e scuola",
+  "cultura": "Cultura e media",
+  "saber": "Istruzione, diritto e scienza",
   "salud": "Salute e cura",
-  "calle": "Strada e trasporti",
-  "manos": "Cantiere, campi e cucina"
+  "calle": "Trasporti e sicurezza",
+  "manos": "Edilizia, agricoltura e ristorazione"
  },
  "buscar": "Cerca il tuo mestiere",
  "sin_resultado": "Questo non è tra i 112",
@@ -63,7 +63,7 @@
  "como": "Da dove viene tutto questo",
  "como_ia": "IA: i punteggi dell'OIL del 2023 e del 2025 dicono quanta parte dei compiti di ogni mestiere potrebbe svolgere l'IA generativa. Tra i due l'OIL ha cambiato parte del metodo.",
  "como_robots": "Robot: l'indice di Anthropic del 2026 dice quali compiti fisici fa già qualche robot e in che tipo di posto. Prima del 2026 non ci sono misure, per questo partono da lì.",
- "como_futuro": "Dal 2027 è uno scenario, non una previsione. Il ritmo viene da un sondaggio del 2023 tra 2.778 ricercatori di IA: quando ritengono possibile automatizzare del tutto un camionista, il cablaggio di una casa, un chirurgo o qualsiasi compito. Il medio usa l'anno con il 50% di probabilità; il veloce, quello del 25%; il lento, quello del 75%.",
+ "como_futuro": "Dal 2027 è uno scenario, non una previsione. Il ritmo viene da un sondaggio del 2023 tra 2.778 ricercatori di IA: quando ritengono possibile automatizzare del tutto un camionista, il cablaggio di una casa, un chirurgo o qualsiasi compito. Il sito usa il ritmo lento: l'anno a cui danno il 75% di probabilità. L'intervallo parte da quello veloce, del 25%.",
  "como_limites": "Che una macchina possa svolgere un compito non vuol dire che convenga né che ti licenzino. I mestieri dell'OIL sono stati abbinati a mano a quelli degli Stati Uniti, quindi è approssimativo. Il sondaggio lascia fuori quello che vogliamo faccia una persona, punto e basta.",
  "aviso_oit": "Adattamento e traduzione di un'opera dell'OIL. L'OIL non l'ha preparata, rivista né approvata e non risponde del suo contenuto; ne rispondono i suoi autori.",
  "fuentes": "Fonti",

@@ -11,15 +11,15 @@
   "Near-total"
  ],
  "sectores": {
-  "oficina": "Office",
-  "dinero": "Money",
-  "ventas": "Sales and travel",
-  "tecnologia": "Tech",
-  "cultura": "Culture",
-  "saber": "Science, law and teaching",
+  "oficina": "Administration",
+  "dinero": "Finance and insurance",
+  "ventas": "Retail and tourism",
+  "tecnologia": "Technology",
+  "cultura": "Culture and media",
+  "saber": "Education, law and science",
   "salud": "Health and care",
-  "calle": "Streets and transport",
-  "manos": "Building, farming and food"
+  "calle": "Transport and security",
+  "manos": "Trades, farming and hospitality"
  },
  "buscar": "Find your job",
  "sin_resultado": "That one isn't among the 112",
@@ -63,7 +63,7 @@
  "como": "Where this comes from",
  "como_ia": "AI: the ILO's 2023 and 2025 scores say how much of each job's tasks generative AI could do. The ILO changed part of its method between the two.",
  "como_robots": "Robots: Anthropic's 2026 index says which physical tasks some robot can already do, and in what kind of place. There is no measurement before 2026, so that's where they start.",
- "como_futuro": "From 2027 on it's a scenario, not a prediction. The pace comes from a 2023 survey of 2,778 AI researchers: when they think it will be possible to fully automate a truck driver, wiring a house, a surgeon or any task at all. Steady uses the year given a 50% chance; fast, the 25% one; slow, the 75% one.",
+ "como_futuro": "From 2027 on it's a scenario, not a prediction. The pace comes from a 2023 survey of 2,778 AI researchers: when they think it will be possible to fully automate a truck driver, wiring a house, a surgeon or any task at all. The site uses the slow pace: the year they give a 75% chance. The range starts at the fast one, the 25% year.",
  "como_limites": "Just because a machine can do a task doesn't mean it's worth it, or that you'll be fired. The ILO's jobs were matched by hand to the US ones, so it's approximate. The survey leaves out the things we want a person to do just because.",
  "aviso_oit": "This is an adaptation and translation of an ILO work. The ILO has not prepared, reviewed or endorsed it and is not responsible for its content; its authors are.",
  "fuentes": "Sources",

@@ -60,14 +60,14 @@
   /* ---------- oficios: cada uno es una barra fija que va del centro a la corteza; cada campo, una porción separada ---------- */
   const ORDEN = ["calle", "manos", "salud", "tecnologia", "oficina", "dinero", "ventas", "cultura", "saber"];
   const OF = BASE.map(o => ({ ...o, t: T.of[o.c] })), POR = Object.fromEntries(OF.map(o => [o.c, o]));
-  const CAMPOS = ORDEN.map(s => ({ s, os: OF.filter(o => o.sector === s).sort((a, b) => M.alcance(b, 2035).ia - M.alcance(a, 2035).ia) }));
+  const CAMPOS = ORDEN.map(s => ({ s, os: OF.filter(o => o.sector === s).sort((a, b) => M.alcance(b, 2050).ia - M.alcance(a, 2050).ia) }));
   const caja = $("oficios");
   for (const { os } of CAMPOS) for (const o of os) {
     const b = o.el = document.createElement("button"); b.type = "button"; b.className = "of"; b.textContent = o.t.n; b.dir = "auto"; b.onclick = e => { e.stopPropagation(); abre(o); }; caja.append(b);
   }
 
   /* ---------- el gráfico ---------- */
-  let W = 0, H = 0, rx, ry, cx, cy, sel = null, encima = null, ritmo = "medio", capa = document.querySelector("[name=capa]:checked").value, u = 0, gran, fondo = null, tintas = {}, conNombres = false;
+  let W = 0, H = 0, rx, ry, cx, cy, sel = null, encima = null, ritmo = M.RITMO, capa = document.querySelector("[name=capa]:checked").value, u = 0, gran, fondo = null, tintas = {}, conNombres = false;
   const CELDAS = 20, HUECO = .34, NS = "http://www.w3.org/2000/svg";          // cada celda, un 5 % del trabajo
   const forma = a => 1 / Math.pow(Math.pow(Math.abs(Math.cos(a)) / rx, 2.3) + Math.pow(Math.abs(Math.sin(a)) / ry, 2.3), 1 / 2.3);
   const en = (a, f, mas = 0) => { const r = forma(a) * f + mas; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; };
@@ -92,12 +92,12 @@
     for (const p of [.5, .8]) { s += `<path class="anillo" d="${camino(aF(p), 0, b0, b1, 240)}"/>`; const [x, y] = en(Math.PI / 2, aF(p)); s += `<text class="nivel" x="${x}" y="${y}" font-size="${VIDEO ? 14 : 10}">${p * 100}%</text>`; }
     s += `<text class="gran" x="${cx}" y="${cy}" font-size="${Math.min(rx, ry) * HUECO * .78}"></text>`;
     CAMPOS.forEach((c, i) => {
-      const aire = conNombres ? .1 : c.a1 - c.a0 < .5 ? .13 : .035, m = (c.a0 + c.a1) / 2, abajo = Math.sin(m) > .25, [x, y] = abajo ? [c.a1 + aire, c.a0 - aire] : [c.a0 - aire, c.a1 + aire], mas = (conNombres ? Math.max(...c.os.map(o => o.w)) * 1.05 + 15 : 7) + (abajo ? fl * .8 : 0);
+      const aire = conNombres ? .035 : .01, antes = !conNombres && c.s === "tecnologia" ? .22 : aire, m = (c.a0 + c.a1) / 2, abajo = Math.sin(m) > .25, [x, y] = abajo ? [c.a1 + aire, c.a0 - antes] : [c.a0 - antes, c.a1 + aire], mas = (conNombres ? Math.max(...c.os.map(o => o.w)) * 1.05 + 15 : 7) + (abajo ? fl * .8 : 0);
       s += `<path id="s${i}" d="${camino(1, mas, x, y)}" fill="none"/><text class="sector" font-size="${fl}"><textPath href="#s${i}" startOffset="50%" text-anchor="middle"><tspan>${UI.sectores[c.s].replace(/&/g, "&amp;")}</tspan><tspan class="pc"${LANG === "ar" ? "" : ` dx="${fl * .7}"`}></tspan></textPath></text>`;
     });
     $("carne").innerHTML = s; gran = $("carne").querySelector(".gran");
     $("carne").querySelectorAll(".sector").forEach((t, i) => {
-      const L = $("s" + i).getTotalLength() * .97, [n, p] = t.querySelectorAll("tspan"); CAMPOS[i].pc = p; p.textContent = PC(1); CAMPOS[i].t = ""; const cabe = () => L / t.getComputedTextLength();
+      const L = $("s" + i).getTotalLength() * .98 - fl * .8, [n, p] = t.querySelectorAll("tspan"); CAMPOS[i].pc = p; p.textContent = PC(1); CAMPOS[i].t = ""; const cabe = () => L / t.getComputedTextLength();
       while (cabe() < (conNombres ? .9 : 1) && /[\s、・，和と]/.test(n.textContent.trim())) { const v = n.textContent; n.textContent = v.trim().replace(/[\s,،]+\S+$/, "").replace(/\s+\S{1,3}$/, "").replace(/[,،]$/, ""); if (n.textContent === v) break; }
       if (cabe() < 1) t.setAttribute("font-size", fl * cabe());
     });
@@ -175,7 +175,6 @@
     const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 5, PageDown: -5 }[e.key]; if (!d) return;
     e.preventDefault(); para(); u = aU(Math.max(M.INICIO, entero(aAnio(u, ritmo)) + d), ritmo); dibuja(); boton();
   };
-  document.querySelectorAll("[name=ritmo]").forEach(i => i.onchange = () => { const a = aAnio(u, ritmo), ya = u >= 1; ritmo = i.value; u = ya ? 1 : aU(a, ritmo); $("fin").textContent = fin(ritmo); dibuja(); boton(); if (sel) ficha(); });
   document.querySelectorAll("[name=capa]").forEach(i => i.onchange = () => { const a = aAnio(u, ritmo), ya = u >= 1; capa = i.value; u = ya ? 1 : aU(a, ritmo); marcaCapa(); dibuja(); boton(); if (sel) ficha(); });
 
   function marcaCapa() { raiz.dataset.capa = capa; $("fin").textContent = fin(ritmo); document.querySelector(`[name=capa][value=${capa}]`).checked = true; }
@@ -261,7 +260,7 @@
   /* ---------- tabla ---------- */
   const tabla = $("tabla");
   if (tabla) {
-    const cu = (o, p, r) => M.cuando(o, p, r) ?? 9999, CLAVE = [o => o.t.n, o => o.c, o => o.soc, o => o.a23, o => o.a25, o => o.e[1] + 2 * o.e[2] + 3 * o.e[3], o => cu(o, .5, "medio"), o => cu(o, .8, "medio"), o => cu(o, .8, "lento")];
+    const cu = (o, p, r) => M.cuando(o, p, r) ?? 9999, CLAVE = [o => o.t.n, o => o.c, o => o.soc, o => o.a23, o => o.a25, o => o.e[1] + 2 * o.e[2] + 3 * o.e[3], o => cu(o, .5, M.RITMO), o => cu(o, .8, M.RITMO), o => cu(o, .8, "lento")];
     [...tabla.tHead.rows[0].cells].forEach((th, i) => {
       if (!CLAVE[i]) return; const b = document.createElement("button"); b.type = "button"; b.append(...th.childNodes); th.append(b);
       b.onclick = () => {
@@ -274,12 +273,12 @@
 
   /* ---------- arranque ---------- */
   function mide() { const f = $("filete"), w = f.clientWidth, h = f.clientHeight; if (!w || !h || (w === W && h === H)) return false; W = w; H = h; pinta(); dibuja(); return true; }
-  window.__pon = (a, r = "medio", c = "total") => { para(); ritmo = r; capa = { juntos: "total", robots: "robot", solo_ia: "ia", solo_robots: "robot" }[c] || c; marcaCapa(); mide(); u = aU(a, ritmo); dibuja(); boton(); };
+  window.__pon = (a, r = M.RITMO, c = "total") => { para(); ritmo = r; capa = { juntos: "total", robots: "robot", solo_ia: "ia", solo_robots: "robot" }[c] || c; marcaCapa(); mide(); u = aU(a, ritmo); dibuja(); boton(); };
   function arranca() {
     const c = document.body.dataset.oficio || location.hash.slice(1), o = POR[c], yo = QS.get("yo"), a = +QS.get("a"); let solo = !o && !quieto && !VIDEO;
     if (o) capa = "total"; marcaCapa();                   // la tarjeta de cada oficio cuenta con los robots: su página también
     if (o && /^[0-5]$/.test(yo || "")) manda = { c, n: +yo, a: a >= M.INICIO && a <= M.fin("lento") ? Math.round(a) : 2035 };
-    if (o) { const an = manda ? manda.a : 2035; if (an > fin(ritmo)) { ritmo = "lento"; document.querySelector("[name=ritmo][value=lento]").checked = true; $("fin").textContent = fin(ritmo); } u = aU(an, ritmo); }
+    if (o) { u = aU(manda ? manda.a : 2035, ritmo); }
     else if (quieto && !VIDEO) u = aU(2035, ritmo);
     mide(); boton(); if (o) abre(o, false);
     new ResizeObserver(mide).observe($("filete"));

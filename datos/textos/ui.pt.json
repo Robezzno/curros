@@ -11,15 +11,15 @@
   "Quase total"
  ],
  "sectores": {
-  "oficina": "Escritório",
-  "dinero": "Dinheiro",
-  "ventas": "Vendas e turismo",
+  "oficina": "Administração",
+  "dinero": "Finanças e seguros",
+  "ventas": "Comércio e turismo",
   "tecnologia": "Tecnologia",
-  "cultura": "Cultura",
-  "saber": "Ciência, leis e ensino",
+  "cultura": "Cultura e mídia",
+  "saber": "Educação, direito e ciência",
   "salud": "Saúde e cuidados",
-  "calle": "Rua e transporte",
-  "manos": "Obra, campo e cozinha"
+  "calle": "Transporte e segurança",
+  "manos": "Obras, campo e gastronomia"
  },
  "buscar": "Procure sua profissão",
  "sin_resultado": "Essa não está entre as 112",
@@ -63,7 +63,7 @@
  "como": "De onde sai isto",
  "como_ia": "IA: as notas da OIT de 2023 e 2025 dizem que parte das tarefas de cada profissão a IA generativa poderia fazer. A OIT mudou parte do método entre uma e outra.",
  "como_robots": "Robôs: o índice da Anthropic de 2026 diz que tarefas físicas algum robô já faz e em que tipo de lugar. Antes de 2026 não há medição, por isso eles começam aí.",
- "como_futuro": "A partir de 2027 é um cenário, não uma previsão. O ritmo vem de uma pesquisa de 2023 com 2.778 pesquisadores de IA: quando eles acham possível automatizar por completo um caminhoneiro, a fiação de uma casa, um cirurgião ou qualquer tarefa. O médio usa o ano com 50% de probabilidade; o rápido, o de 25%; o lento, o de 75%.",
+ "como_futuro": "A partir de 2027 é um cenário, não uma previsão. O ritmo vem de uma pesquisa de 2023 com 2.778 pesquisadores de IA: quando eles acham possível automatizar por completo um caminhoneiro, a fiação de uma casa, um cirurgião ou qualquer tarefa. O site usa o ritmo lento: o ano a que dão 75% de probabilidade. O intervalo começa no rápido, o de 25%.",
  "como_limites": "Uma máquina poder fazer uma tarefa não quer dizer que compense nem que vão demitir você. As profissões da OIT foram associadas à mão às dos Estados Unidos, então é aproximado. A pesquisa deixa de fora aquilo que queremos que uma pessoa faça porque sim.",
  "aviso_oit": "Adaptação e tradução de uma obra da OIT. A OIT não a preparou, revisou nem aprovou, e não responde pelo seu conteúdo; a responsabilidade é dos seus autores.",
  "fuentes": "Fontes",

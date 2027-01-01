@@ -47,7 +47,7 @@ def slugs(textos):
 def modelo():
     """Los números salen siempre de web/modelo.js, el mismo que usa la página."""
     r = subprocess.run(["node", "-e", """require(process.argv[1]);const b=require(process.argv[2]),M=MODELO,o={};
-for(const x of b){o[x.c]={mitad:M.cuando(x,.5,'medio'),fin:M.cuando(x,.8,'medio'),de:M.cuando(x,.8,'rapido'),a:M.cuando(x,.8,'lento'),serie:[]};for(let a=2023;a<=2055;a++){const v=M.alcance(x,a,'medio');o[x.c].serie.push([v.ia,v.robot,M.nivel(v.total)])}}
+for(const x of b){o[x.c]={mitad:M.cuando(x,.5,M.RITMO),fin:M.cuando(x,.8,M.RITMO),de:M.cuando(x,.8,'rapido'),a:M.cuando(x,.8,'lento'),serie:[]};for(let a=2023;a<=M.fin(M.RITMO);a++){const v=M.alcance(x,a,M.RITMO);o[x.c].serie.push([v.ia,v.robot,M.nivel(v.total)])}}
 console.log(JSON.stringify(o))""", str(WEB / "modelo.js"), str(AQUI / "datos/base.json")], capture_output=True, text=True, check=True)
     return json.loads(r.stdout)
 
@@ -127,13 +127,13 @@ def tarjeta(l, c, textos, uis, num):
         r = f"{u['rango'].format(a=num[c]['de'], b=num[c]['a'])} · ISCO {c}"
     else:
         n, f, r = u["titulo"], u["media"], "robezzno.github.io/curros"
-        s = [[sum(num[k]["serie"][i][j] for k in num) / len(num) if j == 0 else 0 for j in (0, 1)] for i in range(33)]      # la portada entra solo con la IA
+        s = [[sum(num[k]["serie"][i][j] for k in num) / len(num) if j == 0 else 0 for j in (0, 1)] for i in range(82)]      # la portada entra solo con la IA
         s = [[a, b, sum(a + b >= k for k in (.15, .3, .45, .6, .8))] for a, b in s]
-    eje = '<span style="left:14px">2023</span><span style="right:14px">2055</span>' + "".join(
-        f'<span style="left:{(y - 2023) * 1200 / 32:.0f}px;{"" if y == 2026 else "transform:translateX(-50%)"}">{x}</span>' for y, x in ((2026, f"2026 <bdi>{html.escape(u['escenario'])}</bdi>"), (2035, 2035), (2045, 2045)))
+    eje = '<span style="left:14px">2023</span><span style="right:14px">2104</span>' + "".join(
+        f'<span style="left:{(y - 2023) * 1200 / 81:.0f}px;transform:translateX(-50%)">{x}</span>' for y, x in ((2050, 2050), (2075, 2075))) + f'<span style="left:96px;color:#8f9095">2027+ <bdi>{html.escape(u["escenario"])}</bdi></span>'
     ancho = sum(1.9 if ord(ch) > 0x2E80 else 1 for ch in n)
     return TARJETA % dict(l=l, dir="rtl" if l == "ar" else "ltr", f1=(WEB / "fonts/schibsted.woff2").as_uri(), f2=(WEB / "fonts/martian.woff2").as_uri(), r=html.escape(r), noto={"zh": "'Noto Sans CJK SC'", "ja": "'Noto Sans CJK JP'", "ar": "'Noto Sans Arabic'"}.get(l, "'Noto Sans'"),
-                          px=min(112, int(1060 / (ancho * .55))), tr="0" if l in ("ar", "zh", "ja") else "-.04em", tr2="0" if l in ("ar", "zh", "ja") else "-.02em", q="// " + html.escape(u["titulo"] if c else "2023–2055"),
+                          px=min(112, int(1060 / (ancho * .55))), tr="0" if l in ("ar", "zh", "ja") else "-.04em", tr2="0" if l in ("ar", "zh", "ja") else "-.02em", q="// " + html.escape(u["titulo"] if c else "2023–2104"),
                           cia=CIA, ia=html.escape(u["ia"]), kro=f'<span><i style="background:{CRO}"></i>{html.escape(u["robots"])}</span>' if c else "", n=html.escape(n), f=html.escape(f), svg=grafico(s), eje=eje)
 
 
