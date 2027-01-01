@@ -14,6 +14,7 @@ SITIO, RUTA = "https://robezzno.github.io", "/curros/"
 LOCALES = dict(es="es_ES", en="en_US", pt="pt_BR", fr="fr_FR", de="de_DE", it="it_IT", ru="ru_RU", zh="zh_CN", ja="ja_JP", ar="ar_AR")
 leer = lambda p: json.loads(Path(p).read_text())
 BASE = {b["c"]: b for b in leer(AQUI / "datos/base.json")}
+VERSION = hashlib.sha1(b"".join(f.read_bytes() for f in sorted([*WEB.glob("*.*"), *TEX.glob("*.json"), AQUI / "datos/base.json"]))).hexdigest()[:8]
 indice = lambda b: b["e"][1] + 2 * b["e"][2] + 3 * b["e"][3]          # la escala de 0 a 3 de Anthropic
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
@@ -75,6 +76,8 @@ def pagina(plantilla, l, c, textos, uis, sl, num, orden):
     lista = '<table id="tabla"><thead><tr>' + "".join(f'<th scope="col">{e(x)}</th>' for x in cab) + "</tr></thead><tbody>" + "".join(
         f'<tr data-c="{k}"><th scope="row"><a href="{raiz}{"" if l == "es" else l + "/"}{sl[l][k]}/">{e(t[k]["n"])}</a></th><td>{k}</td><td>{b["soc"][:7]}</td><td>{dec(b["a23"], 2)}</td><td>{dec(b["a25"], 2)}</td>'
         f'<td>{dec(indice(b))}</td><td>{num[k]["mitad"]}</td><td><b>{num[k]["fin"]}</b></td><td>{num[k]["de"]}–{num[k]["a"]}</td></tr>' for k in orden for b in [BASE[k]]) + "</tbody></table>"
+    # versión en cada recurso: nadie mezcla la página nueva con el programa viejo que guardó su navegador
+    plantilla = re.sub(r'((?:href|src)="__RAIZ__[\w.]+\.(?:css|js))"', rf'\1?v={VERSION}"', plantilla)
     x = plantilla.replace("<!--META-->", "\n".join(meta)).replace("<!--LISTA-->", lista)
     for a, b in {"__LANG__": l, "__DIR__": "rtl" if l == "ar" else "ltr", "__RAIZ__": raiz, "__OFICIO__": c or ""}.items():
         x = x.replace(a, b)
