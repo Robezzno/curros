@@ -5,7 +5,7 @@
   const BASE_URL = new URL(".", $("app").src).href, CASA = BASE_URL + (LANG === "es" ? "" : LANG + "/");
   const pon = (s, d) => s.replace(/\{(\w+)\}/g, (m, k) => k in d ? d[k] : m);
   const LOC = LANG === "ar" ? "ar-u-nu-latn" : LANG, nf = (d, o) => new Intl.NumberFormat(LOC, { minimumFractionDigits: d, maximumFractionDigits: d, ...o });
-  const pct1 = nf(1, { style: "percent" }), pct2 = nf(2, { style: "percent" }), n2 = nf(2, { signDisplay: "exceptZero" }), n0 = nf(0, { signDisplay: "exceptZero" }), n3 = nf(3), i2 = nf(2);
+  const pct0 = nf(0, { style: "percent" }), pct1 = nf(1, { style: "percent" }), pct2 = nf(2, { style: "percent" }), n2 = nf(2, { signDisplay: "exceptZero" }), n0 = nf(0, { signDisplay: "exceptZero" }), n3 = nf(3), i2 = nf(2);
   const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const guarda = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
 
@@ -52,163 +52,77 @@
 
   /* ---------- tiempo: la barra da un quinto a los datos (2023-2026) y el resto al escenario ---------- */
   const DATO = 2026, TROZO = .2, DURA = { rapido: 11000, medio: 14000, lento: 18000 };
-  const aAnio = (u, r) => u <= TROZO ? M.INICIO + u / TROZO * (DATO - M.INICIO) : DATO + (u - TROZO) / (1 - TROZO) * (M.fin(r) - DATO);
-  const aU = (a, r) => a <= DATO ? Math.max(0, (a - M.INICIO) / (DATO - M.INICIO) * TROZO) : Math.min(1, TROZO + (a - DATO) / (M.fin(r) - DATO) * (1 - TROZO));
+  const fin = r => capa === "ia" ? M.RITMOS[r].ia : M.fin(r);      // sin robots no pasa nada más cuando la IA llega a su techo
+  const aAnio = (u, r) => u <= TROZO ? M.INICIO + u / TROZO * (DATO - M.INICIO) : DATO + (u - TROZO) / (1 - TROZO) * (fin(r) - DATO);
+  const aU = (a, r) => a <= DATO ? Math.max(0, (a - M.INICIO) / (DATO - M.INICIO) * TROZO) : Math.min(1, TROZO + (a - DATO) / (fin(r) - DATO) * (1 - TROZO));
   const entero = a => Math.floor(a + 1e-6);
 
-  /* ---------- oficios: ángulo fijo por sector ---------- */
+  /* ---------- oficios: cada uno es una barra fija que va del centro a la corteza; cada campo, una porción separada ---------- */
   const ORDEN = ["calle", "manos", "salud", "tecnologia", "oficina", "dinero", "ventas", "cultura", "saber"];
-  const ETIQUETAS = "2513 7126 2643 8322 2611 2221 7112 2341 4132 5131 2642 5141 8332 2166 5230 7411 2411 2212 4120 5411 2634 4222 3431 2655 7231 9621 5120 2514 4211 5412 2310 1111 5244 2652 9111 2161 3334 2262 4221 6111 2250 2431 4412 1120".split(" ");
   const OF = BASE.map(o => ({ ...o, t: T.of[o.c] })), POR = Object.fromEntries(OF.map(o => [o.c, o]));
-  const FILA = [];                         // orden fijo alrededor del filete, con los que llevan etiqueta repartidos entre los que no
-  for (const s of ORDEN) {
-    const os = OF.filter(o => o.sector === s), con = os.filter(o => ETIQUETAS.includes(o.c)), sin = os.filter(o => !ETIQUETAS.includes(o.c));
-    con.sort((a, b) => ETIQUETAS.indexOf(a.c) - ETIQUETAS.indexOf(b.c));
-    while (con.length || sin.length) { const r = con.length / (con.length + sin.length); FILA.push((r >= .5 || !sin.length) && con.length ? con.shift() : sin.shift()); }
-  }
-  let SECTORES = [];
-  // Una pastilla es ancha y baja: arriba y abajo caben menos que a los lados. Cada una recibe el ángulo que necesita.
-  function reparte() {
-    const hueco = Math.min(.4, (VIDEO ? 130 : W < 560 ? 62 : 105) / ry), A0 = Math.PI / 2 + hueco, A1 = Math.PI * 2.5 - hueco, N = 900, G = [0];
-    const pw = FS * 7.5, ph = FS * 2.2;
-    for (let i = 1; i <= N; i++) { const a = A0 + (A1 - A0) * (i - .5) / N; G.push(G[i - 1] + forma(a) * (A1 - A0) / N / (pw * Math.abs(Math.sin(a)) + ph * Math.abs(Math.cos(a)))); }
-    const pide = o => o.pil ? 1 : .5, sep = .6, todo = FILA.reduce((s, o) => s + pide(o), 0) + sep * ORDEN.length;
-    const ang = q => { const g = q / todo * G[N]; let i = 1; while (i < N && G[i] < g) i++; return A0 + (A1 - A0) * (i - 1 + (g - G[i - 1]) / (G[i] - G[i - 1])) / N; };
-    let q = 0; SECTORES = ORDEN.map(s => { const a0 = ang(q); q += sep / 2; for (const o of FILA) if (o.sector === s) { o.ang = ang(q + pide(o) / 2); q += pide(o); } q += sep / 2; return { s, a0, a1: ang(q) }; });
-  }
+  const CAMPOS = ORDEN.map(s => ({ s, os: OF.filter(o => o.sector === s).sort((a, b) => M.alcance(b, 2035).ia - M.alcance(a, 2035).ia) }));
   const caja = $("oficios");
-  for (const o of OF) {
-    const b = o.el = document.createElement("button"); b.type = "button"; b.className = "of pto"; b.setAttribute("aria-label", o.t.n);
-    const s = document.createElement("span"); s.textContent = o.t.n; s.dir = "auto"; b.append(s); b.onclick = () => abre(o); caja.append(b);
+  for (const { os } of CAMPOS) for (const o of os) {
+    const b = o.el = document.createElement("button"); b.type = "button"; b.className = "of"; b.textContent = o.t.n; b.dir = "auto"; b.onclick = e => { e.stopPropagation(); abre(o); }; caja.append(b);
   }
 
-  /* ---------- el filete ---------- */
-  let W = 0, H = 0, rx, ry, cx, cy, tinta, acento, rojo, celdas = null, sel = null, ritmo = "medio", capa = "total", u = 0, trazas = {}, GRASA, FS, gran, obst = [];
-  const CORTE_R = [0, .29, .44, .58, .71, .855, 1], CORTE_T = [0, ...M.CORTES, 1.0001];
-  const radio = t => { let i = 0; while (i < 5 && t >= CORTE_T[i + 1]) i++; return CORTE_R[i] + (CORTE_R[i + 1] - CORTE_R[i]) * (t - CORTE_T[i]) / (CORTE_T[i + 1] - CORTE_T[i]); };
-  function forma(a, fase = 0) {           // superelipse con el borde a mano
-    const n = 2.7, c = Math.abs(Math.cos(a)), s = Math.abs(Math.sin(a));
-    return 1 / Math.pow(Math.pow(c / rx, n) + Math.pow(s / ry, n), 1 / n) * (.968 + .018 * Math.sin(2 * a + 1 + fase) + .012 * Math.sin(3 * a + 2 - fase) + .006 * Math.sin(7 * a + fase * 3));
+  /* ---------- el gráfico ---------- */
+  let W = 0, H = 0, rx, ry, cx, cy, sel = null, encima = null, ritmo = "medio", capa = document.querySelector("[name=capa]:checked").value, u = 0, gran, fondo = null, tintas = {}, conNombres = false;
+  const CELDAS = 20, HUECO = .34, NS = "http://www.w3.org/2000/svg";          // cada celda, un 5 % del trabajo
+  const forma = a => 1 / Math.pow(Math.pow(Math.abs(Math.cos(a)) / rx, 2.3) + Math.pow(Math.abs(Math.sin(a)) / ry, 2.3), 1 / 2.3);
+  const en = (a, f, mas = 0) => { const r = forma(a) * f + mas; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; };
+  const aF = v => HUECO + (1 - HUECO) * v;
+  const camino = (f, mas, a0, a1, n = 80) => { let d = ""; for (let i = 0; i <= n; i++) { const [x, y] = en(a0 + (a1 - a0) * i / n, f, mas); d += (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1); } return d; };
+  function reparte() {
+    const sep = conNombres ? 1.7 : 2.2, boca = conNombres ? 3.4 : 5.5, todo = OF.length + sep * (CAMPOS.length - 1) + boca, N = 1440, G = [0], A0 = Math.PI / 2;
+    for (let i = 1; i <= N; i++) G.push(G[i - 1] + forma(A0 + Math.PI * 2 * (i - .5) / N));
+    const ang = q => { const g = q / todo * G[N]; let i = 1; while (i < N && G[i] < g) i++; return A0 + Math.PI * 2 * (i - 1 + (g - G[i - 1]) / (G[i] - G[i - 1])) / N; };
+    let q = boca / 2;
+    for (const c of CAMPOS) { c.a0 = ang(q); for (const o of c.os) { o.ang = ang(q + .5); o.de = ang(q + .14); o.a = ang(q + .86); const r0 = forma(o.de), r1 = forma(o.a); o.g = [Math.cos(o.de) * r0, Math.sin(o.de) * r0, Math.cos(o.a) * r1, Math.sin(o.a) * r1]; q++; } c.a1 = ang(q); q += sep; }
   }
-  const camino = (f, fase, mas = 0, a0 = 0, a1 = Math.PI * 2, n = 160) => {
-    let d = ""; for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n, r = forma(a, fase) * f + mas; d += (i ? "L" : "M") + (cx + Math.cos(a) * r).toFixed(1) + " " + (cy + Math.sin(a) * r).toFixed(1); } return d;
-  };
+  const PC = v => LANG === "ar" ? " \u2066" + pct0.format(v).replace(/[\u200e\u200f\u061c]/g, "") + "\u2069" : pct0.format(v);      // en árabe, el número aislado para que no se le escape el %
   function pinta() {
-    const f = $("filete"), chico = W < 560; GRASA = VIDEO ? 42 : chico ? 21 : 30; FS = VIDEO ? 21 : chico ? 12.5 : W > 900 ? 14 : 13;
-    cx = W / 2; cy = H / 2; rx = W / 2 - GRASA + 2; ry = H / 2 - GRASA + 2;
-    const cuantas = VIDEO ? 32 : chico ? 14 : W > 900 ? 36 : W > 700 ? 32 : 24, con = new Set(ETIQUETAS.slice(0, cuantas)); if (sel) con.add(sel.c);
-    for (const o of OF) o.pil = con.has(o.c);
+    conNombres = VIDEO || (W >= 620 && H >= 540); const FS = VIDEO ? 15 : H > 760 ? 12 : 11, fl = VIDEO ? 17 : conNombres ? 12 : 10;
+    caja.classList.toggle("listo", conNombres); caja.style.setProperty("--fs", FS + "px"); caja.style.setProperty("--tope", (VIDEO ? 150 : 124) + "px");
+    for (const o of OF) o.w = conNombres ? o.el.offsetWidth : 0;
+    const largo = Math.max(...OF.map(o => o.w)), borde = (conNombres ? largo + 12 : 4) + fl * 1.9;
+    cx = W / 2; cy = H / 2; ry = H / 2 - borde; rx = Math.min(W / 2 - borde, ry * 1.3);
     reparte();
-    const fl = VIDEO ? 18 : chico ? 9.5 : 11; let s = "";
-    for (let i = 5; i >= 0; i--) s += `<path class="anillo" d="${camino(CORTE_R[i + 1], i === 5 ? 0 : i * .7, i === 5 ? 5 : 0)}Z"/>`;
-    s += `<text class="gran" x="${cx}" y="${cy}" font-size="${Math.min(rx * .46, ry * .5)}"></text>`;
-    obst = [];
-    SECTORES.forEach(({ s: k, a0, a1 }, i) => {
-      const m = (a0 + a1) / 2, abajo = Math.sin(m) > .25, [x, y] = abajo ? [a1, a0] : [a0, a1], d = (abajo ? .68 : .32) * GRASA;
-      s += `<path id="s${i}" d="${camino(1, 0, d, x, y, 60)}" fill="none"/><text class="sector" font-size="${fl}"><textPath href="#s${i}" startOffset="50%" text-anchor="middle">${UI.sectores[k].replace(/&/g, "&amp;")}</textPath></text>`;
-      const r = forma(a0) + 5; s += `<path class="corte" d="M${cx + Math.cos(a0) * (r + 3)} ${cy + Math.sin(a0) * (r + 3)}L${cx + Math.cos(a0) * (r + GRASA - 3)} ${cy + Math.sin(a0) * (r + GRASA - 3)}"/>`;
-    });
-    UI.niveles.forEach((n, i) => {
-      const r = forma(Math.PI / 2, 0), y = cy + r * (i ? (CORTE_R[i] + CORTE_R[i + 1]) / 2 : .215), fs = VIDEO ? 18 : chico ? 9.5 : 11;
-      s += `<text class="nivel" x="${cx}" y="${y}" font-size="${fs}">${n}</text>`;
-      obst.push({ x: cx, y, w: n.length * fs * (/[\u3000-\u9fff]/.test(n) ? 1.05 : .74) + 12, h: fs * 1.8 });
+    let s = ""; const b0 = CAMPOS[0].a0, b1 = CAMPOS.at(-1).a1;
+    for (const p of [.5, .8]) { s += `<path class="anillo" d="${camino(aF(p), 0, b0, b1, 240)}"/>`; const [x, y] = en(Math.PI / 2, aF(p)); s += `<text class="nivel" x="${x}" y="${y}" font-size="${VIDEO ? 14 : 10}">${p * 100}%</text>`; }
+    s += `<text class="gran" x="${cx}" y="${cy}" font-size="${Math.min(rx, ry) * HUECO * .78}"></text>`;
+    CAMPOS.forEach((c, i) => {
+      const aire = conNombres ? .1 : c.a1 - c.a0 < .5 ? .13 : .035, m = (c.a0 + c.a1) / 2, abajo = Math.sin(m) > .25, [x, y] = abajo ? [c.a1 + aire, c.a0 - aire] : [c.a0 - aire, c.a1 + aire], mas = (conNombres ? Math.max(...c.os.map(o => o.w)) * 1.05 + 15 : 7) + (abajo ? fl * .8 : 0);
+      s += `<path id="s${i}" d="${camino(1, mas, x, y)}" fill="none"/><text class="sector" font-size="${fl}"><textPath href="#s${i}" startOffset="50%" text-anchor="middle"><tspan>${UI.sectores[c.s].replace(/&/g, "&amp;")}</tspan><tspan class="pc"${LANG === "ar" ? "" : ` dx="${fl * .7}"`}></tspan></textPath></text>`;
     });
     $("carne").innerHTML = s; gran = $("carne").querySelector(".gran");
-    $("carne").querySelectorAll(".sector").forEach((t, i) => { const L = $("s" + i).getTotalLength() * .92, tp = t.querySelector("textPath") || t, cabe = () => L / t.getComputedTextLength();
-      while (cabe() < .85 && / /.test(tp.textContent.trim())) tp.textContent = tp.textContent.trim().replace(/[\s,،]+\S+$/, "").replace(/\s+\S{1,3}$/, "").replace(/[,،]$/, "");
-      if (cabe() < 1) t.setAttribute("font-size", fl * cabe()); });
-    caja.style.setProperty("--fs", FS + "px"); caja.style.setProperty("--alto", Math.round(FS * 1.8) + "px");
-    for (const o of OF) { o.el.classList.toggle("pil", o.pil); o.el.classList.toggle("pto", !o.pil); o.el.style.transform = ""; }
-    for (const o of OF) { o.w = o.pil ? o.el.offsetWidth : 24; o.h = o.pil ? o.el.offsetHeight : 24; }
-    trazas = {}; teje();
+    $("carne").querySelectorAll(".sector").forEach((t, i) => {
+      const L = $("s" + i).getTotalLength() * .97, [n, p] = t.querySelectorAll("tspan"); CAMPOS[i].pc = p; p.textContent = PC(1); CAMPOS[i].t = ""; const cabe = () => L / t.getComputedTextLength();
+      while (cabe() < (conNombres ? .9 : 1) && /[\s、・，和と]/.test(n.textContent.trim())) { const v = n.textContent; n.textContent = v.trim().replace(/[\s,،]+\S+$/, "").replace(/\s+\S{1,3}$/, "").replace(/[,،]$/, ""); if (n.textContent === v) break; }
+      if (cabe() < 1) t.setAttribute("font-size", fl * cabe());
+    });
+    for (const o of OF) { const izq = Math.cos(o.ang) < 0, [x, y] = en(o.ang, 1, 7); o.el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${(o.ang + (izq ? Math.PI : 0)).toFixed(4)}rad) translate(${izq ? "-100%" : "0"},-50%)`; }
+    const cv = $("trama"), dpr = Math.min(3, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; colores();
   }
-
-  // La carne es una trama: cada punto sabe en qué anillo cae; cuanto más hecho, más tinta. La veta cambia con el año y cada oficio tiñe lo que pisa.
-  function teje() {
-    const cv = $("trama"), dpr = Math.min(2, devicePixelRatio || 1), P = VIDEO ? 7 : W < 560 ? 5 : 6; cv.width = W * dpr; cv.height = H * dpr;
-    const cols = Math.ceil(W / P), filas = Math.ceil(H / P), niv = new Int8Array(cols * filas).fill(-1), ru = new Float32Array(cols * filas * 3);
-    const azar = (x, y, k) => { const v = Math.sin(x * 127.1 + y * 311.7 + k * 74.7) * 43758.5453; return v - Math.floor(v); };
-    for (let y = 0; y < filas; y++) for (let x = 0; x < cols; x++) {
-      const px = (x + .5) * P, py = (y + .5) * P, dx = px - cx, dy = py - cy, a = Math.atan2(dy, dx), d = Math.hypot(dx, dy), i = y * cols + x;
-      if (obst.some(b => Math.abs(px - b.x) < b.w / 2 && Math.abs(py - b.y) < b.h / 2)) continue;
-      let n = 0; while (n < 6 && d > forma(a, n === 5 ? 0 : n * .7) * CORTE_R[n + 1]) n++;
-      if (n > 5) continue; niv[i] = n;
-      const g = Math.floor(x / 9), h = Math.floor(y / 5); ru[3 * i] = azar(g, h, 1); ru[3 * i + 1] = azar(Math.floor(x / 3), Math.floor(y / 13), 2); ru[3 * i + 2] = azar(x, y, 3);
-    }
-    colores(); celdas = { cv, dpr, P, cols, filas, niv, ru, tinte: new Uint8Array(cols * filas) };
+  // Un trozo de la barra de un oficio, entre dos partes de su trabajo
+  function trozo(c, o, v0, v1) {
+    const f0 = aF(v0), f1 = aF(v1), [a, b, d, e] = o.g;
+    c.moveTo(cx + a * f0, cy + b * f0); c.lineTo(cx + d * f0, cy + e * f0); c.lineTo(cx + d * f1, cy + e * f1); c.lineTo(cx + a * f1, cy + b * f1); c.closePath();
   }
-  function colores() { const e = getComputedStyle(raiz), v = k => e.getPropertyValue(k).trim(); tinta = v("--tinta"); acento = v("--f-ia"); rojo = v("--f-ro"); }
-  const cubos = Array.from({ length: 8 }, () => []); let turno = 0;
-  const GROSOR = [.17, .29, .43, .57, .71, .9], FUERZA = [.16, .2, .25, .32, .42, .62];
-  function trama(puntos) {
-    const { cv, dpr, P, cols, niv, filas, ru, tinte } = celdas, c = cv.getContext("2d"), R = Math.round(22 / P) + 1; tinte.fill(0);
-    for (const [x, y, ia, ro, hw] of puntos) {
-      const gx = Math.floor(x / P), gy = Math.floor(y / P), rx2 = Math.round(hw / P) + R, parte = ia + ro ? ia / (ia + ro) : 1;
-      for (let j = Math.max(0, gy - R); j <= Math.min(filas - 1, gy + R); j++) for (let i = Math.max(0, gx - rx2); i <= Math.min(cols - 1, gx + rx2); i++) {
-        const k = j * cols + i; if (niv[k] < 0) continue;
-        const d = Math.hypot(Math.max(0, Math.abs(i - gx) - hw / P) / R, (j - gy) / R); if (d + ru[3 * k + 2] * .55 < .35 + .75 * (ia + ro)) tinte[k] = ru[3 * k + 2] * 7 % 1 < parte ? 1 : 2;
-      }
-    }
-    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); const fase = u * 5;
-    for (let n = 0; n < 8; n++) cubos[n].length = 0;
-    for (let k = 0; k < niv.length; k++) if (niv[k] >= 0) cubos[tinte[k] ? tinte[k] + 5 : niv[k]].push(k);
-    for (let n = 0; n < 8; n++) {                       // un pase por color: seis tintas, azul y rojo
-      c.fillStyle = n < 6 ? tinta : n === 6 ? acento : rojo; c.globalAlpha = n < 6 ? FUERZA[n] : .85;
-      for (const k of cubos[n]) {
-        const veta = .5 + .5 * Math.sin(6.283 * (ru[3 * k] + fase * (.2 + ru[3 * k + 1] * .5))), l = P * Math.min(.94, GROSOR[niv[k]] * (.72 + .5 * veta) + (n > 5 ? .12 : 0));
-        c.fillRect((k % cols + .5) * P - l / 2, ((k / cols | 0) + .5) * P - l / 2, l, l);
-      }
+  function barra(c, o, v0, v1) { for (let i = Math.floor(v0 * CELDAS + 1e-6); i < CELDAS && i / CELDAS < v1 - 1e-6; i++) { const a = Math.max(v0, i / CELDAS), b = Math.min(v1, (i + .78) / CELDAS); if (b > a) trozo(c, o, a, b); } }
+  function colores() {
+    const e = getComputedStyle(raiz), v = k => e.getPropertyValue(k).trim(); tintas = { ia: v("--f-ia"), ro: v("--f-ro"), ink: v("--tinta") };
+    if (!W) return; fondo = document.createElement("canvas"); const cv = $("trama"); fondo.width = cv.width; fondo.height = cv.height;
+    const c = fondo.getContext("2d"), k = cv.width / W; c.setTransform(k, 0, 0, k, 0, 0); c.fillStyle = tintas.ink; c.globalAlpha = .1; c.beginPath(); for (const o of OF) barra(c, o, 0, 1); c.fill();
+  }
+  function trama(vs) {
+    const cv = $("trama"), c = cv.getContext("2d"), k = cv.width / W, foco = sel || encima;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height); c.drawImage(fondo, 0, 0); c.setTransform(k, 0, 0, k, 0, 0);
+    for (const [parte, color] of [["ia", tintas.ia], ["ro", tintas.ro]]) for (const suyo of foco ? [false, true] : [false]) {
+      c.fillStyle = color; c.globalAlpha = foco && !suyo ? .32 : 1; c.beginPath();
+      OF.forEach((o, i) => { if (foco && (o === foco) !== suyo) return; const v = vs[i]; if (parte === "ia") barra(c, o, 0, v.ia); else if (v.ro > 0) barra(c, o, v.ia, Math.min(1, v.ia + v.ro)); }); c.fill();
     }
     c.globalAlpha = 1;
-  }
-
-  // Recorrido de todos los oficios para un ritmo y una capa, calculado entero de antemano: sin temblores y siempre igual.
-  const PASOS = 220;
-  function traza() {
-    const TF = Float64Array.from({ length: 1025 }, (_, i) => forma(i / 1024 * 6.283185307)), rapida = a => { a = (a / 6.283185307 % 1 + 1) % 1 * 1024; const i = a | 0; return TF[i] + (TF[i + 1] - TF[i]) * (a - i); };
-    const k = ritmo + capa, PT = W < 560 ? 6.5 : 8.5; if (trazas[k]) return trazas[k];
-    const n = OF.length, X = [], off = new Float64Array(n * 2), hw = OF.map(o => o.pil ? o.w / 2 + 2.5 : PT), hh = OF.map(o => o.pil ? o.h / 2 + 2 : PT);
-    const todo = OF.map((_, i) => i).concat();
-    for (let p = -1; p <= PASOS; p++) {
-      const anio = aAnio(Math.max(0, p) / PASOS, ritmo), x = new Float64Array(n * 2);
-      OF.forEach((o, i) => {
-        const r = radio(M.alcance(o, anio, ritmo)[capa]), R = rapida(o.ang) * r, c = Math.cos(o.ang), s = Math.sin(o.ang), q = Math.min(1, r * 1.15);
-        x[2 * i] = cx + c * (R - (hw[i] + 3) * Math.abs(c) * q); x[2 * i + 1] = cy + s * (R - (hh[i] + 3) * Math.abs(s) * q);
-      });
-      const z = x.slice(); for (let j = 0; j < n * 2; j++) x[j] += off[j] * .9;
-      const meta = OF.map((o, i) => Math.hypot(z[2 * i] - cx, z[2 * i + 1] - cy) / rapida(o.ang));
-      let cerca = []; 
-      for (let it = p < 0 ? 300 : 46; it--;) {
-        if (it % 12 === 9 || !cerca.length) { cerca = []; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) if (Math.abs(x[2 * j] - x[2 * i]) < hw[i] + hw[j] + 16 && Math.abs(x[2 * j + 1] - x[2 * i + 1]) < hh[i] + hh[j] + 16) cerca.push(i, j); }
-        const fu = it < 24 ? .9 : .6;
-        for (let v = 0; v < cerca.length; v += 2) {
-          const i = cerca[v], j = cerca[v + 1];
-          const dx = x[2 * j] - x[2 * i], ox = hw[i] + hw[j] - Math.abs(dx); if (ox <= 0) continue;
-          const dy = x[2 * j + 1] - x[2 * i + 1], oy = hh[i] + hh[j] - Math.abs(dy); if (oy <= 0) continue;
-          const pi = OF[i].pil ? OF[j].pil ? .5 : it < 24 ? 0 : .15 : OF[j].pil ? it < 24 ? 1 : .85 : .5;
-          if (ox < oy * 1.1) { const d = (dx < 0 ? -ox : ox) * fu; x[2 * i] -= d * pi; x[2 * j] += d * (1 - pi); }
-          else { const d = (dy < 0 ? -oy : oy) * fu; x[2 * i + 1] -= d * pi; x[2 * j + 1] += d * (1 - pi); }
-        }
-        for (const i of todo) {
-          // si hay que apartarse, de lado: el anillo en el que está es el dato
-          const px = x[2 * i] - cx, py = x[2 * i + 1] - cy, l = Math.hypot(px, py) || 1, g = (meta[i] * rapida(Math.atan2(py, px)) / l - 1) * (it > 24 ? .12 : it > 12 ? .03 : 0); x[2 * i] += px * g; x[2 * i + 1] += py * g;
-          // y sin salirse de su porción
-          let dv = Math.atan2(py, px) - OF[i].ang; dv -= 6.283185 * Math.round(dv / 6.283185); const so = Math.abs(dv) - Math.min(1, Math.max(.3, .2 * rapida(OF[i].ang) / l));
-          if (so > 0 && it > 20) { const t = -Math.sign(dv) * so * .5; x[2 * i] -= py * t; x[2 * i + 1] += px * t; }
-          for (const b of obst) {
-            const dx = x[2 * i] - b.x, ox = hw[i] + b.w / 2 - Math.abs(dx), dy = x[2 * i + 1] - b.y, oy = hh[i] + b.h / 2 - Math.abs(dy);
-            if (ox > 0 && oy > 0) x[2 * i] += (Math.cos(OF[i].ang) < 0 ? -1 : 1) * (Math.cos(OF[i].ang) < 0 === dx < 0 ? ox : ox + 2 * Math.abs(dx)) * .5;
-          }
-          // dentro de la carne: la esquina de fuera no pasa del borde
-          const ex = Math.abs(x[2 * i] - cx) + hw[i] - 2, ey = Math.abs(x[2 * i + 1] - cy) + hh[i] - 2, a = Math.atan2(ey * Math.sign(x[2 * i + 1] - cy || 1), ex * Math.sign(x[2 * i] - cx || 1)), R = rapida(a) * .992, d = Math.hypot(ex, ey);
-          if (d > R) { const q = 1 - R / d; x[2 * i] -= Math.sign(x[2 * i] - cx) * ex * q; x[2 * i + 1] -= Math.sign(x[2 * i + 1] - cy) * ey * q; }
-        }
-      }
-      for (let j = 0; j < n * 2; j++) off[j] = x[j] - z[j];
-      if (p >= 0) X.push(x);
-    }
-    let Y = X; for (let v = 0; v < 2; v++) { const Z = Y; Y = Z.map((_, p) => { const s = new Float64Array(n * 2), q = Math.min(3, p, PASOS - p); for (let d = -q; d <= q; d++) for (let j = 0; j < n * 2; j++) s[j] += Z[p + d][j] / (2 * q + 1); return s; }); }
-    return trazas[k] = Y;
   }
 
   const ancho = (raizEl, ia, ro) => { const [a, b] = raizEl.querySelectorAll(".barra i"); a.style.width = ia * 100 + "%"; b.style.width = ro * 100 + "%"; };
@@ -230,25 +144,30 @@
     return v;
   }
   function dibuja() {
-    const anio = aAnio(u, ritmo), X = traza(), p = u * PASOS, p0 = Math.min(PASOS - 1, Math.floor(p)), f = p - p0, A = X[p0], B = X[p0 + 1], pts = [];
-    OF.forEach((o, i) => {
-      const v = capas(M.alcance(o, anio, ritmo)), x = A[2 * i] + (B[2 * i] - A[2 * i]) * f, y = A[2 * i + 1] + (B[2 * i + 1] - A[2 * i + 1]) * f; pts.push([x, y, v.ia, v.ro, o.pil ? o.w / 2 : 0]);
-      o.el.style.transform = `translate3d(${(x - o.w / 2).toFixed(2)}px,${(y - o.h / 2).toFixed(2)}px,0)`;
-      o.el.style.setProperty("--a", (v.ia * 100).toFixed(1) + "%"); o.el.style.setProperty("--b", (Math.min(1, v.ia + v.ro) * 100).toFixed(1) + "%");
-      if (!o.pil) { o.el.classList.toggle("izq", x < 90); o.el.classList.toggle("der", x > W - 90); }
-    });
+    const anio = aAnio(u, ritmo), vs = OF.map(o => capas(M.alcance(o, anio, ritmo))); OF.forEach((o, i) => { o.v = Math.min(1, vs[i].ia + vs[i].ro); });
+    for (const o of OF) { const k = o.v >= .8 - 1e-9 ? 2 : o.v >= .5 - 1e-9 ? 1 : 0; if (o.k !== k) { o.k = k; o.el.classList.toggle("medio", k === 1); o.el.classList.toggle("hecho", k === 2); } }
+    for (const c of CAMPOS) { const t = PC(c.os.reduce((s, o) => s + o.v, 0) / c.os.length); if (t !== c.t) c.pc.textContent = c.t = t; }
     const e = entero(anio); $("anio").textContent = gran.textContent = e;
     const b = $("barra"); b.value = Math.round(u * 1000); b.setAttribute("aria-valuetext", e + ", " + (e <= DATO ? UI.dato : UI.escenario));
     raiz.classList.toggle("es-dato", e <= DATO); raiz.classList.toggle("es-esc", e > DATO);
-    if (!va || turno++ % 2 === 0) trama(pts); cifras($("media"), "m", cinta(anio)); if (sel) fichaAnio(anio);
+    trama(vs); cifras($("media"), "m", cinta(anio)); if (sel) fichaAnio(anio);
+    const f = sel || encima; if (f) f.el.dataset.p = pct1.format(f.v);
   }
+  // Señalar o tocar cualquier parte de la barra vale por el oficio entero
+  function cual(e) {
+    const q = $("filete").getBoundingClientRect(), x = e.clientX - q.left - cx, y = e.clientY - q.top - cy, d = Math.hypot(x, y); let a = Math.atan2(y, x); if (a < Math.PI / 2) a += Math.PI * 2;
+    if (d < forma(a) * HUECO * .8 || d > forma(a) + 14) return null; let m = null, mejor = .06; for (const o of OF) { const t = Math.abs(o.ang - a); if (t < mejor) { mejor = t; m = o; } } return m;
+  }
+  function senala(o) { if (o === encima) return; encima?.el.classList.remove("on"); encima = o; o?.el.classList.add("on"); $("filete").style.cursor = o ? "pointer" : ""; dibuja(); }
+  $("filete").addEventListener("pointermove", e => { if (e.pointerType === "mouse") senala(OF.find(o => o.el === e.target) || cual(e)); });
+  $("filete").addEventListener("pointerleave", () => senala(null)); $("filete").addEventListener("click", e => { const o = cual(e); if (o) abre(o); });
 
   /* ---------- reproducir ---------- */
   let va = false, t0 = 0;
   const DIB = { play: "M6 3.5v17l15-8.5z", pausa: "M5 3.5h5v17H5zM14 3.5h5v17h-5z", otra_vez: "M12 4a8 8 0 1 0 8 8h-3a5 5 0 1 1-5-5v3.5L18 5.500 12 .5z" };
   function boton() { const k = va ? "pausa" : u >= 1 ? "otra_vez" : "play"; $("play-d").setAttribute("d", DIB[k]); $("play").setAttribute("aria-label", UI[k]); }
   function paso(t) { if (!va) return; const d = Math.max(0, Math.min(60, t - t0)); t0 = t; u = Math.min(1, u + d / DURA[ritmo]); if (u >= 1) va = false; dibuja(); boton(); if (va) requestAnimationFrame(paso); }
-  function anda() { if (u >= 1) u = 0; traza(); va = true; t0 = performance.now(); boton(); requestAnimationFrame(paso); }
+  function anda() { if (u >= 1) u = 0; va = true; t0 = performance.now(); boton(); requestAnimationFrame(paso); }
   const para = () => { va = false; boton(); };
   $("play").onclick = () => va ? para() : anda();
   $("barra").oninput = e => { para(); u = e.target.value / 1000; dibuja(); boton(); };
@@ -256,8 +175,10 @@
     const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 5, PageDown: -5 }[e.key]; if (!d) return;
     e.preventDefault(); para(); u = aU(Math.max(M.INICIO, entero(aAnio(u, ritmo)) + d), ritmo); dibuja(); boton();
   };
-  document.querySelectorAll("[name=ritmo]").forEach(i => i.onchange = () => { const a = aAnio(u, ritmo), fin = u >= 1; ritmo = i.value; u = fin ? 1 : aU(a, ritmo); $("fin").textContent = M.fin(ritmo); dibuja(); boton(); if (sel) ficha(); });
-  document.querySelectorAll("[name=capa]").forEach(i => i.onchange = () => { capa = i.value; dibuja(); if (sel) ficha(); });
+  document.querySelectorAll("[name=ritmo]").forEach(i => i.onchange = () => { const a = aAnio(u, ritmo), ya = u >= 1; ritmo = i.value; u = ya ? 1 : aU(a, ritmo); $("fin").textContent = fin(ritmo); dibuja(); boton(); if (sel) ficha(); });
+  document.querySelectorAll("[name=capa]").forEach(i => i.onchange = () => { const a = aAnio(u, ritmo), ya = u >= 1; capa = i.value; u = ya ? 1 : aU(a, ritmo); marcaCapa(); dibuja(); boton(); if (sel) ficha(); });
+
+  function marcaCapa() { raiz.dataset.capa = capa; $("fin").textContent = fin(ritmo); document.querySelector(`[name=capa][value=${capa}]`).checked = true; }
 
   /* ---------- ficha ---------- */
   let voto = null, manda = null, vuelve = null;
@@ -296,13 +217,13 @@
   }
   UI.niveles.forEach((n, i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = n; b.className = "punto-n n" + i; b.onclick = () => { para(); voto = voto === i ? null : i; fichaAnio(aAnio(u, ritmo)); }; $("f-votos").append(b); });
   function abre(o, foco = true) {
-    vuelve = document.activeElement; if (sel) sel.el.classList.remove("sel"); const nueva = !o.pil; sel = o; voto = null; ultimo = "";
+    vuelve = document.activeElement; if (sel) sel.el.classList.remove("sel"); sel = o; voto = null; ultimo = "";
     o.el.classList.add("sel"); raiz.classList.add("con-sel"); $("ficha").hidden = false; $("ficha").scrollTop = 0;
-    if (nueva) pinta(); dibuja(); ficha();
+    dibuja(); ficha();
     if (matchMedia("(max-width: 820px)").matches) $("filete").scrollIntoView({ block: "start", behavior: quieto ? "auto" : "smooth" });
     if (foco) $("f-nombre").focus({ preventScroll: true });
   }
-  function cierra() { if (!sel) return; const o = sel; o.el.classList.remove("sel"); sel = null; raiz.classList.remove("con-sel"); $("ficha").hidden = true; pinta(); dibuja(); (vuelve && vuelve.isConnected && vuelve !== document.body ? vuelve : o.el).focus({ preventScroll: true }); }
+  function cierra() { if (!sel) return; const o = sel; o.el.classList.remove("sel"); sel = null; raiz.classList.remove("con-sel"); $("ficha").hidden = true; dibuja(); (vuelve && vuelve.isConnected && vuelve !== document.body ? vuelve : o.el).focus({ preventScroll: true }); }
   $("f-cerrar").onclick = cierra; addEventListener("keydown", e => { if (e.key === "Escape" && $("opciones").hidden) cierra(); });
   $("f-copiar").onclick = async e => {
     const b = e.currentTarget, url = b.dataset.url;
@@ -353,14 +274,14 @@
 
   /* ---------- arranque ---------- */
   function mide() { const f = $("filete"), w = f.clientWidth, h = f.clientHeight; if (!w || !h || (w === W && h === H)) return false; W = w; H = h; pinta(); dibuja(); return true; }
-  window.__pon = (a, r = "medio", c = "total") => { para(); ritmo = r; capa = { juntos: "total", robots: "robot", solo_ia: "ia", solo_robots: "robot" }[c] || c; mide(); u = aU(a, ritmo); dibuja(); boton(); };
+  window.__pon = (a, r = "medio", c = "total") => { para(); ritmo = r; capa = { juntos: "total", robots: "robot", solo_ia: "ia", solo_robots: "robot" }[c] || c; marcaCapa(); mide(); u = aU(a, ritmo); dibuja(); boton(); };
   function arranca() {
-    $("fin").textContent = M.fin(ritmo);
     const c = document.body.dataset.oficio || location.hash.slice(1), o = POR[c], yo = QS.get("yo"), a = +QS.get("a"); let solo = !o && !quieto && !VIDEO;
+    if (o) capa = "total"; marcaCapa();                   // la tarjeta de cada oficio cuenta con los robots: su página también
     if (o && /^[0-5]$/.test(yo || "")) manda = { c, n: +yo, a: a >= M.INICIO && a <= M.fin("lento") ? Math.round(a) : 2035 };
-    if (o) { const an = manda ? manda.a : 2035; if (an > M.fin(ritmo)) { ritmo = "lento"; document.querySelector("[name=ritmo][value=lento]").checked = true; $("fin").textContent = M.fin(ritmo); } u = aU(an, ritmo); }
+    if (o) { const an = manda ? manda.a : 2035; if (an > fin(ritmo)) { ritmo = "lento"; document.querySelector("[name=ritmo][value=lento]").checked = true; $("fin").textContent = fin(ritmo); } u = aU(an, ritmo); }
     else if (quieto && !VIDEO) u = aU(2035, ritmo);
-    mide(); caja.classList.add("listo"); boton(); if (o) abre(o, false);
+    mide(); boton(); if (o) abre(o, false);
     new ResizeObserver(mide).observe($("filete"));
     window.__listo = true;
     if (solo) { const ya = () => { if (document.hidden) return; document.removeEventListener("visibilitychange", ya); setTimeout(() => { if (!sel && u === 0 && !va) anda(); }, 900); }; document.hidden ? document.addEventListener("visibilitychange", ya) : ya(); }

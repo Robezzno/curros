@@ -60,16 +60,16 @@ r.dataset.tema = t === "oscuro" || t === "claro" ? t : matchMedia("(prefers-colo
           <label><input type="radio" name="ritmo" value="lento"><span>{{lento}}</span></label>
         </fieldset>
         <fieldset><legend>{{capa}}</legend>
-          <label><input type="radio" name="capa" value="ia"><span>{{solo_ia}}</span></label>
+          <label><input type="radio" name="capa" value="ia" checked><span>{{solo_ia}}</span></label>
           <label><input type="radio" name="capa" value="robot"><span>{{solo_robots}}</span></label>
-          <label><input type="radio" name="capa" value="total" checked><span>{{juntos}}</span></label>
+          <label><input type="radio" name="capa" value="total"><span>{{juntos}}</span></label>
         </fieldset>
       </div>
     </div>
     <dl class="cinta" id="cinta" dir="ltr">
       <div><dt dir="auto">{{ia}}</dt><dd id="t-ia"></dd></div>
-      <div><dt dir="auto">{{robots}}</dt><dd id="t-ro"></dd></div>
-      <div><dt dir="auto">{{total}}</dt><dd id="t-to"></dd></div>
+      <div class="c-ro"><dt dir="auto">{{robots}}</dt><dd id="t-ro"></dd></div>
+      <div class="c-to"><dt dir="auto">{{total}}</dt><dd id="t-to"></dd></div>
       <div><dt dir="auto">{{oficios_mitad}}</dt><dd id="t-mi"></dd></div>
       <div><dt dir="auto">{{oficios_fin}}</dt><dd id="t-fi"></dd></div>
     </dl>

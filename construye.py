@@ -71,7 +71,7 @@ def pagina(plantilla, l, c, textos, uis, sl, num, orden):
              '<meta name="twitter:card" content="summary_large_image">', '<meta name="twitter:creator" content="@Vidalogiaa">', f'<meta name="twitter:title" content="{e(titulo)}">',
              f'<meta name="twitter:description" content="{e(u["descripcion"])}">', f'<meta name="twitter:image" content="{img}">', f"<script>window.ALTERNAS={js(alternas)}</script>"]
     dec = lambda v, n=3: f"{v:.{n}f}".replace(".", "." if l in ("en", "zh", "ja", "ar") else ",")
-    cab = ["", "ISCO-08", "SOC", f"{u['nota_oit']} 2023", f"{u['nota_oit']} 2025", u["indice_robots"], "50 %", u["niveles"][5], u["rapido"] + "–" + u["lento"]]
+    cab = ["", "ISCO-08", "SOC", f"{u['nota_oit']} 2023", f"{u['nota_oit']} 2025", u["indice_robots"], "50 %", "80 %", u["rapido"] + "–" + u["lento"]]
     lista = '<table id="tabla"><thead><tr>' + "".join(f'<th scope="col">{e(x)}</th>' for x in cab) + "</tr></thead><tbody>" + "".join(
         f'<tr data-c="{k}"><th scope="row"><a href="{raiz}{"" if l == "es" else l + "/"}{sl[l][k]}/">{e(t[k]["n"])}</a></th><td>{k}</td><td>{b["soc"][:7]}</td><td>{dec(b["a23"], 2)}</td><td>{dec(b["a25"], 2)}</td>'
         f'<td>{dec(indice(b))}</td><td>{num[k]["mitad"]}</td><td><b>{num[k]["fin"]}</b></td><td>{num[k]["de"]}–{num[k]["a"]}</td></tr>' for k in orden for b in [BASE[k]]) + "</tbody></table>"
@@ -95,7 +95,7 @@ TARJETA = """<!doctype html><html lang="%(l)s" dir="%(dir)s"><meta charset="utf-
 h1{position:absolute;inset-inline:56px;top:86px;font-size:%(px)dpx;line-height:1.1;font-weight:600;letter-spacing:%(tr)s;white-space:nowrap}
 #f{position:absolute;inset-inline:56px;top:214px;font-size:42px;font-weight:500;letter-spacing:%(tr2)s}#r{position:absolute;inset-inline:56px;top:280px;color:#8f9095}
 svg{position:absolute;left:0;top:320px}#l{position:absolute;inset:auto 0 0;height:50px;direction:ltr;line-height:50px;border-top:1px solid #f0f0ec42;background:#0c0d0f}#l span{position:absolute;white-space:nowrap}</style>
-<div id="q" class="m">%(q)s</div><div id="k" class="m"><span><i style="background:%(cia)s"></i>%(ia)s</span><span><i style="background:%(cro)s"></i>%(ro)s</span></div>
+<div id="q" class="m">%(q)s</div><div id="k" class="m"><span><i style="background:%(cia)s"></i>%(ia)s</span>%(kro)s</div>
 <h1>%(n)s</h1><div id="f">%(f)s</div><div id="r" class="m">%(r)s</div>%(svg)s<div id="l" class="m">%(eje)s</div></html>"""
 CIA, CRO = "#2f6bf0", "#e5484d"
 
@@ -124,14 +124,14 @@ def tarjeta(l, c, textos, uis, num):
         r = f"{u['rango'].format(a=num[c]['de'], b=num[c]['a'])} · ISCO {c}"
     else:
         n, f, r = u["titulo"], u["media"], "robezzno.github.io/curros"
-        s = [[sum(num[k]["serie"][i][j] for k in num) / len(num) for j in (0, 1)] for i in range(33)]
+        s = [[sum(num[k]["serie"][i][j] for k in num) / len(num) if j == 0 else 0 for j in (0, 1)] for i in range(33)]      # la portada entra solo con la IA
         s = [[a, b, sum(a + b >= k for k in (.15, .3, .45, .6, .8))] for a, b in s]
     eje = '<span style="left:14px">2023</span><span style="right:14px">2055</span>' + "".join(
         f'<span style="left:{(y - 2023) * 1200 / 32:.0f}px;{"" if y == 2026 else "transform:translateX(-50%)"}">{x}</span>' for y, x in ((2026, f"2026 <bdi>{html.escape(u['escenario'])}</bdi>"), (2035, 2035), (2045, 2045)))
     ancho = sum(1.9 if ord(ch) > 0x2E80 else 1 for ch in n)
     return TARJETA % dict(l=l, dir="rtl" if l == "ar" else "ltr", f1=(WEB / "fonts/schibsted.woff2").as_uri(), f2=(WEB / "fonts/martian.woff2").as_uri(), r=html.escape(r), noto={"zh": "'Noto Sans CJK SC'", "ja": "'Noto Sans CJK JP'", "ar": "'Noto Sans Arabic'"}.get(l, "'Noto Sans'"),
                           px=min(112, int(1060 / (ancho * .55))), tr="0" if l in ("ar", "zh", "ja") else "-.04em", tr2="0" if l in ("ar", "zh", "ja") else "-.02em", q="// " + html.escape(u["titulo"] if c else "2023–2055"),
-                          cia=CIA, cro=CRO, ia=html.escape(u["ia"]), ro=html.escape(u["robots"]), n=html.escape(n), f=html.escape(f), svg=grafico(s), eje=eje)
+                          cia=CIA, ia=html.escape(u["ia"]), kro=f'<span><i style="background:{CRO}"></i>{html.escape(u["robots"])}</span>' if c else "", n=html.escape(n), f=html.escape(f), svg=grafico(s), eje=eje)
 
 
 def navegador():

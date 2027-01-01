@@ -27,5 +27,5 @@ la IA y los robots van cocinando 112 oficios. Honestidad: «alcanzar» = poder h
 ## Salida: `public/`, se publica en la rama `gh-pages`. Tarjetas en `public/t/XX/SLUG.png` (1200x630).
 
 ## Estética (manda sobre lo de arriba)
-Inspirada en una web de análisis de mercado: fondo #f4f4f0 o #0c0d0f según el tema del visitante, líneas de 1px, Schibsted Grotesk para el texto y Martian Mono para cifras y etiquetas. IA en azul, robots en rojo. El filete es una trama de puntos en canvas. Las tarjetas y el vídeo van siempre en oscuro.
+Inspirada en una web de análisis de mercado: fondo #f4f4f0 o #0c0d0f según el tema del visitante, líneas de 1px, Schibsted Grotesk para el texto y Martian Mono para cifras y etiquetas. IA en azul, robots en rojo. El gráfico (desde el 1-ene-2027 ya no es un filete): cada oficio es una barra radial fija de 20 celdas que crece del centro al borde, en nueve campos separados, con su nombre fuera. Entra en «Solo IA»; las páginas de cada oficio, con las dos, porque su tarjeta cuenta los robots. Lenguaje de automatización, sin metáforas de cocina. Las tarjetas y el vídeo van siempre en oscuro.
 Precisión: nota de la OIT con 2 decimales (los que publica), índice de robots con 3, años siempre con su rango entre ritmo rápido y lento.
