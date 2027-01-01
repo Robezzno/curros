@@ -22,5 +22,5 @@ Es una adaptación y traducción de una obra de la OIT, que no la ha preparado, 
 ## Montarla
 `python3 construye.py --tarjetas` (Python con Pillow y Playwright, y Node) deja todo en `public/`. `./publica.sh` la prueba y la sube.
 
-La idea de los cuadrados es de [@miguelrodrov](https://x.com/miguelrodrov). Hecho por [@Vidalogiaa](https://x.com/Vidalogiaa).
+Hecho por [@Vidalogiaa](https://x.com/Vidalogiaa).
 Letras: Schibsted Grotesk y Martian Mono (SIL OFL 1.1).
