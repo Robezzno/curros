@@ -4,8 +4,8 @@
 - [x] Página (`web/`): trama de puntos, claro y oscuro, cinta de cifras, ficha, tabla y CSV
 - [x] `construye.py`, 1.130 tarjetas y tests
 - [x] Publicada: https://robezzno.github.io/curros/ (`./publica.sh` la vuelve a subir)
-- [x] Vídeo de 14 s en `x account/temporadas/curros/curros.mp4`
+- [x] Vídeo de 12,8 s con HyperFrames: `x account/temporadas/curros/curros-ia.mp4` (fuente en `fuente/`)
 - [ ] Que Saf publique el post
 
-Pendiente de pulir: en 2025-2026 se pisan dos parejas de etiquetas en escritorio; sin probar en Safari, Firefox ni móvil real.
+Pendiente: sin probar en Safari, Firefox ni móvil real. El ritmo que ve la gente se cambia en `web/modelo.js` (RITMO).
 Retomar: `docs/CONTRATO.md` dice cómo encajan las piezas; `python3 construye.py --tarjetas` monta todo en `public/`.
